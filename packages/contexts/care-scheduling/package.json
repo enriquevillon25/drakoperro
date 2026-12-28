@@ -1,0 +1,26 @@
+{
+  "name": "@drako/care-scheduling",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Arquitectura candidata de Care Scheduling: contratos y puertos, sin recordatorios ni avisos ejecutables",
+  "exports": {
+    "./contracts": {
+      "types": "./dist/contracts/index.d.ts",
+      "import": "./dist/contracts/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc -p tsconfig.tests.json"
+  },
+  "dependencies": {
+    "@drako/dog-profile": "0.3.0",
+    "@drako/identity-access": "0.3.0",
+    "@drako/owner-profile": "0.3.0",
+    "@drako/health-records": "0.3.0",
+    "@drako/preventive-care": "0.3.0"
+  },
+  "files": [
+    "dist"
+  ]
+}

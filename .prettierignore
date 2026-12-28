@@ -1,0 +1,13 @@
+node_modules
+**/dist
+**/.expo
+**/coverage
+**/*.tsbuildinfo
+architecture
+output
+tmp
+package-lock.json
+
+**/.test-dist
+test-results
+playwright-report

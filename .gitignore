@@ -1,0 +1,21 @@
+node_modules/
+**/dist/
+**/.expo/
+**/coverage/
+**/*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+apps/mobile/ios/
+apps/mobile/android/
+# Archivos históricos locales: no forman parte de los builds.
+output/
+tmp/
+.pnpm-store/
+.local/
+
+**/.test-dist/
+test-results/
+playwright-report/

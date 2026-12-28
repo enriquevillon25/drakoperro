@@ -1,0 +1,65 @@
+{
+  "version": "DDD v0.2",
+  "allArchitecturalChoicesProposed": true,
+  "decisions": [
+    {
+      "id": "PROP-DDD-01",
+      "status": "Propuesta técnica",
+      "decision": "Monolito modular para el MVP con límites por bounded context.",
+      "why": "El espacio actual contiene documentación/diseño, sin backend. Permite desarrollar y refinar límites sin imponer despliegues independientes.",
+      "doesNotSelect": [
+        "Lenguaje backend",
+        "Framework",
+        "ORM",
+        "Base de datos",
+        "Proveedor auth",
+        "Cola o bus"
+      ]
+    },
+    {
+      "id": "PROP-DDD-02",
+      "status": "Propuesta técnica",
+      "decision": "Cada contexto tendrá domain, application, infrastructure y presentation.",
+      "dependencyRule": "Domain no depende de UI/HTTP/ORM/DB/proveedores ni del domain privado de otro contexto. Application coordina casos y puertos; infraestructura adapta; presentación traduce entrada/salida."
+    },
+    {
+      "id": "PROP-DDD-03",
+      "status": "Propuesta técnica",
+      "decision": "No crear un core global con Dog, HealthNote, Reminder o WeightMeasurement compartidos.",
+      "why": "Reusar identificadores/contratos publicados cuando se decida su formato, manteniendo modelos por contexto. Shared kernel no se crea por anticipación."
+    },
+    {
+      "id": "PROP-DDD-04",
+      "status": "Preservación del alcance existente",
+      "decision": "Home, Mis perros como pantalla y calendario visual son consultas/presentación; no nuevos bounded contexts por equivaler a pestañas."
+    },
+    {
+      "id": "PROP-DDD-05",
+      "status": "Propuesta de secuencia",
+      "decision": "Empezar tácticamente por Dog Profile; luego HealthNote y PreventiveCareRecord; después integración con Reminder y peso cuando se precisen pendientes.",
+      "note": "Identity/Owner siguen como precondiciones y contratos; esta secuencia no salta autorización ni obliga a implementarla a mano en vez de integrar un proveedor."
+    },
+    {
+      "id": "DEC-DDD-TS-01",
+      "status": "Elección explícita del usuario en petición actual",
+      "decision": "Implementar el dominio puro en TypeScript sin dependencia de framework",
+      "evidence": {
+        "date": "2026-12-11",
+        "evidence": "primero haz el ddd sin considerar el framework ... typescript bien tipado y ordenado",
+        "interpretation": "TypeScript autorizado para dominio puro; React y React Native son consumidores futuros. No selecciona backend."
+      }
+    }
+  ],
+  "stack": {
+    "mobileDirection": "React Native + Expo y Tamagui recuperados como dirección de diseño (DS-11/12)",
+    "backendLanguage": null,
+    "backendFramework": null,
+    "database": null,
+    "orm": null,
+    "authProvider": null,
+    "repositoryExists": false,
+    "scopeNote": "Paquete de dominio puro, no backend ni aplicación. TypeScript de dominio no elige runtime/lenguaje backend.",
+    "domainLanguage": "TypeScript, elegido explícitamente en petición actual",
+    "webDirection": "React + Tamagui, decisión posterior architecture/frontend/decisions.json"
+  }
+}

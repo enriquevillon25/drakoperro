@@ -1,0 +1,17 @@
+{
+  "extends": "../../../tooling/typescript/domain.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": "src",
+    "outDir": "dist",
+    "tsBuildInfoFile": "dist/tsconfig.tsbuildinfo"
+  },
+  "references": [
+    { "path": "../dog-profile" },
+    { "path": "../identity-access" },
+    { "path": "../owner-profile" },
+    { "path": "../health-records" },
+    { "path": "../preventive-care" }
+  ],
+  "include": ["src/**/*.ts"]
+}

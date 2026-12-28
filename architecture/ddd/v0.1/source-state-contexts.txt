@@ -1,0 +1,305 @@
+# Drako MVP · Estado de contextos recuperados
+
+Actualizado el 11 de diciembre de 2026 (America/Lima). Este índice reúne el mapa recuperado y los paquetes actuales. Es una memoria de diseño, no un inventario de funcionalidades implementadas ni una afirmación de que el catálogo de contextos sea exhaustivo.
+
+## Punto de trabajo vigente
+
+El **Home elegido r7 ya está en Figma**: se transfirieron las 18 pantallas y estados como capas editables, con los espacios de r7, los IDs y las revisiones de origen conservados. [Home principal](https://www.figma.com/design/0c0huplGg0zUlp5kQQC1AB?node-id=103-2415) y [toda la sección](https://www.figma.com/design/0c0huplGg0zUlp5kQQC1AB?node-id=102-2290); [registro local](Drako_MVP_v1.0_Home_r7_Figma_r1/README.md). El paquete local r7 permanece intacto y su manifest describe su entrega histórica previa a esta importación. **Calendario elegido sigue siendo semana + mes desplegable**, UI-CS-01/alt-b-semana, PROP-CS-ALT-B v1. **Mis perros** conserva la colección definida con navegación actual; con uno, la pestaña lleva su nombre y abre el perfil directamente. Esta transferencia no implementa los flujos ni cierra Growth Tracking u otros pendientes.
+
+**Directriz visual vigente:** las nuevas pantallas se prepararán solo en claro. No generar nuevas variantes oscuras. Las variantes ya entregadas se conservan como histórico; esta instrucción no elimina por sí sola la capacidad de tema oscuro del alcance de producto anterior ni autoriza borrar frames existentes.
+
+**Corrección del estado:** tener pantallas o un paquete consolidado no significa que todas las reglas estén cerradas o que cada detalle haya sido aprobado. «Continuemos» autoriza avanzar dentro del trabajo, pero no es aprobación individual de requisitos nuevos. No existe un cierre global de todas las reglas de los nueve contextos.
+
+| Contexto | Responsabilidad recuperada | Estado de diseño y documentación |
+| --- | --- | --- |
+| Identity & Access | Identidad, acceso, autenticación y cuenta. | Documentado/diseñado en Drako r2; no cerrado íntegramente. RN-IA-22..25 siguen como propuestas y RN-IA-05/13/14 tienen evidencia del asistente sin respuesta individual específica. |
+| Owner Profile | Información del propietario. | Base documentada/diseñada en Drako r2; detalle de iniciales y persistencia de preferencias pendiente. |
+| Dog Profile | Identidad y perfil del perro, fotografías, colección, Recuerdos y compartir. | Consolidado para la etapa anterior. Navegación global propuesta en Home Nav r1, pendiente de revisión; granularidad de completitud, detalle de CU-DP-18..20 y mecanismos técnicos siguen pendientes. 3D post-MVP. |
+| Health Records | Notas libres de salud, con tipo, fecha y adjuntos opcionales. | HR r6: 26 reglas funcionales documentadas con respuestas de aprobación, 5 casos de uso y 48 pantallas. Se definió de forma incremental, alternando reglas y diseño. Faltan precisiones funcionales y técnicas; no hay cierre total. |
+| Preventive Care | Vacunas y antiparasitarios. | PC r5 consolida 31 reglas funcionales documentadas, 5 casos y 27 invariantes; resumen para revisión. Pantallas PC r2 conservadas en PC r3, todavía sin todas las validaciones nuevas. Contenido compartido aprobado (RN-PC-30/31); contrato funcional con Care Scheduling documentado en CS r2; revisión visual y mecanismos técnicos pendientes. |
+| Growth Tracking | Historial y peso actual. | UI-GT-01 en Home salud r6: primer borrador de ingreso de peso basado en RN-DP-07..09/69. Valor positivo y conservación de historial; reglas propias de fechas, precisión, edición e implementación pendientes. No cerrado. |
+| Care Scheduling | Calendario unificado de eventos HR/PC y recordatorios por perro. | CS r2: 72 IDs y nueve recorridos. CS UI r1: 18 pantallas/estados y prototipo local en claro; diez decisiones de presentación aprobadas. Flujos y mecanismos técnicos pendientes explícitos. SVGs editables listos para importar; cuota MCP impidió escribirlos en Figma. Revisiones anteriores intactas. |
+| Breed Knowledge | Información preventiva relacionada con la raza. | Dependencia identificada; detalle funcional y catálogo pendientes. |
+| Health Reports | Consumo de información para generar informes PDF. | Dependencia identificada; detalle funcional del MVP pendiente. |
+
+Natural Care es el sistema visual transversal. No se cuenta aquí como un bounded context del dominio.
+
+## Care Scheduling · Consolidación funcional CS r1
+
+Fuente literal del usuario: «si pero la hora no es obligatoria», ante la propuesta de recordatorio por perro creado manualmente por el propietario, con título/fecha/hora obligatorios y notas opcionales. La corrección prevalece: no se guarda la propuesta anterior como una regla de hora obligatoria.
+
+| ID | Decisión aprobada |
+| --- | --- |
+| RN-CS-01 | Cada recordatorio pertenece a un perro. |
+| RN-CS-02 | Lo crea manualmente su propietario. |
+| RN-CS-03 | Título y fecha obligatorios. |
+| RN-CS-04 | Hora opcional. |
+| RN-CS-05 | Notas opcionales. |
+| RN-CS-06 | Sin hora: aviso en un horario general configurable, sin exigir hora en cada recordatorio. |
+| RN-CS-07 | Horario general único por propietario para todos sus perros. |
+| RN-CS-08 | Hora específica tiene prioridad; horario general solo para recordatorios sin hora, sin segundo aviso. |
+| RN-CS-09 | Al crear un recordatorio desde el perfil de un perro, se usa ese perro como contexto y se muestra su nombre y foto. |
+| RN-CS-10 | Al crear desde la vista general con varios perros, el usuario debe seleccionar el perro; no se asigna automáticamente el último que abrió. |
+| RN-CS-11 | Si el propietario tiene un solo perro, aparece preseleccionado con su identidad visible y sin un paso adicional de selección. |
+| RN-CS-12 | La lista identifica al perro de cada recordatorio por nombre y foto; un filtro mediante el carrusel de avatares permite consultar todos o un perro concreto. |
+| RN-CS-13 | Cada aviso incluye el nombre del perro y el título de la tarea. Al tocarlo, abre ese recordatorio de ese perro, aunque otro estuviera seleccionado en la aplicación. |
+| RN-CS-14 | Si varios recordatorios coinciden en el mismo momento de aviso, se agrupan por perro. Cada perro conserva su propio aviso; para varios registros se muestra su nombre y la cantidad de recordatorios, y para uno su nombre y la tarea. |
+| RN-CS-15 | Tocar un resumen de aviso abre los recordatorios coincidentes de ese perro; tocar un aviso individual abre directamente su recordatorio. |
+| RN-CS-16 | El propietario podrá editar título, fecha, hora y notas del recordatorio. Al guardar se actualiza el aviso según los nuevos datos. |
+| RN-CS-17 | Se podrá marcar un recordatorio como completado: sale de los pendientes, se conserva en Completados y se cancela su aviso si aún no se ha enviado. |
+| RN-CS-18 | El calendario reúne también los eventos registrados en Preventive Care y Health Records, además de los recordatorios de Care Scheduling. |
+| RN-CS-19 | Las vacunas y los antiparasitarios aplicados de Preventive Care aparecen en el calendario en su fecha de aplicación. |
+| RN-CS-20 | La próxima fecha opcional de Preventive Care aparece en el calendario como fecha prevista, diferenciada de una aplicación realizada. |
+| RN-CS-21 | Una nota de Health Records con fecha de evento aparece en el calendario en la fecha indicada por el usuario. |
+| RN-CS-22 | Una nota de Health Records sin fecha de evento aparece en la fecha original de creación con la etiqueta Nota registrada, sin suponer cuándo ocurrió el hecho. |
+| RN-CS-23 | Cada elemento del calendario identifica al perro y al origen. Tocar un evento de Preventive Care o Health Records abre su registro correspondiente. |
+| RN-CS-24 | Si cambia la fecha del registro de origen, el calendario refleja el cambio; si se elimina el registro, se retira su evento, sin mantener una copia independiente. |
+| RN-CS-25 | Crear desde Care Scheduling un recordatorio vinculado a próxima fecha PC con confirmación del propietario. |
+| RN-CS-26 | El calendario utiliza un punto de color para identificar el origen del evento: Health Records, Preventive Care o recordatorio. |
+| RN-CS-27 | El calendario utiliza una fotografía circular pequeña del perro asociado al evento, con foto o fallback de Dog Profile. |
+| RN-CS-28 | Al seleccionar un día, se muestra el nombre del perro, el tipo y el título de cada evento en su listado. |
+| RN-CS-29 | Una próxima fecha de Preventive Care y su recordatorio vinculado se muestran como una única entrada del calendario, con identidad del perro, punto de origen e indicador de aviso. Los eventos distintos conservan entradas separadas. |
+| RN-CS-30 | Mientras el recordatorio vinculado esté pendiente, su fecha se modifica en Preventive Care. Al guardar se actualiza el calendario y se reprograma el aviso, conservando la hora específica o usando el horario general si no tiene hora. |
+| RN-CS-31 | Si se quita la próxima fecha o se elimina el registro de origen, se cancela el aviso pendiente vinculado y desaparece la entrada prevista. Quitar únicamente la próxima fecha conserva la aplicación ya registrada en el historial. |
+| RN-CS-32 | Marcar un recordatorio vinculado como completado cambia su estado y cancela su aviso, pero no registra automáticamente una vacuna o un antiparasitario como aplicado. |
+| RN-CS-33 | Para un recordatorio vinculado se ofrece opcionalmente Registrar aplicación: abre Preventive Care con perro y producto precargados. El usuario elige la fecha real y confirma el guardado de una nueva aplicación, conservando la anterior. |
+| RN-CS-34 | Los recordatorios independientes son únicos por defecto y admiten repetición opcional elegida por el propietario. |
+| RN-CS-35 | Los recordatorios vinculados a Preventive Care siguen la próxima fecha del registro de origen, sin añadirles una repetición automática independiente. |
+| RN-CS-36 | La repetición opcional permite elegir Repetir cada N días, semanas, meses o años, con el intervalo definido por el propietario. |
+| RN-CS-37 | Cada ocurrencia de una serie se gestiona por separado. Completar una no cancela la serie; las siguientes mantienen las fechas programadas aunque una anterior quede sin completar. Completar tarde no desplaza las siguientes. |
+| RN-CS-38 | Una serie podrá repetirse sin fecha de fin o hasta una fecha elegida por el propietario, incluida esa fecha. |
+| RN-CS-39 | Al editar una serie se ofrecerán Solo esta ocurrencia o Esta y las siguientes, conservando el historial de las ya completadas. |
+| RN-CS-40 | Al cancelar una serie se ofrecerán Solo esta ocurrencia o Esta y las siguientes, con confirmación. Se cancelan sus avisos y se conserva el historial. |
+| RN-CS-41 | Si el día elegido no existe en un mes de una repetición mensual, se usa el último día de ese mes y se recupera el día original cuando exista en meses siguientes. Se aplica el mismo criterio al 29 de febrero en repeticiones anuales. |
+| RN-CS-42 | Para el MVP, los avisos se realizan mediante notificaciones de Drako en el dispositivo, sin correo ni SMS. |
+| RN-CS-43 | Si el usuario no permite notificaciones, puede seguir usando el calendario y guardando recordatorios. Drako indica que los avisos están desactivados y ofrece acceso para habilitarlos. |
+| RN-CS-44 | El horario general inicial de avisos es 7:00 a. m., modificable en ajustes. Cambiarlo reprograma únicamente los avisos pendientes de recordatorios sin hora específica. |
+| RN-CS-45 | v2: Cada recordatorio conserva una zona de referencia del cuidado. Se usa una zona habitual por defecto, inicialmente tomada del dispositivo y configurable, sin exigirla en cada formulario; puede ajustarse por perro o recordatorio cuando sea necesario. El viaje del propietario no cambia por sí solo la programación de los cuidados. |
+| RN-CS-46 | Los nuevos recordatorios pendientes admiten hoy o una fecha futura. Si se indica para hoy una hora específica que ya pasó, se solicita corregir la hora o la fecha. Los eventos históricos de Preventive Care y Health Records siguen apareciendo en el calendario. |
+| RN-CS-47 | Si se crea un recordatorio para hoy sin hora y el horario general ya pasó, se informa que se enviará un único aviso al guardar, siempre que las notificaciones estén habilitadas. |
+| RN-CS-48 | Cancelar un recordatorio único requiere confirmación, cancela cualquier aviso pendiente y conserva el recordatorio en Cancelados. |
+| RN-CS-49 | Si se cancela un recordatorio vinculado a Preventive Care, se cancela únicamente el recordatorio; la próxima fecha permanece en el calendario como prevista sin aviso y el registro preventivo se conserva. |
+| RN-CS-50 | En el MVP se permite eliminar definitivamente un recordatorio con confirmación. |
+| RN-CS-51 | Eliminar un recordatorio no elimina registros de Preventive Care ni Health Records. |
+| RN-CS-52 | Al eliminar un recordatorio se cancelan sus avisos pendientes. Si estaba vinculado, se conserva la próxima fecha de Preventive Care como evento previsto sin aviso. |
+| RN-CS-53 | Al eliminar en una serie se permite elegir Solo esta ocurrencia o Esta y las siguientes. La confirmación indica qué se eliminará y las ocurrencias anteriores se conservan. |
+| RN-CS-54 | Sin conexión se podrán consultar el calendario y los detalles de recordatorios y eventos previamente sincronizados. |
+| RN-CS-55 | Crear, editar, completar, cancelar o eliminar requiere conexión a internet, respetando el contrato general de Dog Profile. |
+| RN-CS-56 | Los avisos ya programados en ese dispositivo deben funcionar sin internet, siempre que las notificaciones estén habilitadas. |
+| RN-CS-57 | Si otro dispositivo modifica o cancela un recordatorio, el teléfono sin conexión actualiza sus avisos cuando vuelva a conectarse y sincronice. Mientras tanto conserva la última programación recibida. |
+| RN-CS-58 | El título es texto libre obligatorio, hasta 120 caracteres. Se rechaza vacío o solo espacios y se quitan espacios iniciales/finales. Si supera el límite, se avisa y se solicita corregirlo, sin recortarlo automáticamente. |
+| RN-CS-59 | Las notas son opcionales, hasta 5.000 caracteres. Solo espacios equivale a vacío; se conservan párrafos y saltos de línea. Si se supera el límite, se avisa y se solicita corregirlo, sin recortarlo automáticamente. |
+| RN-CS-60 | Al salir de un formulario con cambios sin guardar se ofrecen Seguir editando o Descartar cambios. Descartar conserva los datos y la programación originales; sin cambios se sale directamente. |
+| RN-CS-61 | Si falla el guardado se conserva el formulario, se informa del error y se permite reintentar sin duplicar recordatorios ni avisos. Solo se muestra éxito cuando se confirma el guardado. |
+| RN-CS-62 | Los recordatorios usan los estados Pendiente, Vencido, Completado y Cancelado. Estos estados no se asignan automáticamente a notas de salud ni aplicaciones ya registradas. |
+| RN-CS-63 | v2: Un recordatorio pendiente se muestra como Vencido al pasar el momento programado del cuidado si tiene hora específica, o al terminar ese día en la zona de referencia del cuidado si no tiene hora. Cambiar la zona del teléfono solo modifica la visualización, sin adelantar ni retrasar el vencimiento. El aviso general de las 7:00 a. m. no hace vencer una tarea sin hora a esa hora. |
+| RN-CS-64 | El recordatorio vinculado completado conserva su fecha de programación y estado Completado en el historial. Cambiar después la próxima fecha de Preventive Care no lo reabre ni lo reprograma. |
+| RN-CS-65 | Al cambiar la próxima fecha después de completar su recordatorio, la nueva fecha se muestra como prevista sin aviso. Si el propietario quiere un aviso, confirma un nuevo recordatorio vinculado, sin reutilizar el completado. |
+| RN-CS-66 | v2: Cuando el teléfono del propietario cambia de zona, se convierte automáticamente la hora mostrada a su hora local, conservando el instante programado del cuidado. Se muestra la referencia del cuidado y su equivalente local cuando difieren; las fechas de hechos registrados permanecen intactas. |
+| RN-CS-67 | Si viaja un perro, el propietario selecciona el perro y confirma qué recordatorios futuros se ajustan a la nueva zona. Los demás perros y el historial mantienen su referencia; una cita no cambia de zona sin selección explícita. |
+| RN-CS-68 | Los avisos se reciben en todos los dispositivos con sesión y notificaciones habilitadas, respetando la agrupación por perro y sin repetir avisos dentro de cada dispositivo. No se exige elegir un dispositivo principal. |
+| RN-CS-69 | Únicamente si una hora local no existe por adelantarse el reloj en un cambio estacional de la zona del cuidado, desplazar esa ocurrencia hacia delante por la duración del salto. Las siguientes conservan su hora habitual. No aplicar esta excepción a viajes ni cambios manuales de horario. |
+| RN-CS-70 | Únicamente si una hora local se repite por atrasarse el reloj en un cambio estacional de la zona del cuidado, usar su primera aparición y emitir un solo aviso por esa ocurrencia, respetando la agrupación por perro. No aplicar esta excepción a viajes ni cambios manuales de horario. |
+| RN-CS-71 | Una próxima fecha tendrá como máximo un recordatorio activo vinculado. Si ya existe, se abre para consultarlo o editarlo, sin crear otro. |
+| RN-CS-72 | Si un cambio manual de horario o zona del cuidado deja el aviso de hoy en el pasado, se informa al propietario y se ofrece reprogramarlo, sin enviar un aviso tardío automáticamente. Las siguientes ocurrencias mantienen la nueva configuración. Se conserva el aviso único al guardar un recordatorio nuevo para hoy sin hora cuando pasó el horario general. |
+
+[Reglas vigentes](Care_Scheduling_MVP_v1.0_en_definicion/reglas.json), [fuentes y pendientes](Care_Scheduling_MVP_v1.0_en_definicion/fuentes.json) y [contratos existentes](Care_Scheduling_MVP_v1.0_en_definicion/contratos.json). El usuario eligió «2» entre pendientes sin notificación y aviso en horario general configurable; se registra RN-CS-06. Después se aprobó un horario por propietario y prioridad de hora específica (RN-CS-07/08). No se ha fijado un valor de hora concreto.
+
+El usuario pidió diferenciar claramente los perros cuando tiene varios. PROP-CS-01, en [historial de propuestas](Care_Scheduling_MVP_v1.0_en_definicion/propuestas.json), fue aprobada con «si» y se concreta en RN-CS-09..13 de selección, lista, filtro y avisos. La posterior respuesta «si» aprueba agrupación por perro y apertura de resúmenes (RN-CS-14/15). RN-CS-13 permanece para avisos individuales. Posteriormente se aprobaron editar/completar (RN-CS-16/17) y se pidió recibir en el calendario los eventos de Preventive Care y Health Records (RN-CS-18). PROP-CS-02 fue aprobada con «si» y se concreta en RN-CS-19..24 de fechas, perro/origen, navegación y cambios/borrados; no se convierten hechos registrados en avisos por inferencia. Los contratos RN-DP-24/33 sobre fallecimiento y habilitación de programación ya existen; no se sustituyen ni se interpreta la corrección de fallecimiento como reactivación automática de recordatorios antiguos.
+
+
+El usuario aprobó crear recordatorios vinculados (RN-CS-25) y sugirió puntos de colores o miniaturas de perros para identificar eventos. [PROP-CS-03](Care_Scheduling_MVP_v1.0_en_definicion/propuestas.json) fue aprobada en el intercambio posterior con «si» y se concreta en RN-CS-26..29: color por origen, miniatura por perro, texto del día y una sola entrada para próxima fecha/recordatorio vinculados. La paleta exacta sigue pendiente. El ciclo de cambios/borrados mientras el aviso vinculado está pendiente se aprobó después con «si» (RN-CS-30/31). La fecha se gestiona en Preventive Care y el aviso se reprograma; quitar fecha o borrar origen cancela el aviso pendiente. La respuesta posterior «si ambos puntos» aprueba RN-CS-32/33: completar no registra una aplicación; se ofrece opcionalmente abrir Preventive Care con perro/producto para guardar una nueva aplicación con fecha real y confirmación, conservando la anterior. La elección posterior «2» aprueba recordatorios independientes únicos por defecto con repetición opcional (RN-CS-34), manteniendo los vinculados a PC sin repetición independiente (RN-CS-35). La respuesta posterior «aprobamos» confirma intervalos N días/semanas/meses/años y ocurrencias independientes sin desplazar las siguientes (RN-CS-36/37). La respuesta «si aprobamos varios puntos» se aplica a los dos puntos inmediatamente presentados, RN-CS-38/39 de fin y edición de serie, sin extender aprobación a otros pendientes. La respuesta «si aprobamos» confirma cancelación de series con historial y ajuste de fechas inexistentes recuperando el anclaje original (RN-CS-40/41). La respuesta posterior «si aprobamos» confirma notificaciones en dispositivo sin correo/SMS y calendario utilizable si falta permiso (RN-CS-42/43). La respuesta «inciial 7am / 2, si» corrige la propuesta de 9:00 a. m. a 7:00 a. m. y acepta la zona de cuenta (RN-CS-44/45). No se modifican permisos ni ajustes reales. La respuesta posterior «si» aprueba RN-CS-46/47: fecha de nuevos recordatorios hoy/futuro, corregir hora específica pasada y aviso único al guardar hoy sin hora si pasó horario general y hay permiso. La respuesta posterior «si aprobamos» confirma cancelar únicos con historial y mantener próxima fecha PC sin aviso al cancelar el vínculo (RN-CS-48/49). La elección posterior «2» aprueba borrar definitivamente recordatorios con confirmación, sin borrar registros PC/HR (RN-CS-50/51). El 9 de diciembre, «aprobamos ambos puntos» confirma alcance del borrado de series y cancelación de avisos, conservando próxima fecha PC prevista sin aviso (RN-CS-52/53). La respuesta posterior «si» aprueba consulta offline de datos sincronizados y cambios con internet (RN-CS-54/55). La respuesta posterior «si» aprueba avisos ya programados sin internet y cambios remotos al reconectar/sincronizar (RN-CS-56/57). La respuesta «si apruebalo» confirma título/notas con límites 120/5.000 y validaciones RN-CS-58/59. La respuesta posterior «si» confirma salida con cambios y reintento de guardado sin duplicar recordatorios/avisos (RN-CS-60/61). La respuesta posterior «si» aprueba estados y vencimiento (RN-CS-62/63): con hora, al pasar fecha/hora; sin hora, al terminar el día, sin confundir aviso 07:00 con vencimiento. CS r1 consolida los recorridos antes de diseñar. No se ejecuta ningún borrado real ni se programan notificaciones reales.
+
+
+
+Consolidación del 9 de diciembre: [CS r1](Care_Scheduling_MVP_v1.0_CS_r1/index.html) conserva RN-CS-01..63 y PROP-CS-01..03. CU-CS-01..09 y DG-CS-01..03 se asignan por primera vez como organización documental, sin atribuir nueva aprobación de requisitos. Se identifican PEND-CS-01..08 para separar casos funcionales de integración/temporalidad, alcance no aprobado, diseño y mecanismos técnicos. No se declara cerrado todo el contexto ni se crean pantallas. El siguiente paso es revisar los recorridos y resolver los casos concretos, antes del diseño.
+
+## Recuento de decisiones comprobadas
+
+### Health Records
+
+RN-HR-01..10: enfoque de notas libres, solo texto obligatorio; tipo, fecha y adjuntos opcionales; síntomas sin diagnóstico y tratamiento dentro del texto. RN-HR-11..18: eliminar con confirmación, fecha elegida por el usuario, orden descendente por fecha del evento o creación y fotografías/PDF; borrado definitivo sin papelera. RN-HR-19..21: borrar también los adjuntos con una confirmación y admitir hasta 5 archivos de 10 MB cada uno. RN-HR-22/23: conservar creación original y reordenar solo al cambiar/quitar fecha del evento. RN-HR-24..26: lectura de notas sincronizadas sin conexión, archivos offline solo si ya están en el dispositivo y escrituras con internet.
+
+Las primeras pantallas HR r1 se crearon cuando todavía estaban abiertos la recuperación de borrados y los límites de adjuntos. Se resolvieron después en HR r2..r6. Esto confirma que el trabajo no siguió un cierre completo de reglas antes de cada diseño.
+
+Siguen abiertos: texto vacío/espacios y longitud, precisión de fechas y desempates, formatos concretos de imagen, presentación de última edición/historial de cambios y mecanismos técnicos de permisos, sincronización, caché y borrado conjunto. Las reglas ya aprobadas no se vuelven a preguntar.
+
+### Preventive Care
+
+| IDs conservados | Decisión ya aceptada |
+| --- | --- |
+| RN-PC-01..03 | Vacunas y antiparasitarios aplicados; nombre libre y fecha de aplicación obligatorios. El ámbito procede también del mapa recuperado. |
+| RN-PC-04/05 | Próxima fecha manual y notas libres opcionales. |
+| RN-PC-06..08 | Fotografías/PDF opcionales; máximo 5 archivos por registro y 10 MB por archivo. |
+| RN-PC-09 | Permitir editar el registro. |
+| RN-PC-10/11 | Borrado definitivo de registro y adjuntos con una sola confirmación; cancelar conserva los datos. |
+| RN-PC-12 | Historial del más reciente al más antiguo por fecha de aplicación. |
+| RN-PC-13 | Fecha de aplicación elegida por el usuario sin preselección; hoy o pasado, nunca futura. |
+| RN-PC-14 | Próxima fecha opcional y manual, posterior a la aplicación; puede estar en el pasado al registrar información antigua y no genera recordatorio automático. |
+| RN-PC-15 | Nombre no vacío ni solo espacios; quitar espacios iniciales/finales conservando el interior. |
+| RN-PC-16 | Notas opcionales; solo espacios equivale a vacío; conservar párrafos y saltos de línea del texto. |
+| RN-PC-17 | Añadir, quitar o sustituir fotografías/PDF al editar, respetando 5 archivos y 10 MB por archivo. |
+| RN-PC-18 | Aplicar cambios solo con Guardar; cancelar conserva registro y adjuntos originales. |
+| RN-PC-19 | Avisar al salir con cambios: seguir editando o descartar; sin cambios, salir directamente. |
+| RN-PC-20 | Ante error de guardado, conservar datos/archivos del formulario e informar; reintentar sin crear duplicados. |
+| RN-PC-21 | Consulta sin conexión de historial y detalles previamente sincronizados. |
+| RN-PC-22 | Adjuntos sin conexión solo si están guardados en el dispositivo; los demás indican que necesitan conexión. |
+| RN-PC-23 | Carga fallida: no completar guardado ni mostrar éxito; identificar archivo y conservar formulario/original en edición. |
+| RN-PC-24 | Reintentar archivo fallido o quitarlo voluntariamente; no omitir automáticamente. |
+| RN-PC-25 | Nombre hasta 120 caracteres y notas hasta 5.000; avisar para corregir, sin recorte automático. |
+| RN-PC-26 | Misma fecha de aplicación: creación más reciente primero; editar notas/adjuntos no cambia el orden. |
+| RN-PC-27 | Fotografías JPG/JPEG, PNG y HEIC, además de PDF; 5 archivos y 10 MB por archivo. |
+| RN-PC-28 | Avisar de formato incompatible al seleccionarlo y permitir elegir otro, conservando el formulario. |
+| RN-PC-29 | Próxima fecha en Preventive Care; creación explícita de recordatorios en Care Scheduling; vinculación por definir en ese contexto. |
+| RN-PC-30 | Etiqueta compartida Cuidados preventivos, antes Vacunas, incluyendo vacunas y antiparasitarios. |
+| RN-PC-31 | Seleccionada la sección, compartir registros con todos sus campos/adjuntos existentes; sin seleccionarla no se comparte. Mantener lectura, 24 horas y revocación. |
+
+Se comprobaron las preguntas y sus respuestas en el chat, no solo las etiquetas de los JSON: «si» ante datos/adjuntos y «1.si / 2. si» ante gestión/orden. Estas respuestas anteceden a la generación de PC r2. No equivalen a una aprobación de todas las reglas de aplicación, de la disposición visual ni del modelo técnico.
+
+Actualización posterior al recuento: el usuario respondió «aprobamos ambos puntos» a las dos validaciones de fechas. Se registran en [PC r4 · definición funcional](Preventive_Care_MVP_v1.0_PC_r4_definicion/README.md), manteniendo intactas las doce reglas anteriores y las pantallas.
+
+La respuesta posterior «si aprobamos» confirma las validaciones de texto RN-PC-15/16. No fija límites de caracteres. La respuesta posterior «aprobamos» acepta RN-PC-17/18 de edición de adjuntos y guardar/cancelar. Otro «aprobamos» confirma RN-PC-19/20 sobre salida y errores. La siguiente respuesta «aprobamos» confirma RN-PC-21/22 de consulta offline; la escritura con internet conserva RN-DP-28. La respuesta posterior «aprobamos ambos puntos» confirma RN-PC-23/24 de cargas fallidas. La siguiente respuesta «aprobamos ambos puntos» confirma RN-PC-25/26 de límites y desempate. La siguiente respuesta «si» confirma RN-PC-27/28 de formatos y selección incompatible. La respuesta posterior «si» confirma RN-PC-29 de separación con Care Scheduling. La consolidación funcional PC r5 recoge las decisiones posteriores de contenido compartido; después se inició la definición de Care Scheduling con la hora opcional.
+
+Pendientes de integración y técnicos tras consolidar las decisiones funcionales:
+
+- Cómputo técnico de caracteres y mecanismo de «hoy»/zona temporal: vacío/espacios, límites y fechas aprobados por RN-PC-13..16/25.
+- Adjuntos: comportamiento de cargas fallidas aprobado por RN-PC-23/24; borrado físico, archivos temporales, guardado coordinado e idempotencia siguen como diseño técnico.
+- Definir mecanismos técnicos de caché, sincronización y archivos locales: la consulta offline ya está aprobada mediante RN-PC-21/22; escritura con internet conserva RN-DP-28. No se han aprobado descargas automáticas ni borradores offline.
+- RN-PC-29 fija la separación: creación explícita de recordatorios en Care Scheduling. Vinculación y efectos de cambiar/quitar próxima fecha o borrar aplicación quedaron concretados posteriormente en CS r2; sus mecanismos técnicos siguen pendientes. La etiqueta y el contenido compartido se aprobaron después mediante RN-PC-30/31; quedan pendientes sus mecanismos técnicos de acceso y archivos.
+- Tratamiento técnico de archivos, incluido HEIC: formatos y selección incompatible aprobados por RN-PC-27/28. Desempate por creación aprobado mediante RN-PC-26; coincidencia exacta de creación interna pendiente técnica. Salida/error resueltos mediante RN-PC-19/20.
+
+Las pantallas CU/UI, el agregado `PreventiveApplication`, los metadatos, la disposición de formularios y los estados de carga/error son propuestas de aplicación o técnicas. Los mecanismos de API, almacenamiento, caché, autorización y borrado coordinado se documentarán como decisiones técnicas separadas.
+
+## Trabajo posterior a CS r1
+
+Se retoma PEND-CS-01, vínculo completado y nueva previsión. [PROP-CS-04](Care_Scheduling_MVP_v1.0_en_definicion/propuestas.json) propone conservar fecha/estado del recordatorio completado, no reabrirlo al cambiar próxima fecha PC y crear otro con confirmación si se desea aviso. La respuesta posterior «si» aprueba PROP-CS-04 mediante RN-CS-64/65. RN-CS-01..63 y el paquete CS r1 no cambian. PEND-CS-01 queda parcialmente resuelto; aún hay casos de nueva aplicación/unicidad de vínculos que no se consideran aprobados. El siguiente punto es PEND-CS-02: cambios de horario/zona que dejan un aviso de hoy en el pasado.
+
+## Orden de trabajo vigente
+
+1. Usar CS r2 como base funcional y CS UI r1 como primera entrega visual de Care Scheduling; conservar todos los IDs y versiones.
+2. Revisar las pantallas y el prototipo de CS UI r1; ajustar sobre el diseño los recorridos pendientes, con trazabilidad a las reglas existentes.
+3. Completar pantallas de series, vínculo PC, ajustes y estados; cerrar los flujos progresivamente, solo en claro, conforme a la nueva autorización del usuario.
+4. Documentar los mecanismos técnicos de programación, sincronización, permisos y pruebas sin presentarlos como decisiones de negocio nuevas.
+5. Mantener fuera del alcance las funciones no aprobadas de PEND-CS-08. Growth Tracking, Breed Knowledge y Health Reports siguen sin especificación propia completa.
+
+## Evidencia de esta revisión
+
+Chat actual «Consolidar paquete de diseño Drako MVP», leído en dos páginas de diez turnos; chat de origen «Juegos populares de JavaScript», diez turnos recientes; paquetes Drako r2, HR r6 y PC r3. El mapa de los contextos restantes procede del mapa recuperado, no de supuestos catálogos ya aprobados.
+
+Turnos del chat actual que permiten recuperar las aprobaciones de Preventive Care:
+
+- `01a253cb-881c-7ad3-a27e-9d272f216208`: propuesta de datos mínimos y adjuntos.
+- `01a253d0-b2a4-79c1-b11b-fd870d230c3a`: aceptación de datos/adjuntos y preguntas de gestión/orden.
+- `01a253d3-be12-7d12-9e8e-6c1b23bd3bd4`: respuesta afirmativa a gestión y orden.
+- `01a25570-dd8f-72b2-b530-3c96f60cd10f`: continuación y generación de pantallas PC r2.
+
+Turno HR `01a244f0-f0b6-7da3-bd4a-75636d46de97`: entrega de pantallas con pendientes de eliminación y adjuntos todavía explícitos. Turnos posteriores HR r2..r6 contienen sus decisiones progresivas. La preferencia de no crear más variantes oscuras procede del turno actual `01a25826-1678-7c50-be41-052c5b9f69c6`.
+
+## Paquetes y definición actual
+
+- [Home elegido r7 · transferencia editable a Figma r1](Drako_MVP_v1.0_Home_r7_Figma_r1/index.html).
+- [Mis perros · colección y navegación vigente r1](Drako_MVP_v1.0_Mis_perros_nav_r1/README.md).
+- [Calendario semanal · selección r2](Drako_MVP_v1.0_Calendario_semanal_r2/README.md).
+- [Calendario principal · alternativas r1, tres propuestas editables en Figma](Drako_MVP_v1.0_Calendario_alternativas_r1/index.html).
+- [Home · Salud r7, Home elegido con más espacio entre contenedores](Drako_MVP_v1.0_Home_salud_r7/index.html).
+- [Home · Salud r6, navegación por perro y cuatro acciones](Drako_MVP_v1.0_Home_salud_r6/index.html).
+- [Home · Salud r5, lista lateral elegida y botón derecho](Drako_MVP_v1.0_Home_salud_r5/index.html).
+- [Home · Salud r4, paleta elegida y accesos simplificados](Drako_MVP_v1.0_Home_salud_r4/index.html).
+- [Home híbrido y botón flotante · r3, combinación y tres menús](Drako_MVP_v1.0_Home_hibrido_r3/index.html).
+- [Home · alternativas r2, tres estructuras para comparar](Drako_MVP_v1.0_Home_alternativas_r2/index.html).
+- [Home y navegación inferior · r1, propuesta visual vigente](Drako_MVP_v1.0_Home_Nav_r1/index.html).
+- [Care Scheduling · CS UI r1, primera entrega visual en claro](Care_Scheduling_MVP_v1.0_CS_UI_r1/index.html).
+- [Care Scheduling · CS r2, consolidación funcional vigente](Care_Scheduling_MVP_v1.0_CS_r2/index.html).
+- [Care Scheduling · CS r1, corte histórico](Care_Scheduling_MVP_v1.0_CS_r1/index.html).
+- [Care Scheduling · borrador y fuentes de trabajo](Care_Scheduling_MVP_v1.0_en_definicion/reglas.json).
+- [Dog Profile, autenticación y propietario · Drako r2](Drako_MVP_v1.0_consolidado_r2/index.html).
+- [Health Records · HR r6](Health_Records_MVP_v1.0_HR_r6/index.html).
+- [Preventive Care · PC r5, consolidación funcional vigente](Preventive_Care_MVP_v1.0_PC_r5_documentacion/README.md).
+- [Preventive Care · PC r4, consolidación anterior](Preventive_Care_MVP_v1.0_PC_r4_definicion/README.md).
+- [Preventive Care · PC r3, pantallas PC r2 previas a nuevas reglas](Preventive_Care_MVP_v1.0_PC_r3/index.html).
+
+Los ZIP y carpetas de revisiones anteriores se conservan. Este índice no cambia sus contenidos ni sus IDs. Los pendientes históricos de cada paquete deben interpretarse en su revisión, no como revocaciones de decisiones posteriores.
+
+## Fuentes del mapa
+
+El mensaje recuperado `c018e674-1358-499f-83a3-449d4db9f9bb` de la conversación original contiene el Context Mapping con Identity & Access, Breed Knowledge, Growth Tracking, Health Records, Preventive Care, Care Scheduling y Health Reports relacionados con Dog Profile. Es evidencia documental del mapa recuperado, no una aprobación nueva atribuida al usuario. Owner Profile aparece expresamente en DOC-01 y DOC-04 del consolidado Drako r2.
+
+La descripción histórica de Health Records como enfermedades y tratamientos queda concretada por las decisiones posteriores de esta conversación: notas flexibles RN-HR-01..26. Preventive Care conserva el nombre y la responsabilidad recuperados, sin separar vacunas y antiparasitarios en dos contextos nuevos.
+
+Health Records mantiene pendientes técnicos de sincronización/caché, borrado coordinado, permisos y proyección compartida, formatos concretos de imagen, precisión de fechas y desempates. Su funcionalidad principal no exige resolver cada una de esas elecciones técnicas antes de definir Preventive Care. No se declara una aplicación implementada ni preparación para producción.
+
+
+Actualización posterior: «si apruebo ambos puntos» confirma RN-PC-30/31 sobre Cuidados preventivos en el selector compartido y todos los campos/adjuntos existentes de sus registros. RN-DP-41 se conserva en el histórico. No se modificaron pantallas ni enlaces reales.
+
+
+PEND-CS-02: el usuario confirma reajuste automático solo ante cambio efectivo de zona, manual o por viaje (RN-CS-66). Se precisa si el teléfono debe actualizar automáticamente la zona compartida de la cuenta; no se asume permiso de cualquier dispositivo para sobrescribirla. El envío retroactivo al cambiar solo el horario general no se considera aprobado por esta respuesta.
+
+
+Revisión de zona horaria: el usuario plantea que los perros pueden no viajar con el propietario. RN-CS-45/66 se conservan históricamente, pero su aplicación está en revisión. PROP-CS-05 recomienda mantener zona del cuidado, convertir hora visible al propietario y confirmar ajustes solo para perros/recordatorios afectados. No es una nueva política aprobada. No se cambia automáticamente la zona de cuenta en esta sesión.
+
+
+Decisión posterior aprobada «si me parece bien»: PROP-CS-05 sustituye la aplicación anterior de RN-CS-45/66 mediante versión 2, conservando ambas versiones en el borrador/historial-reglas.json. RN-CS-67 exige selección de perro/recordatorios futuros para ajustar zona del cuidado; el teléfono solo convierte visualización automáticamente. Las notas anteriores que marcaban esta política en revisión son históricas. Hora general 07:00 sigue como valor común; no obliga a una zona única para todos los cuidados.
+
+
+La elección «opcion 1» aprueba RN-CS-68: avisos en todos los dispositivos con sesión y permiso, agrupación por perro y sin repetición por dispositivo; no hay dispositivo principal. PEND-CS-04 queda resuelto en destino funcional, conservando pendientes técnicos. El siguiente punto es ajustar la referencia de vencimiento de RN-CS-63 a las zonas de cuidado aprobadas, sin inferirlo silenciosamente.
+
+
+La respuesta «si confirmo» aprueba RN-CS-63 v2: vencimiento en zona del cuidado y conversión del teléfono solo visual; v1 conservada. PROP-CS-06 plantea normalización de horas inexistentes/repetidas por cambio estacional y queda pendiente de aprobación. No se añaden reglas aprobadas por inferencia ni se modifica CS r1.
+
+
+La respuesta «si solo en esos casos bien en especificos» aprueba PROP-CS-06 mediante RN-CS-69/70, estrictamente para horas inexistentes/repetidas por cambio estacional de zona del cuidado. PEND-CS-03 queda resuelto funcionalmente; no se extienden excepciones a viajes o cambios manuales. Historial RN-CS-45/63/66 v2 y CS r1 intactos.
+
+
+La respuesta «aprobamos ambos puntos» confirma RN-CS-71/72: vínculo activo único por próxima fecha y cambios manuales que dejan aviso de hoy pasado sin envío retroactivo, con información y opción de reprogramar. Se mantiene RN-CS-47 para creación de hoy sin hora y RN-CS-69/70 para casos estacionales específicos. Se prepara CS r2 conservando CS r1.
+
+## Consolidación vigente CS r2
+
+[CS r2](Care_Scheduling_MVP_v1.0_CS_r2/index.html) sustituye al borrador como referencia documental publicada de Care Scheduling. Conserva 72 IDs, los nueve casos y el historial de versiones. Los párrafos cronológicos anteriores que llaman pendientes a decisiones ya resueltas describen su momento histórico. El estado actual detallado está en [las ocho fichas de seguimiento](Care_Scheduling_MVP_v1.0_CS_r2/datos/pendientes.json): separan resolución funcional, diseño, implementación y funciones no aprobadas. No son ocho preguntas obligatorias nuevas. Los diagramas DG-CS-01..03 se reutilizan desde CS r1 como vistas parciales; las precisiones nuevas constan en reglas y tablas.
+
+## Diseño de Care Scheduling en curso
+
+[CS UI r1 · galería](Care_Scheduling_MVP_v1.0_CS_UI_r1/index.html) contiene 18 pantallas/estados y un [prototipo local](Care_Scheduling_MVP_v1.0_CS_UI_r1/prototipo.html). El usuario aprobó V09/V10 y pidió empezar los diseños ahora, para mejorar y cerrar flujos después. Las diez decisiones de presentación se conservan en datos/decisiones-presentacion.json con fuente literal. El [estado sencillo](Care_Scheduling_MVP_v1.0_CS_UI_r1/DONDE-ESTAMOS.md) y los [pendientes de revisión](Care_Scheduling_MVP_v1.0_CS_UI_r1/PENDIENTES-DE-REVISION.md) orientan el trabajo siguiente. CS r2 y Vistas r1..r5 se conservan intactos; las menciones anteriores a esperar antes de diseñar describen la etapa previa. Nuevas pantallas solo en claro. SVGs importables, sin .fig nativo ni importación Figma realizada debido a cuota de la integración.
+
+## Home y navegación global · primera propuesta
+
+Petición literal: «ahora creemos el home y el bottom nav». Se crearon UI-HOME-01 y la referencia UI-NAV-01; se mantienen IDs anteriores mediante variantes nuevas de Mis perros, Calendario y Cuenta. PROP-NAV-01/02 y PROP-HOME-01/02 registran lo propuesto, sin aprobación inferida ni nuevas reglas RN. La revisión de las pantallas y del prototipo guiará los ajustes siguientes. Los informes del paquete verifican la demo visual; no declaran funcionalidades implementadas ni cierre global del MVP.
+
+## Alternativas del Home · r2
+
+Petición literal: «dame otras alternativas del home no me convence». UI-HOME-01 se conserva con seis variantes alt-a/b/c; PROP-HOME-ALT-A/B/C registran tres propuestas no seleccionadas. El usuario también indicó que no veía Home en Figma: los archivos anteriores no habían sido importados, por cuota observada de la integración. Esta revisión tampoco afirma importación ni .fig nativo. La siguiente elección es una estructura o combinación sobre la cual seguir refinando.
+
+## Home híbrido y menú de creación · r3
+
+La preferencia parcial se registra en PROP-HOME-HIB-01, sin cambiar las fuentes de r2. PROP-FAB-01/02/03 son propuestas de lista, paleta y hoja inferior; aún no seleccionadas. UI-NAV-02 se añade para el menú de creación. UI-HOME-01 y UI-NAV-01 permanecen. Las opciones se limitan a Agendar recordatorio (CS), Nota de salud (HR) y Registrar cuidado preventivo (PC), conservando la diferencia entre planificación y aplicación real. Los flujos de guardado y contextos pendientes no se declaran cerrados.
+
+## Home · Salud r4 y selección de la paleta
+
+Fuente literal: «nos quedamos con el boton flotante de la segunda pero optimiza el home hay botones que se repiten en salud me parece bien ahi debe aparecer la salud actual del perro o los perros perfiles ya aparece y mis perros». Se selecciona PROP-FAB-02 con contenido v1 conservado; el estado anterior de r3 queda histórico. PROP-HOME-SALUD-01 documenta la composición solicitada y sus límites. UI-HOME-02 incorpora una lectura agregada de HR/PC; no crea un contexto de negocio ni un estado clínico. Creación queda en una paleta; Perfiles en Mis perros; Prevención aplicada aparece en Salud y la próxima fecha en Agenda. Las reglas de fecha, propiedad y fuente se conservan.
+
+## Home · Salud r5 · corrección de selección
+
+Fuente literal: «no, me quedo con la lista lateral pon el boton a un costado  y el home me gusta como lo haz ordenado esta mejorpero cambialo a lista lateral». Se acepta el orden visual de r4 y se selecciona PROP-FAB-01 v1. La selección de PROP-FAB-02 en r4 queda histórica. Botón en el costado derecho por decisión visual rutinaria; no se cambia Salud, Agenda, filtros ni reglas. Se conservan fuentes/manifest de r4 e historial completo de PROP-HOME-SALUD-01 v1/v2 en r5.
+
+## Navegación y cuatro accesos · r6
+
+Fuente literal: «en mis perros debe aparecer cuando es mas d eun perro si no se pondra el nombre del perro registrado, asimismo podemos ingresar nota de salud, ingresar enfermedad, ingresar peso, y agendar». PROP-NAV-DOG-01 y PROP-CREATE-04 registran la petición. Se conservan los IDs; UI-HR-02 añade variantes enfermedad-* y UI-GT-01 se asigna por primera vez como borrador de peso. No se crea una ficha clínica estructurada ni nuevas reglas RN; el valor positivo se apoya en RN-DP-07 y la conservación del historial/último peso en RN-DP-08/09/69. Las fechas y reglas completas de Growth Tracking requieren definición posterior.
+
+
+## Ajuste visual del Home · 11 de diciembre de 2026
+
+Fuente literal del usuario: «bien nos quedamos con ese home dale unos pequeños espacios entre los contendores que se vea mas propesiona se ven muuy juntos». Se elige r6 como base y se documenta el ajuste de espaciado en r7. Esta elección no cierra las reglas pendientes de Growth Tracking ni la brecha entre RN-DP-68 y las notas flexibles de Health Records.
+
+
+## Calendario principal · tres alternativas · 11 de diciembre de 2026
+
+Petición literal: «dame el diseño de las 3 alternativas». UI-CS-01 conserva su ID y añade variantes alt-a-mes, alt-b-semana y alt-c-agenda; PROP-CS-ALT-A/B/C v1 son propuestas sin elección nueva. Tres frames 393 × 852 en claro, con textos editables, instancias, auto-layout y tokens Natural Care existentes. La comprobación de Figma fue satisfactoria y los diseños se crearon en el archivo existente. No se modifica el Home ni se cierran reglas pendientes. Controles de apertura del mes, historial, filtros y Agendar todavía sin conexiones de clics en estas tres propuestas.
+
+
+## Elección de Calendario y entrada Mis perros · 11 de diciembre de 2026
+
+Fuente literal: «me gusta la segunda empecemos con esa, ahora la de mis perros cuals ería?». Se selecciona PROP-CS-ALT-B v1; se mantiene el ID UI-CS-01 y los límites del prototipo pendiente. Se muestra la colección UI-DP-01/lista-nav reutilizando tarjetas y Recuerdos ya definidos, con la barra actual. La petición no cambia Dog Profile ni aprueba reglas nuevas. La versión Figma previa a la selección es 2431776673587450336 y la posterior es 2431789523559606818.
+
+
+## Home elegido r7 en Figma · 11 de diciembre de 2026
+
+Petición literal: «bien las pantallas del home que definimos estan en el figma? si no es asi ponlas por favor». Se verificó su ausencia y se añadieron 18 composiciones editables en la sección 102:2290; Home principal 103:2415. Se mantuvo el paquete local r7 intacto, IDs UI y revisiones fuente. Se guardó versión Figma 2431848108014887753. Solo claro, fotos circulares y sin 3D. No se agregaron conexiones nativas de clics ni nuevas reglas.

@@ -1,0 +1,528 @@
+{
+  "version": "DDD v0.2",
+  "status": "Candidatos técnicos; no implementación ni nuevas reglas de negocio",
+  "models": {
+    "identity-access": {
+      "aggregateCandidates": [
+        "Account"
+      ],
+      "scope": "Separar identidad/cuenta de OwnerProfile; vínculo mediante AccountId. Sesiones, credenciales y desafíos se concretarán según proveedor.",
+      "constraints": [
+        {
+          "constraint": "Correo/password, Google y Apple; no cerrar proveedor de autenticación desde las pantallas.",
+          "ruleRefs": [
+            "RN-IA-01",
+            "RN-IA-20"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "OTP de seis dígitos según especificación; 10 minutos para verificación/recuperación, espera de reenvío 30 s y cinco intentos incorrectos por código. No convertir RN-IA-22..25 en aprobaciones.",
+          "ruleRefs": [
+            "RN-IA-03",
+            "RN-IA-15",
+            "RN-IA-16",
+            "RN-IA-17",
+            "RN-IA-18"
+          ],
+          "enforcementLayer": "domain"
+        }
+      ],
+      "pending": [
+        "RN-IA-05/13/14 conservan evidencia sin respuesta individual específica.",
+        "No igualar AccountId y OwnerId ni tratar JWT como entidad de negocio."
+      ],
+      "portCandidates": [
+        "IdentityProvider",
+        "AccountDirectory",
+        "SessionRevocation",
+        "AccountDeletionCoordinator"
+      ],
+      "eventCandidates": [
+        {
+          "name": "AccountVerified",
+          "ruleRefs": [
+            "RN-IA-02",
+            "RN-IA-03"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        },
+        {
+          "name": "AccountDeletionRequested",
+          "ruleRefs": [
+            "RN-IA-11",
+            "RN-IA-12"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        },
+        {
+          "name": "AccountDeleted",
+          "ruleRefs": [
+            "RN-IA-12"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        }
+      ]
+    },
+    "owner-profile": {
+      "aggregateCandidates": [
+        "OwnerProfile"
+      ],
+      "fields": {
+        "ownerId": "OwnerId",
+        "accountId": "AccountId",
+        "firstName": "Requerido",
+        "lastName": "Requerido",
+        "country": "Opcional"
+      },
+      "constraints": [
+        {
+          "constraint": "Se puede usar Drako sin país y sin perros registrados.",
+          "ruleRefs": [
+            "RN-OP-03",
+            "RN-OP-06",
+            "RN-OP-07",
+            "RN-OP-10"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "Sin foto personalizada del propietario; avatar derivado de iniciales.",
+          "ruleRefs": [
+            "RN-OP-04",
+            "RN-OP-11"
+          ],
+          "enforcementLayer": "consulta/presentación"
+        }
+      ],
+      "pending": [
+        "Algoritmo de iniciales y detalles del vínculo de identidad."
+      ],
+      "portCandidates": [
+        "OwnerProfileRepository",
+        "OwnerIdentityLookup"
+      ],
+      "eventCandidates": [
+        {
+          "name": "OwnerProfileUpdated",
+          "ruleRefs": [
+            "RN-OP-08"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        }
+      ]
+    },
+    "health-records": {
+      "aggregateCandidates": [
+        "HealthNote"
+      ],
+      "fields": {
+        "noteId": "HealthNoteId propuesto",
+        "dogId": "DogId externo",
+        "body": "Único dato visible obligatorio",
+        "type": "Opcional: enfermedad, consulta, alergia, cirugía o análisis",
+        "eventDate": "Fecha de calendario opcional",
+        "createdAt": "Registro original, no editable por el usuario",
+        "updatedAt": "Detalle técnico propuesto",
+        "attachments": "Referencias dependientes de la nota"
+      },
+      "constraints": [
+        {
+          "constraint": "Texto libre: no exigir diagnóstico, síntomas separados, tratamientos, episodios o estado activo/resuelto.",
+          "ruleRefs": [
+            "RN-HR-01",
+            "RN-HR-02",
+            "RN-HR-03",
+            "RN-HR-04",
+            "RN-HR-05",
+            "RN-HR-06"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "Hasta cinco adjuntos, fotografías/PDF, 10 MB por archivo. No copiar automáticamente los formatos de imagen de PC.",
+          "ruleRefs": [
+            "RN-HR-17",
+            "RN-HR-20",
+            "RN-HR-21"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "Editar conserva creación original; reubicar solo si cambia o se quita fecha del evento.",
+          "ruleRefs": [
+            "RN-HR-22",
+            "RN-HR-23"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "Borrado definitivo con adjuntos y confirmación única.",
+          "ruleRefs": [
+            "RN-HR-18",
+            "RN-HR-19"
+          ],
+          "enforcementLayer": "dominio + coordinación de aplicación/almacenamiento"
+        }
+      ],
+      "pending": [
+        "Texto solo espacios y longitud máxima sin decidir.",
+        "Desempate y comparación entre fecha de calendario e instante de creación.",
+        "Formatos específicos de imagen y convención MB/MiB.",
+        "No existe un agregado Disease aprobado."
+      ],
+      "portCandidates": [
+        "HealthNoteRepository",
+        "HealthAttachmentStorage",
+        "DogProfileAccessV1"
+      ],
+      "eventCandidates": [
+        {
+          "name": "HealthNoteCreated",
+          "ruleRefs": [
+            "RN-HR-01",
+            "RN-HR-02"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        },
+        {
+          "name": "HealthNoteUpdated",
+          "ruleRefs": [
+            "RN-HR-08",
+            "RN-HR-22",
+            "RN-HR-23"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        },
+        {
+          "name": "HealthNoteDeleted",
+          "ruleRefs": [
+            "RN-HR-18",
+            "RN-HR-19"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        }
+      ]
+    },
+    "preventive-care": {
+      "aggregateCandidates": [
+        "PreventiveCareRecord"
+      ],
+      "namingStatus": "Nuevo nombre técnico propuesto; no sustituye ningún ID RN-PC.",
+      "fields": {
+        "recordId": "PreventiveCareRecordId propuesto",
+        "dogId": "DogId externo",
+        "kind": "Vacuna o antiparasitario",
+        "productName": "Texto libre requerido",
+        "appliedOn": "Fecha de aplicación requerida",
+        "nextDueOn": "Fecha manual opcional",
+        "notes": "Opcionales",
+        "attachments": "Referencias dependientes del registro"
+      },
+      "constraints": [
+        {
+          "constraint": "Aplicación hoy o pasada; próxima fecha posterior a aplicación, incluso si ambas son históricas.",
+          "ruleRefs": [
+            "RN-PC-13",
+            "RN-PC-14"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "Nombre no vacío ni solo espacios; trim exterior; máximo 120 caracteres. Notas opcionales, máximo 5.000.",
+          "ruleRefs": [
+            "RN-PC-15",
+            "RN-PC-16",
+            "RN-PC-25"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "Hasta cinco adjuntos, 10 MB, JPG/JPEG/PNG/HEIC/PDF.",
+          "ruleRefs": [
+            "RN-PC-07",
+            "RN-PC-08",
+            "RN-PC-27"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "Guardar próxima fecha no crea un recordatorio; crear aviso requiere acción explícita en CS.",
+          "ruleRefs": [
+            "RN-PC-29",
+            "RN-CS-25"
+          ],
+          "enforcementLayer": "domain"
+        }
+      ],
+      "pending": [
+        "Límite agregado/adjuntos y coordinación de upload/borrado.",
+        "No dar un registro nuevo por guardado si falla algún adjunto: conservar original al editar (RN-PC-23/24)."
+      ],
+      "portCandidates": [
+        "PreventiveCareRecordRepository",
+        "PreventiveAttachmentStorage",
+        "NextDueQuery"
+      ],
+      "eventCandidates": [
+        {
+          "name": "PreventiveCareRecorded",
+          "ruleRefs": [
+            "RN-PC-01",
+            "RN-PC-03"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        },
+        {
+          "name": "PreventiveCareUpdated",
+          "ruleRefs": [
+            "RN-PC-09"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        },
+        {
+          "name": "PreventiveNextDateChanged",
+          "ruleRefs": [
+            "RN-PC-14",
+            "RN-PC-29",
+            "RN-CS-30"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        },
+        {
+          "name": "PreventiveNextDateRemoved",
+          "ruleRefs": [
+            "RN-PC-14",
+            "RN-CS-31"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        },
+        {
+          "name": "PreventiveCareDeleted",
+          "ruleRefs": [
+            "RN-PC-10",
+            "RN-CS-31"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        }
+      ]
+    },
+    "growth-tracking": {
+      "aggregateCandidates": [
+        "WeightMeasurement"
+      ],
+      "namingStatus": "Hipótesis mínima, contexto todavía sin definición completa.",
+      "knownFields": {
+        "dogId": "DogId externo",
+        "weight": "Medición positiva en kg"
+      },
+      "constraints": [
+        {
+          "constraint": "Peso inicial crea primer registro y el perfil consulta el último; conservar historial.",
+          "ruleRefs": [
+            "RN-DP-07",
+            "RN-DP-08",
+            "RN-DP-09",
+            "RN-DP-69"
+          ],
+          "enforcementLayer": "domain"
+        }
+      ],
+      "pending": [
+        "Fecha/precisión/edición/eliminación y criterio exacto de última medición.",
+        "No cerrar su modelo desde UI-GT-01 ni copiar políticas de fecha de HR o CS."
+      ],
+      "portCandidates": [
+        "WeightMeasurementRepository (condicionado a reglas)"
+      ],
+      "eventCandidates": [
+        {
+          "name": "WeightRecorded (condicionado)",
+          "ruleRefs": [
+            "RN-DP-07",
+            "RN-DP-08",
+            "RN-DP-09",
+            "RN-DP-69"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        }
+      ]
+    },
+    "care-scheduling": {
+      "aggregateCandidates": [
+        "Reminder",
+        "ReminderSeries"
+      ],
+      "namingStatus": "Propuesta nueva. La separación serie/ocurrencia y sus transacciones quedan por validar.",
+      "valueObjectCandidates": [
+        "ReminderId",
+        "DogId",
+        "ReminderTitle",
+        "LocalDate",
+        "OptionalLocalTime",
+        "CareTimeZone",
+        "RecurrenceRule",
+        "PreventiveCareOriginReference"
+      ],
+      "constraints": [
+        {
+          "constraint": "Perro, título y fecha requeridos; hora y notas opcionales.",
+          "ruleRefs": [
+            "RN-CS-01",
+            "RN-CS-03",
+            "RN-CS-04",
+            "RN-CS-05"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "Título trim/no blanco hasta 120; notas opcionales hasta 5.000 sin truncamiento.",
+          "ruleRefs": [
+            "RN-CS-58",
+            "RN-CS-59"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "Con hora, aviso específico; sin hora usa horario general inicial 07:00 configurable. La tarea sin hora no vence a las 07:00.",
+          "ruleRefs": [
+            "RN-CS-06",
+            "RN-CS-08",
+            "RN-CS-44",
+            "RN-CS-63"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "Zona del cuidado preservada; viaje del propietario cambia representación local, no su programación.",
+          "ruleRefs": [
+            "RN-CS-45",
+            "RN-CS-66",
+            "RN-CS-67"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "Vínculos PC sin repetición independiente; completar no registra aplicación; uno activo por próxima fecha.",
+          "ruleRefs": [
+            "RN-CS-32",
+            "RN-CS-35",
+            "RN-CS-71"
+          ],
+          "enforcementLayer": "domain"
+        }
+      ],
+      "stateModel": {
+        "functionalStates": [
+          "Pendiente",
+          "Vencido",
+          "Completado",
+          "Cancelado"
+        ],
+        "proposal": "Evaluar Vencido con un reloj/referencia temporal como condición del pendiente. No cerrar si se persiste o deriva antes de diseñar la política temporal.",
+        "ruleRefs": [
+          "RN-CS-62",
+          "RN-CS-63"
+        ]
+      },
+      "queries": [
+        "Calendario unificado como proyección de HR/PC/CS con referencia al origen; nunca un segundo historial clínico independiente."
+      ],
+      "pending": [
+        "Identidad estable de ocurrencias y referencia a revisiones de próxima fecha PC.",
+        "Concurrencia, idempotencia y coordinación de todos los avisos/dispositivos.",
+        "Conversión fecha sin hora vs instante, reglas estacionales RN-CS-69/70."
+      ],
+      "portCandidates": [
+        "ReminderRepository",
+        "ReminderSeriesRepository",
+        "CarePreferencesRepository",
+        "CareClock",
+        "TimeZoneResolver",
+        "DeviceNotificationScheduler"
+      ],
+      "eventCandidates": [
+        {
+          "name": "ReminderCreated",
+          "ruleRefs": [
+            "RN-CS-01",
+            "RN-CS-02",
+            "RN-CS-03"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        },
+        {
+          "name": "ReminderUpdated",
+          "ruleRefs": [
+            "RN-CS-16"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        },
+        {
+          "name": "ReminderCompleted",
+          "ruleRefs": [
+            "RN-CS-17",
+            "RN-CS-32"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        },
+        {
+          "name": "ReminderCancelled",
+          "ruleRefs": [
+            "RN-CS-48",
+            "RN-CS-49"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        },
+        {
+          "name": "ReminderDeleted",
+          "ruleRefs": [
+            "RN-CS-50",
+            "RN-CS-52"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        },
+        {
+          "name": "ReminderSeriesChanged",
+          "ruleRefs": [
+            "RN-CS-39",
+            "RN-CS-40",
+            "RN-CS-53"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        },
+        {
+          "name": "LinkedReminderDateSynchronized",
+          "ruleRefs": [
+            "RN-CS-30",
+            "RN-CS-64",
+            "RN-CS-65"
+          ],
+          "status": "Propuesta técnica; no emitido"
+        }
+      ]
+    },
+    "breed-knowledge": {
+      "aggregateCandidates": [],
+      "known": "Referencia de raza y acceso a información preventiva; admitir mestizo/desconocida.",
+      "pending": [
+        "No inventar un catálogo, motor de recomendaciones, dosis o reglas clínicas."
+      ],
+      "portCandidates": [
+        "BreedKnowledgeQuery (condicionado al catálogo)"
+      ],
+      "eventCandidates": []
+    },
+    "health-reports": {
+      "aggregateCandidates": [],
+      "known": "Contexto identificado para informes PDF.",
+      "pending": [
+        "Alcance, permisos, fuentes y política de generación. No inventar un agregado Report solo por crear una carpeta."
+      ],
+      "portCandidates": [],
+      "eventCandidates": []
+    }
+  },
+  "detail": "05-other-contexts.md",
+  "implementationStatus": "Sin código; modelos candidatos"
+}

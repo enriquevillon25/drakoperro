@@ -1,0 +1,2726 @@
+{
+  "warning": "Vigente no significa necesariamente aprobación individual del usuario: consultar tipo_evidencia y propuestas de cada registro. RN-IA-22..25 siguen como propuestas. No se renumeran IDs.",
+  "rules": {
+    "RN-DP-01": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-01",
+        "texto_original": "Cada perro tendrá un identificador único.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Cada perro tendrá un identificador único.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-02": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-02",
+        "texto_original": "Nombre, raza y sexo serán obligatorios para crear el perfil.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Nombre, raza y sexo serán obligatorios para crear el perfil.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-03": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-03",
+        "texto_original": "Los datos complementarios serán opcionales.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Los datos complementarios serán opcionales.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-04": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-04",
+        "texto_original": "Se podrán registrar perros mestizos o de raza desconocida.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Se podrán registrar perros mestizos o de raza desconocida.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-05": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-05",
+        "texto_original": "La edad se calculará automáticamente a partir de la fecha de nacimiento.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La edad se calculará automáticamente a partir de la fecha de nacimiento.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-06": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-06",
+        "texto_original": "La fecha de nacimiento no podrá ser futura.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La fecha de nacimiento no podrá ser futura.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-07": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-07",
+        "texto_original": "El peso y la altura deberán ser mayores que cero.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El peso y la altura deberán ser mayores que cero.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-08": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-08",
+        "texto_original": "El peso inicial generará el primer registro en Growth Tracking.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El peso inicial generará el primer registro en Growth Tracking.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-09": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-09",
+        "texto_original": "El peso mostrado en el perfil corresponderá al último registro de peso.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El peso mostrado en el perfil corresponderá al último registro de peso.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-10": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-10",
+        "texto_original": "El modelo 3D realista se asignará automáticamente según la raza.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "post-MVP",
+        "aplicacion_mvp": "No aplica al MVP. Conservar para futura implementación.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-11": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-11",
+        "texto_original": "Si no existe un modelo 3D específico, se utilizará uno genérico.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "post-MVP",
+        "aplicacion_mvp": "No aplica al MVP. Conservar para futura implementación.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-12": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-12",
+        "texto_original": "La fotografía de perfil será independiente del modelo 3D.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente_parcial",
+        "aplicacion_mvp": "Foto independiente vigente; relación con 3D post-MVP.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-13": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-13",
+        "texto_original": "El modelo 3D permitirá rotación 360° y zoom.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "post-MVP",
+        "aplicacion_mvp": "No aplica al MVP. Conservar para futura implementación.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-14": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-14",
+        "texto_original": "El tipo de discapacidad se habilitará cuando se indique que el perro tiene alguna discapacidad.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El tipo de discapacidad se habilitará cuando se indique que el perro tiene alguna discapacidad.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-15": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-15",
+        "texto_original": "La fecha de fallecimiento no podrá ser futura ni anterior al nacimiento, cuando este se conozca.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La fecha de fallecimiento no podrá ser futura ni anterior al nacimiento, cuando este se conozca.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-16": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-16",
+        "texto_original": "Un propietario podrá registrar perros sin límite.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Un propietario podrá registrar perros sin límite.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-17": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-17",
+        "texto_original": "Cada perro tendrá un único propietario.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Cada perro tendrá un único propietario.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-18": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-18",
+        "texto_original": "Un propietario no podrá registrar dos perros con el mismo nombre.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Un propietario no podrá registrar dos perros con el mismo nombre.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-19": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-19",
+        "texto_original": "No se permitirá transferir la propiedad de un perro durante el MVP.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "No se permitirá transferir la propiedad de un perro durante el MVP.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-20": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-20",
+        "texto_original": "Se permitirá modificar la raza y se actualizará automáticamente el modelo 3D.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente_parcial",
+        "aplicacion_mvp": "Cambiar raza vigente; actualización del modelo 3D post-MVP.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-21": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-21",
+        "texto_original": "Cada perro podrá tener un máximo de cinco fotografías adicionales, sin contar la fotografía de perfil.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Cada perro podrá tener un máximo de cinco fotografías adicionales, sin contar la fotografía de perfil.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-22": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-22",
+        "texto_original": "La eliminación del perfil será definitiva.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La eliminación del perfil será definitiva.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-23": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-23",
+        "texto_original": "Al registrar el fallecimiento del perro, se conservará todo su historial.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Al registrar el fallecimiento del perro, se conservará todo su historial.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-24": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-24",
+        "texto_original": "Al registrar el fallecimiento, se desactivarán sus recordatorios pendientes.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Al registrar el fallecimiento, se desactivarán sus recordatorios pendientes.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-25": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-25",
+        "texto_original": "Todos los perfiles serán privados por defecto.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Todos los perfiles serán privados por defecto.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-26": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-26",
+        "texto_original": "El propietario podrá compartir información del perfil.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El propietario podrá compartir información del perfil.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-27": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-27",
+        "texto_original": "Se permitirá consultar los datos previamente sincronizados sin conexión a Internet.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Se permitirá consultar los datos previamente sincronizados sin conexión a Internet.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-28": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-28",
+        "texto_original": "La creación, modificación y eliminación de datos requerirá conexión a Internet.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La creación, modificación y eliminación de datos requerirá conexión a Internet.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-29": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-29",
+        "texto_original": "Solamente el propietario podrá modificar los datos del perro.",
+        "mensaje_fuente": "1476a97b-7c5e-4d27-a989-9d9e3268ca29",
+        "turno_fuente": "12bbb309-460a-49df-92fb-c8bd793f3511",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Solamente el propietario podrá modificar los datos del perro.",
+        "version_fuente": "1.0",
+        "decision_usuario": "12bbb309-460a-49df-92fb-c8bd793f3511"
+      }
+    },
+    "RN-DP-30": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-30",
+        "texto_original": "La eliminación definitiva del perro incluirá todos sus datos asociados: enfermedades, vacunas, peso, fotografías y calendario.",
+        "mensaje_fuente": "8802826e-1213-4281-8560-6814cc7430ef",
+        "turno_fuente": "b344aad8-88eb-4c8a-b8c9-6756bb908f20",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La eliminación definitiva del perro incluirá todos sus datos asociados: enfermedades, vacunas, peso, fotografías y calendario.",
+        "version_fuente": "1.0",
+        "decision_usuario": "b344aad8-88eb-4c8a-b8c9-6756bb908f20"
+      }
+    },
+    "RN-DP-31": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-31",
+        "texto_original": "El propietario podrá compartir el perfil mediante un enlace privado de solo lectura.",
+        "mensaje_fuente": "8802826e-1213-4281-8560-6814cc7430ef",
+        "turno_fuente": "b344aad8-88eb-4c8a-b8c9-6756bb908f20",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El propietario podrá compartir el perfil mediante un enlace privado de solo lectura.",
+        "version_fuente": "1.0",
+        "decision_usuario": "b344aad8-88eb-4c8a-b8c9-6756bb908f20"
+      }
+    },
+    "RN-DP-32": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-32",
+        "texto_original": "Se podrá corregir o eliminar la fecha de fallecimiento.",
+        "mensaje_fuente": "8802826e-1213-4281-8560-6814cc7430ef",
+        "turno_fuente": "b344aad8-88eb-4c8a-b8c9-6756bb908f20",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Se podrá corregir o eliminar la fecha de fallecimiento.",
+        "version_fuente": "1.0",
+        "decision_usuario": "b344aad8-88eb-4c8a-b8c9-6756bb908f20"
+      }
+    },
+    "RN-DP-33": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-33",
+        "texto_original": "Al eliminar la fecha de fallecimiento, se habilitará nuevamente la programación de recordatorios.",
+        "mensaje_fuente": "8802826e-1213-4281-8560-6814cc7430ef",
+        "turno_fuente": "b344aad8-88eb-4c8a-b8c9-6756bb908f20",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Al eliminar la fecha de fallecimiento, se habilitará nuevamente la programación de recordatorios.",
+        "version_fuente": "1.0",
+        "decision_usuario": "b344aad8-88eb-4c8a-b8c9-6756bb908f20"
+      }
+    },
+    "RN-DP-34": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-34",
+        "texto_original": "El perfil y el historial de un perro fallecido seguirán siendo editables.",
+        "mensaje_fuente": "8802826e-1213-4281-8560-6814cc7430ef",
+        "turno_fuente": "b344aad8-88eb-4c8a-b8c9-6756bb908f20",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El perfil y el historial de un perro fallecido seguirán siendo editables.",
+        "version_fuente": "1.0",
+        "decision_usuario": "b344aad8-88eb-4c8a-b8c9-6756bb908f20"
+      }
+    },
+    "RN-DP-35": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-35",
+        "texto_original": "Los nombres distinguirán entre mayúsculas y minúsculas. Por ejemplo, Max, max y MAX podrán coexistir.",
+        "mensaje_fuente": "8802826e-1213-4281-8560-6814cc7430ef",
+        "turno_fuente": "b344aad8-88eb-4c8a-b8c9-6756bb908f20",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Los nombres distinguirán entre mayúsculas y minúsculas. Por ejemplo, Max, max y MAX podrán coexistir.",
+        "version_fuente": "1.0",
+        "decision_usuario": "b344aad8-88eb-4c8a-b8c9-6756bb908f20"
+      }
+    },
+    "RN-DP-36": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-36",
+        "texto_original": "El propietario podrá ordenar sus perros de forma personalizada.",
+        "mensaje_fuente": "1940ecf1-88ad-4cc6-b10c-b37330eb7127",
+        "turno_fuente": "2ee6f4ec-387d-4439-a6af-f67dde5195da",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El propietario podrá ordenar sus perros de forma personalizada.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2ee6f4ec-387d-4439-a6af-f67dde5195da"
+      }
+    },
+    "RN-DP-37": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-37",
+        "texto_original": "El propietario seleccionará qué información desea compartir mediante el enlace privado.",
+        "mensaje_fuente": "1940ecf1-88ad-4cc6-b10c-b37330eb7127",
+        "turno_fuente": "2ee6f4ec-387d-4439-a6af-f67dde5195da",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El propietario seleccionará qué información desea compartir mediante el enlace privado.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2ee6f4ec-387d-4439-a6af-f67dde5195da"
+      }
+    },
+    "RN-DP-38": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-38",
+        "texto_original": "Los enlaces compartidos caducarán automáticamente después de 24 horas.",
+        "mensaje_fuente": "1940ecf1-88ad-4cc6-b10c-b37330eb7127",
+        "turno_fuente": "2ee6f4ec-387d-4439-a6af-f67dde5195da",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Los enlaces compartidos caducarán automáticamente después de 24 horas.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2ee6f4ec-387d-4439-a6af-f67dde5195da"
+      }
+    },
+    "RN-DP-39": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-39",
+        "texto_original": "Los perros fallecidos aparecerán en una sección independiente denominada «Recuerdos».",
+        "mensaje_fuente": "1940ecf1-88ad-4cc6-b10c-b37330eb7127",
+        "turno_fuente": "2ee6f4ec-387d-4439-a6af-f67dde5195da",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Los perros fallecidos aparecerán en una sección independiente denominada «Recuerdos».",
+        "version_fuente": "1.0",
+        "decision_usuario": "2ee6f4ec-387d-4439-a6af-f67dde5195da"
+      }
+    },
+    "RN-DP-40": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-40",
+        "texto_original": "Si se elimina la fecha de fallecimiento, el perro regresará a la lista de perros activos.",
+        "mensaje_fuente": "1940ecf1-88ad-4cc6-b10c-b37330eb7127",
+        "turno_fuente": "2ee6f4ec-387d-4439-a6af-f67dde5195da",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Si se elimina la fecha de fallecimiento, el perro regresará a la lista de perros activos.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2ee6f4ec-387d-4439-a6af-f67dde5195da"
+      }
+    },
+    "RN-DP-41": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-41",
+        "texto_original": "El propietario podrá compartir secciones completas: perfil, salud, vacunas, peso y fotografías.",
+        "mensaje_fuente": "c018e674-1358-499f-83a3-449d4db9f9bb",
+        "turno_fuente": "17c7b145-081e-492c-9721-6e72e9fb678c",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El propietario podrá compartir secciones completas: perfil, salud, vacunas, peso y fotografías.",
+        "version_fuente": "1.0",
+        "decision_usuario": "17c7b145-081e-492c-9721-6e72e9fb678c"
+      }
+    },
+    "RN-DP-42": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-42",
+        "texto_original": "Cada perro podrá tener un único enlace compartido activo.",
+        "mensaje_fuente": "c018e674-1358-499f-83a3-449d4db9f9bb",
+        "turno_fuente": "17c7b145-081e-492c-9721-6e72e9fb678c",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Cada perro podrá tener un único enlace compartido activo.",
+        "version_fuente": "1.0",
+        "decision_usuario": "17c7b145-081e-492c-9721-6e72e9fb678c"
+      }
+    },
+    "RN-DP-43": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-43",
+        "texto_original": "El destinatario podrá consultar el enlace desde cualquier navegador sin registrarse.",
+        "mensaje_fuente": "c018e674-1358-499f-83a3-449d4db9f9bb",
+        "turno_fuente": "17c7b145-081e-492c-9721-6e72e9fb678c",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El destinatario podrá consultar el enlace desde cualquier navegador sin registrarse.",
+        "version_fuente": "1.0",
+        "decision_usuario": "17c7b145-081e-492c-9721-6e72e9fb678c"
+      }
+    },
+    "RN-DP-44": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-44",
+        "texto_original": "Los perros recién registrados aparecerán al final de la lista.",
+        "mensaje_fuente": "c018e674-1358-499f-83a3-449d4db9f9bb",
+        "turno_fuente": "17c7b145-081e-492c-9721-6e72e9fb678c",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Los perros recién registrados aparecerán al final de la lista.",
+        "version_fuente": "1.0",
+        "decision_usuario": "17c7b145-081e-492c-9721-6e72e9fb678c"
+      }
+    },
+    "RN-DP-45": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-45",
+        "texto_original": "Los perfiles de perros fallecidos mostrarán sus fotografías, pero no el modelo 3D.",
+        "mensaje_fuente": "c018e674-1358-499f-83a3-449d4db9f9bb",
+        "turno_fuente": "17c7b145-081e-492c-9721-6e72e9fb678c",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente_parcial",
+        "aplicacion_mvp": "Fotos en Recuerdos vigentes; restricción 3D conservada para post-MVP.",
+        "version_fuente": "1.0",
+        "decision_usuario": "17c7b145-081e-492c-9721-6e72e9fb678c"
+      }
+    },
+    "RN-DP-46": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-46",
+        "texto_original": "La sociabilidad con personas y con otros perros se registrará de forma independiente.",
+        "mensaje_fuente": "c018e674-1358-499f-83a3-449d4db9f9bb",
+        "turno_fuente": "17c7b145-081e-492c-9721-6e72e9fb678c",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La sociabilidad con personas y con otros perros se registrará de forma independiente.",
+        "version_fuente": "1.0",
+        "decision_usuario": "17c7b145-081e-492c-9721-6e72e9fb678c"
+      }
+    },
+    "RN-DP-47": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-47",
+        "texto_original": "Si existe un enlace compartido activo, el propietario deberá revocarlo antes de generar otro.",
+        "mensaje_fuente": "5f66107f-8b16-4904-befe-9cbab4dd5f52",
+        "turno_fuente": "169d9787-1ccf-444c-9f9e-a76a40b9f11d",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Si existe un enlace compartido activo, el propietario deberá revocarlo antes de generar otro.",
+        "version_fuente": "1.0",
+        "decision_usuario": "169d9787-1ccf-444c-9f9e-a76a40b9f11d"
+      }
+    },
+    "RN-DP-48": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-48",
+        "texto_original": "El destinatario visualizará la información actualizada del perro mientras el enlace permanezca vigente.",
+        "mensaje_fuente": "5f66107f-8b16-4904-befe-9cbab4dd5f52",
+        "turno_fuente": "169d9787-1ccf-444c-9f9e-a76a40b9f11d",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El destinatario visualizará la información actualizada del perro mientras el enlace permanezca vigente.",
+        "version_fuente": "1.0",
+        "decision_usuario": "169d9787-1ccf-444c-9f9e-a76a40b9f11d"
+      }
+    },
+    "RN-DP-49": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-49",
+        "texto_original": "Al eliminar una fecha de fallecimiento, el perro regresará al final de la lista de perros activos.",
+        "mensaje_fuente": "5f66107f-8b16-4904-befe-9cbab4dd5f52",
+        "turno_fuente": "169d9787-1ccf-444c-9f9e-a76a40b9f11d",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Al eliminar una fecha de fallecimiento, el perro regresará al final de la lista de perros activos.",
+        "version_fuente": "1.0",
+        "decision_usuario": "169d9787-1ccf-444c-9f9e-a76a40b9f11d"
+      }
+    },
+    "RN-DP-50": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-50",
+        "texto_original": "El propietario podrá seleccionar un máximo de tres temperamentos.",
+        "mensaje_fuente": "5f66107f-8b16-4904-befe-9cbab4dd5f52",
+        "turno_fuente": "169d9787-1ccf-444c-9f9e-a76a40b9f11d",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El propietario podrá seleccionar un máximo de tres temperamentos.",
+        "version_fuente": "1.0",
+        "decision_usuario": "169d9787-1ccf-444c-9f9e-a76a40b9f11d"
+      }
+    },
+    "RN-DP-51": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-51",
+        "texto_original": "La sociabilidad con personas y perros tendrá cuatro niveles independientes.",
+        "mensaje_fuente": "5f66107f-8b16-4904-befe-9cbab4dd5f52",
+        "turno_fuente": "169d9787-1ccf-444c-9f9e-a76a40b9f11d",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La sociabilidad con personas y perros tendrá cuatro niveles independientes.",
+        "version_fuente": "1.0",
+        "decision_usuario": "169d9787-1ccf-444c-9f9e-a76a40b9f11d"
+      }
+    },
+    "RN-DP-52": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-52",
+        "texto_original": "El propietario podrá alternar entre fotografía y modelo 3D.",
+        "mensaje_fuente": "2ef7d63a-7056-4b71-b304-14bcb4ff58b1",
+        "turno_fuente": "d1ce599b-3235-4167-8596-0d1cef6d4e21",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "post-MVP",
+        "aplicacion_mvp": "No aplica al MVP. Conservar para futura implementación.",
+        "version_fuente": "1.1",
+        "decision_usuario": "d1ce599b-3235-4167-8596-0d1cef6d4e21"
+      }
+    },
+    "RN-DP-53": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-53",
+        "texto_original": "El perfil mostrará su porcentaje de completitud.",
+        "mensaje_fuente": "2ef7d63a-7056-4b71-b304-14bcb4ff58b1",
+        "turno_fuente": "d1ce599b-3235-4167-8596-0d1cef6d4e21",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El perfil mostrará su porcentaje de completitud. Ponderaciones por grupos aprobadas; granularidad y redondeo pendientes.",
+        "version_fuente": "1.1",
+        "decision_usuario": "d1ce599b-3235-4167-8596-0d1cef6d4e21"
+      }
+    },
+    "RN-DP-54": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-54",
+        "texto_original": "El porcentaje se recalculará al actualizar los datos correspondientes.",
+        "mensaje_fuente": "2ef7d63a-7056-4b71-b304-14bcb4ff58b1",
+        "turno_fuente": "d1ce599b-3235-4167-8596-0d1cef6d4e21",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El porcentaje se recalculará al actualizar los datos correspondientes. Ponderaciones por grupos aprobadas; granularidad y redondeo pendientes.",
+        "version_fuente": "1.1",
+        "decision_usuario": "d1ce599b-3235-4167-8596-0d1cef6d4e21"
+      }
+    },
+    "RN-DP-55": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-55",
+        "texto_original": "Los campos no aplicables no reducirán la completitud.",
+        "mensaje_fuente": "2ef7d63a-7056-4b71-b304-14bcb4ff58b1",
+        "turno_fuente": "d1ce599b-3235-4167-8596-0d1cef6d4e21",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Los campos no aplicables no reducirán la completitud. Ponderaciones por grupos aprobadas; granularidad y redondeo pendientes.",
+        "version_fuente": "1.1",
+        "decision_usuario": "d1ce599b-3235-4167-8596-0d1cef6d4e21"
+      }
+    },
+    "RN-DP-56": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-56",
+        "texto_original": "Se podrá cambiar rápidamente entre perros activos.",
+        "mensaje_fuente": "2ef7d63a-7056-4b71-b304-14bcb4ff58b1",
+        "turno_fuente": "d1ce599b-3235-4167-8596-0d1cef6d4e21",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Se podrá cambiar rápidamente entre perros activos.",
+        "version_fuente": "1.1",
+        "decision_usuario": "d1ce599b-3235-4167-8596-0d1cef6d4e21"
+      }
+    },
+    "RN-DP-57": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-57",
+        "texto_original": "Los perfiles conmemorativos no mostrarán modelos 3D.",
+        "mensaje_fuente": "2ef7d63a-7056-4b71-b304-14bcb4ff58b1",
+        "turno_fuente": "d1ce599b-3235-4167-8596-0d1cef6d4e21",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente_parcial",
+        "aplicacion_mvp": "Perfil conmemorativo sin 3D; selector 3D aplazado en todos los perfiles.",
+        "version_fuente": "1.1",
+        "decision_usuario": "d1ce599b-3235-4167-8596-0d1cef6d4e21"
+      }
+    },
+    "RN-DP-58": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-58",
+        "texto_original": "Al abrir el perfil se mostrará inicialmente la fotografía.",
+        "mensaje_fuente": "2ef7d63a-7056-4b71-b304-14bcb4ff58b1",
+        "turno_fuente": "d1ce599b-3235-4167-8596-0d1cef6d4e21",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente_parcial",
+        "aplicacion_mvp": "Foto al abrir vigente; no existe alternancia con 3D en MVP.",
+        "version_fuente": "1.1",
+        "decision_usuario": "d1ce599b-3235-4167-8596-0d1cef6d4e21"
+      }
+    },
+    "RN-DP-59": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-59",
+        "texto_original": "Si no existe fotografía personalizada, se mostrará la imagen predeterminada de la raza.",
+        "mensaje_fuente": "2ef7d63a-7056-4b71-b304-14bcb4ff58b1",
+        "turno_fuente": "d1ce599b-3235-4167-8596-0d1cef6d4e21",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Si no existe fotografía personalizada, se mostrará la imagen predeterminada de la raza.",
+        "version_fuente": "1.1",
+        "decision_usuario": "d1ce599b-3235-4167-8596-0d1cef6d4e21"
+      }
+    },
+    "RN-DP-60": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-60",
+        "texto_original": "El perfil se persistirá únicamente al finalizar los cuatro pasos del registro.",
+        "mensaje_fuente": "2ef7d63a-7056-4b71-b304-14bcb4ff58b1",
+        "turno_fuente": "d1ce599b-3235-4167-8596-0d1cef6d4e21",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El perfil se persistirá únicamente al finalizar los cuatro pasos del registro.",
+        "version_fuente": "1.1",
+        "decision_usuario": "d1ce599b-3235-4167-8596-0d1cef6d4e21"
+      }
+    },
+    "RN-DP-61": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-61",
+        "texto_original": "Si el usuario abandona el registro antes de finalizar, no se creará ningún perfil.",
+        "mensaje_fuente": "2ef7d63a-7056-4b71-b304-14bcb4ff58b1",
+        "turno_fuente": "d1ce599b-3235-4167-8596-0d1cef6d4e21",
+        "tipo_evidencia": "derivada_de_guardado_final",
+        "estado": "vigente",
+        "aplicacion_mvp": "Si el usuario abandona el registro antes de finalizar, no se creará ningún perfil.",
+        "version_fuente": "1.1",
+        "decision_usuario": "d1ce599b-3235-4167-8596-0d1cef6d4e21"
+      }
+    },
+    "RN-DP-62": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-62",
+        "texto_original": "La fotografía principal se mostrará en formato circular.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La fotografía principal se mostrará en formato circular.",
+        "version_fuente": "1.2",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-DP-63": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-63",
+        "texto_original": "Los datos complementarios se organizarán en pantallas independientes.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Los datos complementarios se organizarán en pantallas independientes.",
+        "version_fuente": "1.2",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-DP-64": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-64",
+        "texto_original": "Existirá un único acceso general para editar el perfil.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Existirá un único acceso general para editar el perfil.",
+        "version_fuente": "1.2",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-DP-65": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-65",
+        "texto_original": "La pantalla de edición permitirá acceder a cada sección independientemente.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La pantalla de edición permitirá acceder a cada sección independientemente.",
+        "version_fuente": "1.2",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-DP-66": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-66",
+        "texto_original": "El perfil mostrará un resumen de la próxima vacuna.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El perfil mostrará un resumen de la próxima vacuna.",
+        "version_fuente": "1.2",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-DP-67": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-67",
+        "texto_original": "El perfil mostrará la próxima aplicación de antipulgas.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El perfil mostrará la próxima aplicación de antipulgas.",
+        "version_fuente": "1.2",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-DP-68": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-68",
+        "texto_original": "El perfil mostrará el resumen de enfermedades activas.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El perfil mostrará el resumen de enfermedades activas.",
+        "version_fuente": "1.2",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-DP-69": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-69",
+        "texto_original": "El perfil mostrará la última medición de peso.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El perfil mostrará la última medición de peso.",
+        "version_fuente": "1.2",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-DP-70": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-70",
+        "texto_original": "El perfil ofrecerá acceso a las recomendaciones preventivas por raza.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El perfil ofrecerá acceso a las recomendaciones preventivas por raza.",
+        "version_fuente": "1.2",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-DP-71": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-71",
+        "texto_original": "El listado de perros utilizará tarjetas horizontales con avatar circular.",
+        "mensaje_fuente": "69658194-6a3b-49eb-8fb9-5f443b40982b",
+        "turno_fuente": "db61a214-1aa1-4731-8f79-c9430fdb40dc",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El listado de perros utilizará tarjetas horizontales con avatar circular. Actualización r2 solicitada por el usuario: varios perros conservan tarjetas horizontales; uno solo dispone de tarjeta destacada mayor. Se preserva el texto original y el ID.",
+        "version_fuente": "MVP v1.0 / consolidación final",
+        "decision_usuario": "db61a214-1aa1-4731-8f79-c9430fdb40dc"
+      }
+    },
+    "RN-DP-72": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-72",
+        "texto_original": "El selector rápido utilizará un carrusel horizontal de avatares.",
+        "mensaje_fuente": "69658194-6a3b-49eb-8fb9-5f443b40982b",
+        "turno_fuente": "db61a214-1aa1-4731-8f79-c9430fdb40dc",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El selector rápido utilizará un carrusel horizontal de avatares.",
+        "version_fuente": "MVP v1.0 / consolidación final",
+        "decision_usuario": "db61a214-1aa1-4731-8f79-c9430fdb40dc"
+      }
+    },
+    "RN-DP-73": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-73",
+        "texto_original": "Al finalizar el registro se mostrará una confirmación de éxito.",
+        "mensaje_fuente": "69658194-6a3b-49eb-8fb9-5f443b40982b",
+        "turno_fuente": "db61a214-1aa1-4731-8f79-c9430fdb40dc",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Al finalizar el registro se mostrará una confirmación de éxito.",
+        "version_fuente": "MVP v1.0 / consolidación final",
+        "decision_usuario": "db61a214-1aa1-4731-8f79-c9430fdb40dc"
+      }
+    },
+    "RN-DP-74": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-74",
+        "texto_original": "Desde la confirmación se accederá al perfil recién creado.",
+        "mensaje_fuente": "69658194-6a3b-49eb-8fb9-5f443b40982b",
+        "turno_fuente": "db61a214-1aa1-4731-8f79-c9430fdb40dc",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Desde la confirmación se accederá al perfil recién creado.",
+        "version_fuente": "MVP v1.0 / consolidación final",
+        "decision_usuario": "db61a214-1aa1-4731-8f79-c9430fdb40dc"
+      }
+    },
+    "RN-DP-75": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-DP-75",
+        "texto_original": "Al alcanzar el 100% se mostrará el estado «Perfil completado».",
+        "mensaje_fuente": "69658194-6a3b-49eb-8fb9-5f443b40982b",
+        "turno_fuente": "db61a214-1aa1-4731-8f79-c9430fdb40dc",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Al alcanzar el 100% se mostrará el estado «Perfil completado».",
+        "version_fuente": "MVP v1.0 / consolidación final",
+        "decision_usuario": "db61a214-1aa1-4731-8f79-c9430fdb40dc"
+      }
+    },
+    "RN-IA-01": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-01",
+        "texto_original": "El usuario podrá registrarse mediante correo y contraseña, Google o Apple.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El usuario podrá registrarse mediante correo y contraseña, Google o Apple.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-IA-02": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-02",
+        "texto_original": "El correo electrónico deberá estar verificado.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El correo electrónico deberá estar verificado.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-IA-03": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-03",
+        "texto_original": "La verificación manual del correo utilizará un código de seis dígitos.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La verificación manual del correo utilizará un código de seis dígitos.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-IA-04": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-04",
+        "texto_original": "La contraseña tendrá un mínimo de ocho caracteres.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La contraseña tendrá un mínimo de ocho caracteres.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-IA-05": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-05",
+        "texto_original": "El correo electrónico deberá ser único dentro del sistema.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente_sin_respuesta_especifica",
+        "estado": "vigente",
+        "aplicacion_mvp": "El correo electrónico deberá ser único dentro del sistema.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-IA-06": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-06",
+        "texto_original": "La recuperación de contraseña se realizará mediante un código enviado al correo.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La recuperación de contraseña se realizará mediante un código enviado al correo.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-IA-07": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-07",
+        "texto_original": "La sesión permanecerá iniciada al cerrar la aplicación.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La sesión permanecerá iniciada al cerrar la aplicación.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-IA-08": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-08",
+        "texto_original": "La sesión finalizará cuando el usuario cierre sesión o esta sea invalidada.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La sesión finalizará cuando el usuario cierre sesión o esta sea invalidada.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-IA-09": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-09",
+        "texto_original": "La vinculación de cuentas con diferentes proveedores se pospone para una futura versión.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "post-MVP",
+        "aplicacion_mvp": "La vinculación de cuentas con diferentes proveedores se pospone para una futura versión.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-IA-10": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-10",
+        "texto_original": "El usuario podrá cambiar su correo electrónico verificando previamente el nuevo correo.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El usuario podrá cambiar su correo electrónico verificando previamente el nuevo correo.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-IA-11": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-11",
+        "texto_original": "La eliminación de la cuenta requerirá confirmación y nueva autenticación.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La eliminación de la cuenta requerirá confirmación y nueva autenticación.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-IA-12": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-12",
+        "texto_original": "La eliminación de la cuenta incluirá todos los perros y datos asociados.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "La eliminación de la cuenta incluirá todos los perros y datos asociados.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-IA-13": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-13",
+        "texto_original": "El usuario deberá aceptar los términos y condiciones y conocer la política de privacidad.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente_sin_respuesta_especifica",
+        "estado": "vigente",
+        "aplicacion_mvp": "El usuario deberá aceptar los términos y condiciones y conocer la política de privacidad.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-IA-14": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-14",
+        "texto_original": "Las cuentas registradas mediante Google o Apple no requerirán una contraseña propia de la aplicación.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente_sin_respuesta_especifica",
+        "estado": "vigente",
+        "aplicacion_mvp": "Las cuentas registradas mediante Google o Apple no requerirán una contraseña propia de la aplicación.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-IA-15": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-15",
+        "texto_original": "El código de verificación del correo caducará después de 10 minutos.",
+        "mensaje_fuente": "f6d5d2b9-52ac-4437-a698-89e8186752de",
+        "turno_fuente": "d35bfe2b-39b1-4e77-b552-14ee2291eddb",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El código de verificación del correo caducará después de 10 minutos.",
+        "version_fuente": "1.0",
+        "decision_usuario": "d35bfe2b-39b1-4e77-b552-14ee2291eddb"
+      }
+    },
+    "RN-IA-16": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-16",
+        "texto_original": "El código de recuperación de contraseña caducará después de 10 minutos.",
+        "mensaje_fuente": "f6d5d2b9-52ac-4437-a698-89e8186752de",
+        "turno_fuente": "d35bfe2b-39b1-4e77-b552-14ee2291eddb",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El código de recuperación de contraseña caducará después de 10 minutos.",
+        "version_fuente": "1.0",
+        "decision_usuario": "d35bfe2b-39b1-4e77-b552-14ee2291eddb"
+      }
+    },
+    "RN-IA-17": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-17",
+        "texto_original": "El usuario deberá esperar 30 segundos para solicitar otro código.",
+        "mensaje_fuente": "f6d5d2b9-52ac-4437-a698-89e8186752de",
+        "turno_fuente": "d35bfe2b-39b1-4e77-b552-14ee2291eddb",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El usuario deberá esperar 30 segundos para solicitar otro código.",
+        "version_fuente": "1.0",
+        "decision_usuario": "d35bfe2b-39b1-4e77-b552-14ee2291eddb"
+      }
+    },
+    "RN-IA-18": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-18",
+        "texto_original": "Se permitirán como máximo cinco intentos incorrectos por código.",
+        "mensaje_fuente": "f6d5d2b9-52ac-4437-a698-89e8186752de",
+        "turno_fuente": "d35bfe2b-39b1-4e77-b552-14ee2291eddb",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Se permitirán como máximo cinco intentos incorrectos por código.",
+        "version_fuente": "1.0",
+        "decision_usuario": "d35bfe2b-39b1-4e77-b552-14ee2291eddb"
+      }
+    },
+    "RN-IA-19": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-19",
+        "texto_original": "Se permitirá mantener sesiones simultáneas en varios dispositivos.",
+        "mensaje_fuente": "f6d5d2b9-52ac-4437-a698-89e8186752de",
+        "turno_fuente": "d35bfe2b-39b1-4e77-b552-14ee2291eddb",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Se permitirá mantener sesiones simultáneas en varios dispositivos.",
+        "version_fuente": "1.0",
+        "decision_usuario": "d35bfe2b-39b1-4e77-b552-14ee2291eddb"
+      }
+    },
+    "RN-IA-20": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-20",
+        "texto_original": "Si el correo ya está registrado mediante otro proveedor, se solicitará acceder con el método original.",
+        "mensaje_fuente": "f6d5d2b9-52ac-4437-a698-89e8186752de",
+        "turno_fuente": "d35bfe2b-39b1-4e77-b552-14ee2291eddb",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Si el correo ya está registrado mediante otro proveedor, se solicitará acceder con el método original.",
+        "version_fuente": "1.0",
+        "decision_usuario": "d35bfe2b-39b1-4e77-b552-14ee2291eddb"
+      }
+    },
+    "RN-IA-21": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-21",
+        "texto_original": "Al recuperar la contraseña, se invalidarán todas las sesiones anteriores.",
+        "mensaje_fuente": "f6d5d2b9-52ac-4437-a698-89e8186752de",
+        "turno_fuente": "d35bfe2b-39b1-4e77-b552-14ee2291eddb",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Al recuperar la contraseña, se invalidarán todas las sesiones anteriores.",
+        "version_fuente": "1.0",
+        "decision_usuario": "d35bfe2b-39b1-4e77-b552-14ee2291eddb"
+      }
+    },
+    "RN-IA-22": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-22",
+        "texto_original": "Al generar un nuevo código, se invalidará el anterior.",
+        "mensaje_fuente": "f6d5d2b9-52ac-4437-a698-89e8186752de",
+        "turno_fuente": "d35bfe2b-39b1-4e77-b552-14ee2291eddb",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "propuesta_no_aprobada",
+        "aplicacion_mvp": "Pendiente de aprobación. Al generar un nuevo código, se invalidará el anterior.",
+        "version_fuente": "1.0",
+        "decision_usuario": ""
+      }
+    },
+    "RN-IA-23": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-23",
+        "texto_original": "Cada código podrá utilizarse una única vez.",
+        "mensaje_fuente": "f6d5d2b9-52ac-4437-a698-89e8186752de",
+        "turno_fuente": "d35bfe2b-39b1-4e77-b552-14ee2291eddb",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "propuesta_no_aprobada",
+        "aplicacion_mvp": "Pendiente de aprobación. Cada código podrá utilizarse una única vez.",
+        "version_fuente": "1.0",
+        "decision_usuario": ""
+      }
+    },
+    "RN-IA-24": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-24",
+        "texto_original": "Al alcanzar cinco intentos incorrectos, el código quedará invalidado.",
+        "mensaje_fuente": "f6d5d2b9-52ac-4437-a698-89e8186752de",
+        "turno_fuente": "d35bfe2b-39b1-4e77-b552-14ee2291eddb",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "propuesta_no_aprobada",
+        "aplicacion_mvp": "Pendiente de aprobación. Al alcanzar cinco intentos incorrectos, el código quedará invalidado.",
+        "version_fuente": "1.0",
+        "decision_usuario": ""
+      }
+    },
+    "RN-IA-25": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-IA-25",
+        "texto_original": "Se limitará la cantidad de solicitudes de códigos por cuenta y dispositivo para prevenir abusos.",
+        "mensaje_fuente": "f6d5d2b9-52ac-4437-a698-89e8186752de",
+        "turno_fuente": "d35bfe2b-39b1-4e77-b552-14ee2291eddb",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "propuesta_no_aprobada",
+        "aplicacion_mvp": "Pendiente de aprobación. Se limitará la cantidad de solicitudes de códigos por cuenta y dispositivo para prevenir abusos.",
+        "version_fuente": "1.0",
+        "decision_usuario": ""
+      }
+    },
+    "RN-OP-01": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-OP-01",
+        "texto_original": "Cada propietario tendrá un identificador único.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Cada propietario tendrá un identificador único.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-OP-02": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-OP-02",
+        "texto_original": "El nombre y los apellidos serán obligatorios.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El nombre y los apellidos serán obligatorios.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-OP-03": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-OP-03",
+        "texto_original": "El país de residencia podrá completarse posteriormente.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El país de residencia podrá completarse posteriormente.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-OP-04": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-OP-04",
+        "texto_original": "El propietario no tendrá una fotografía de perfil personalizada.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El propietario no tendrá una fotografía de perfil personalizada.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-OP-05": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-OP-05",
+        "texto_original": "Después del registro se ofrecerá registrar el primer perro.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Después del registro se ofrecerá registrar el primer perro.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-OP-06": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-OP-06",
+        "texto_original": "El propietario podrá omitir el registro del primer perro.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El propietario podrá omitir el registro del primer perro.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-OP-07": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-OP-07",
+        "texto_original": "Se podrá utilizar la aplicación sin tener perros registrados.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Se podrá utilizar la aplicación sin tener perros registrados.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-OP-08": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-OP-08",
+        "texto_original": "El propietario podrá modificar sus datos personales.",
+        "mensaje_fuente": "774e3a0f-10a5-49c6-b57b-07782a175cbe",
+        "turno_fuente": "2dece8a4-7304-4117-821d-9f19dae47980",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El propietario podrá modificar sus datos personales.",
+        "version_fuente": "1.0",
+        "decision_usuario": "2dece8a4-7304-4117-821d-9f19dae47980"
+      }
+    },
+    "RN-OP-09": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-OP-09",
+        "texto_original": "Después de crear y verificar la cuenta, se mostrará una pantalla opcional para seleccionar el país de residencia.",
+        "mensaje_fuente": "f6d5d2b9-52ac-4437-a698-89e8186752de",
+        "turno_fuente": "d35bfe2b-39b1-4e77-b552-14ee2291eddb",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "Después de crear y verificar la cuenta, se mostrará una pantalla opcional para seleccionar el país de residencia.",
+        "version_fuente": "1.0",
+        "decision_usuario": "d35bfe2b-39b1-4e77-b552-14ee2291eddb"
+      }
+    },
+    "RN-OP-10": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-OP-10",
+        "texto_original": "El propietario podrá omitir la selección del país.",
+        "mensaje_fuente": "f6d5d2b9-52ac-4437-a698-89e8186752de",
+        "turno_fuente": "d35bfe2b-39b1-4e77-b552-14ee2291eddb",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El propietario podrá omitir la selección del país.",
+        "version_fuente": "1.0",
+        "decision_usuario": "d35bfe2b-39b1-4e77-b552-14ee2291eddb"
+      }
+    },
+    "RN-OP-11": {
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "record": {
+        "id": "RN-OP-11",
+        "texto_original": "El avatar del propietario se generará utilizando sus iniciales.",
+        "mensaje_fuente": "f6d5d2b9-52ac-4437-a698-89e8186752de",
+        "turno_fuente": "d35bfe2b-39b1-4e77-b552-14ee2291eddb",
+        "tipo_evidencia": "definicion_asistente",
+        "estado": "vigente",
+        "aplicacion_mvp": "El avatar del propietario se generará utilizando sus iniciales.",
+        "version_fuente": "1.0",
+        "decision_usuario": "d35bfe2b-39b1-4e77-b552-14ee2291eddb"
+      }
+    },
+    "RN-PC-01": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-01",
+        "regla": "El contexto gestiona registros de vacunas aplicadas y antiparasitarios administrados.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-datos-y-adjuntos-pc-2026-12-07"
+      }
+    },
+    "RN-PC-02": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-02",
+        "regla": "El nombre de la vacuna o del producto es obligatorio y se registra como texto libre.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-datos-y-adjuntos-pc-2026-12-07"
+      }
+    },
+    "RN-PC-03": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-03",
+        "regla": "La fecha de aplicación es obligatoria y la introduce el usuario.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-datos-y-adjuntos-pc-2026-12-07"
+      }
+    },
+    "RN-PC-04": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-04",
+        "regla": "La próxima fecha es opcional y la introduce el usuario; no se exige para guardar.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-datos-y-adjuntos-pc-2026-12-07"
+      }
+    },
+    "RN-PC-05": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-05",
+        "regla": "Las notas son opcionales y se registran como texto libre.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-datos-y-adjuntos-pc-2026-12-07"
+      }
+    },
+    "RN-PC-06": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-06",
+        "regla": "Se permiten fotografías y PDF como adjuntos opcionales.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-datos-y-adjuntos-pc-2026-12-07"
+      }
+    },
+    "RN-PC-07": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-07",
+        "regla": "Cada registro admite hasta 5 archivos adjuntos en total.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-datos-y-adjuntos-pc-2026-12-07"
+      }
+    },
+    "RN-PC-08": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-08",
+        "regla": "Cada archivo adjunto admite hasta 10 MB.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-datos-y-adjuntos-pc-2026-12-07"
+      }
+    },
+    "RN-PC-09": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-09",
+        "regla": "Cada registro podrá editarse.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-gestion-orden-pc-2026-12-07"
+      }
+    },
+    "RN-PC-10": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-10",
+        "regla": "Se podrá eliminar definitivamente cada registro junto con sus fotografías y PDF adjuntos.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-gestion-orden-pc-2026-12-07"
+      }
+    },
+    "RN-PC-11": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-11",
+        "regla": "La eliminación requerirá una sola confirmación previa que informe del borrado definitivo; cancelar conserva el registro.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-gestion-orden-pc-2026-12-07"
+      }
+    },
+    "RN-PC-12": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-12",
+        "regla": "El historial se mostrará del más reciente al más antiguo según la fecha de aplicación.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-gestion-orden-pc-2026-12-07"
+      }
+    },
+    "RN-PC-13": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-13",
+        "regla": "La fecha de aplicación es obligatoria, la elige el usuario sin valor preseleccionado y puede ser hoy o una fecha pasada; no puede ser futura.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-fechas-pc-2026-12-08"
+      }
+    },
+    "RN-PC-14": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-14",
+        "regla": "La próxima fecha es opcional y manual. Si se indica, debe ser posterior a la fecha de aplicación. Puede estar en el pasado al registrar información histórica, sin impedir guardar ni generar un recordatorio automático.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-fechas-pc-2026-12-08"
+      }
+    },
+    "RN-PC-15": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-15",
+        "regla": "El nombre de la vacuna o del producto no puede estar vacío ni contener solo espacios. Se eliminan los espacios al principio y al final, conservando el contenido interior.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-textos-pc-2026-12-08"
+      }
+    },
+    "RN-PC-16": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-16",
+        "regla": "Las notas son opcionales. Si contienen solo espacios se tratan como vacías; si contienen texto se conservan sus párrafos y saltos de línea.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-textos-pc-2026-12-08"
+      }
+    },
+    "RN-PC-17": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-17",
+        "regla": "Al editar un registro se podrán añadir, quitar o sustituir fotografías y PDF, respetando el máximo de 5 archivos y 10 MB por archivo.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-edicion-adjuntos-pc-2026-12-08"
+      }
+    },
+    "RN-PC-18": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-18",
+        "regla": "Los cambios de edición se aplican únicamente al pulsar Guardar. Si se cancela la edición se conservan el registro y sus adjuntos originales.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-edicion-adjuntos-pc-2026-12-08"
+      }
+    },
+    "RN-PC-19": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-19",
+        "regla": "Al intentar salir de un formulario con cambios sin guardar, se ofrecen Seguir editando o Descartar cambios. Si no hay cambios, se sale directamente.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-salida-errores-pc-2026-12-08"
+      }
+    },
+    "RN-PC-20": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-20",
+        "regla": "Si falla el guardado se mantienen los datos y archivos seleccionados en el formulario, se informa que no se pudo guardar y se permite reintentar sin crear registros duplicados.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-salida-errores-pc-2026-12-08"
+      }
+    },
+    "RN-PC-21": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-21",
+        "regla": "Sin conexión se podrán consultar el historial y los detalles de registros previamente sincronizados.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-consulta-offline-pc-2026-12-08"
+      }
+    },
+    "RN-PC-22": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-22",
+        "regla": "Sin conexión solo se podrán abrir fotografías y PDF ya guardados en el dispositivo. Para los demás adjuntos se indicará que necesitan conexión.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-consulta-offline-pc-2026-12-08"
+      }
+    },
+    "RN-PC-23": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-23",
+        "regla": "Si falla la carga de algún adjunto, no se completa el guardado ni se muestra éxito. Se indica cuál falló y se conserva el formulario. Al editar, el registro original se mantiene hasta completar el guardado.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-carga-fallida-pc-2026-12-08"
+      }
+    },
+    "RN-PC-24": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-24",
+        "regla": "Ante un adjunto cuya carga falla, el usuario podrá reintentar ese archivo o quitarlo voluntariamente y volver a guardar con los restantes. Nunca se omite un archivo automáticamente.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-carga-fallida-pc-2026-12-08"
+      }
+    },
+    "RN-PC-25": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-25",
+        "regla": "El nombre de la vacuna o producto admite hasta 120 caracteres y las notas hasta 5.000. Si se supera el límite, se avisa y se solicita corregir el texto, sin recortarlo automáticamente.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-limites-orden-pc-2026-12-08"
+      }
+    },
+    "RN-PC-26": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-26",
+        "regla": "Cuando varios registros tienen la misma fecha de aplicación, se muestra primero el creado más recientemente. Editar notas o adjuntos no cambia ese orden.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-limites-orden-pc-2026-12-08"
+      }
+    },
+    "RN-PC-27": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-27",
+        "regla": "Se admiten fotografías JPG/JPEG, PNG y HEIC, además de documentos PDF, respetando los límites de 5 archivos por registro y 10 MB por archivo.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-formatos-adjuntos-pc-2026-12-08"
+      }
+    },
+    "RN-PC-28": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-28",
+        "regla": "Si se selecciona un formato incompatible, se informa al seleccionarlo y se permite elegir otro archivo, conservando el resto del formulario.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-formatos-adjuntos-pc-2026-12-08"
+      }
+    },
+    "RN-PC-29": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-29",
+        "regla": "Preventive Care permite guardar y consultar la próxima fecha. La creación de recordatorios será una acción explícita dentro de Care Scheduling; la vinculación entre ambos se definirá al trabajar ese contexto.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-limite-care-scheduling-pc-2026-12-08"
+      }
+    },
+    "RN-PC-30": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-30",
+        "regla": "En el selector de información compartida, la sección antes etiquetada Vacunas se denomina Cuidados preventivos e incluye vacunas y antiparasitarios.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-compartir-cuidados-preventivos-pc-2026-12-08"
+      }
+    },
+    "RN-PC-31": {
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "record": {
+        "id": "RN-PC-31",
+        "regla": "Si el propietario selecciona Cuidados preventivos para compartir, se incluyen sus registros completos: nombre, fecha de aplicación, próxima fecha, notas y adjuntos que existan. Si no se selecciona, su contenido no se comparte. El enlace conserva solo lectura, 24 horas y revocación.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-compartir-cuidados-preventivos-pc-2026-12-08"
+      }
+    },
+    "RN-CS-01": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-01",
+        "regla": "Cada recordatorio pertenece a un perro.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-base-hora-opcional-cs-2026-12-08"
+      }
+    },
+    "RN-CS-02": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-02",
+        "regla": "El propietario crea manualmente los recordatorios.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-base-hora-opcional-cs-2026-12-08"
+      }
+    },
+    "RN-CS-03": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-03",
+        "regla": "El título y la fecha son obligatorios para crear un recordatorio.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-base-hora-opcional-cs-2026-12-08"
+      }
+    },
+    "RN-CS-04": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-04",
+        "regla": "La hora del recordatorio es opcional.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-base-hora-opcional-cs-2026-12-08"
+      }
+    },
+    "RN-CS-05": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-05",
+        "regla": "Las notas del recordatorio son opcionales.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-base-hora-opcional-cs-2026-12-08"
+      }
+    },
+    "RN-CS-06": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-06",
+        "regla": "Cuando un recordatorio no tiene hora, se enviará un aviso en un horario general configurable, sin exigir una hora en cada recordatorio.",
+        "estado": "Aprobada",
+        "evidencia": "eleccion-horario-general-cs-2026-12-08"
+      }
+    },
+    "RN-CS-07": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-07",
+        "regla": "El horario general de avisos es único por propietario y se aplica a todos sus perros.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-horario-y-observacion-varios-perros-cs-2026-12-08"
+      }
+    },
+    "RN-CS-08": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-08",
+        "regla": "Si el recordatorio tiene una hora específica, se usa esa hora. El horario general solo se aplica a recordatorios sin hora, sin generar un segundo aviso para los que tienen hora específica.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-horario-y-observacion-varios-perros-cs-2026-12-08"
+      }
+    },
+    "RN-CS-09": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-09",
+        "regla": "Al crear un recordatorio desde el perfil de un perro, se usa ese perro como contexto y se muestra su nombre y foto.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-identificacion-perros-cs-2026-12-08"
+      }
+    },
+    "RN-CS-10": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-10",
+        "regla": "Al crear desde la vista general con varios perros, el usuario debe seleccionar el perro; no se asigna automáticamente el último que abrió.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-identificacion-perros-cs-2026-12-08"
+      }
+    },
+    "RN-CS-11": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-11",
+        "regla": "Si el propietario tiene un solo perro, aparece preseleccionado con su identidad visible y sin un paso adicional de selección.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-identificacion-perros-cs-2026-12-08"
+      }
+    },
+    "RN-CS-12": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-12",
+        "regla": "La lista identifica al perro de cada recordatorio por nombre y foto; un filtro mediante el carrusel de avatares permite consultar todos o un perro concreto.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-identificacion-perros-cs-2026-12-08"
+      }
+    },
+    "RN-CS-13": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-13",
+        "regla": "Cada aviso incluye el nombre del perro y el título de la tarea. Al tocarlo, abre ese recordatorio de ese perro, aunque otro estuviera seleccionado en la aplicación.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-identificacion-perros-cs-2026-12-08"
+      }
+    },
+    "RN-CS-14": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-14",
+        "regla": "Si varios recordatorios coinciden en el mismo momento de aviso, se agrupan por perro. Cada perro conserva su propio aviso; para varios registros se muestra su nombre y la cantidad de recordatorios, y para uno su nombre y la tarea.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-agrupacion-avisos-cs-2026-12-08"
+      }
+    },
+    "RN-CS-15": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-15",
+        "regla": "Tocar un resumen de aviso abre los recordatorios coincidentes de ese perro; tocar un aviso individual abre directamente su recordatorio.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-agrupacion-avisos-cs-2026-12-08"
+      }
+    },
+    "RN-CS-16": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-16",
+        "regla": "El propietario podrá editar título, fecha, hora y notas del recordatorio. Al guardar se actualiza el aviso según los nuevos datos.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-edicion-completado-y-calendario-unificado-cs-2026-12-08"
+      }
+    },
+    "RN-CS-17": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-17",
+        "regla": "Se podrá marcar un recordatorio como completado: sale de los pendientes, se conserva en Completados y se cancela su aviso si aún no se ha enviado.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-edicion-completado-y-calendario-unificado-cs-2026-12-08"
+      }
+    },
+    "RN-CS-18": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-18",
+        "regla": "El calendario reúne también los eventos registrados en Preventive Care y Health Records, además de los recordatorios de Care Scheduling.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-edicion-completado-y-calendario-unificado-cs-2026-12-08"
+      }
+    },
+    "RN-CS-19": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-19",
+        "regla": "Las vacunas y los antiparasitarios aplicados de Preventive Care aparecen en el calendario en su fecha de aplicación.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-mapeo-calendario-origen-cs-2026-12-08"
+      }
+    },
+    "RN-CS-20": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-20",
+        "regla": "La próxima fecha opcional de Preventive Care aparece en el calendario como fecha prevista, diferenciada de una aplicación realizada.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-mapeo-calendario-origen-cs-2026-12-08"
+      }
+    },
+    "RN-CS-21": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-21",
+        "regla": "Una nota de Health Records con fecha de evento aparece en el calendario en la fecha indicada por el usuario.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-mapeo-calendario-origen-cs-2026-12-08"
+      }
+    },
+    "RN-CS-22": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-22",
+        "regla": "Una nota de Health Records sin fecha de evento aparece en la fecha original de creación con la etiqueta Nota registrada, sin suponer cuándo ocurrió el hecho.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-mapeo-calendario-origen-cs-2026-12-08"
+      }
+    },
+    "RN-CS-23": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-23",
+        "regla": "Cada elemento del calendario identifica al perro y al origen. Tocar un evento de Preventive Care o Health Records abre su registro correspondiente.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-mapeo-calendario-origen-cs-2026-12-08"
+      }
+    },
+    "RN-CS-24": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-24",
+        "regla": "Si cambia la fecha del registro de origen, el calendario refleja el cambio; si se elimina el registro, se retira su evento, sin mantener una copia independiente.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-mapeo-calendario-origen-cs-2026-12-08"
+      }
+    },
+    "RN-CS-25": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-25",
+        "regla": "Desde Care Scheduling se podrá crear un recordatorio vinculado a una próxima fecha de Preventive Care, con confirmación del propietario.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-vinculo-y-idea-visual-calendario-cs-2026-12-08"
+      }
+    },
+    "RN-CS-26": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-26",
+        "regla": "El calendario utiliza un punto de color para identificar el origen del evento: Health Records, Preventive Care o recordatorio.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-colores-miniaturas-y-entrada-unica-cs-2026-12-08"
+      }
+    },
+    "RN-CS-27": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-27",
+        "regla": "El calendario utiliza una fotografía circular pequeña del perro asociado al evento, con foto o fallback de Dog Profile.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-colores-miniaturas-y-entrada-unica-cs-2026-12-08"
+      }
+    },
+    "RN-CS-28": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-28",
+        "regla": "Al seleccionar un día, se muestra el nombre del perro, el tipo y el título de cada evento en su listado.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-colores-miniaturas-y-entrada-unica-cs-2026-12-08"
+      }
+    },
+    "RN-CS-29": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-29",
+        "regla": "Una próxima fecha de Preventive Care y su recordatorio vinculado se muestran como una única entrada del calendario, con identidad del perro, punto de origen e indicador de aviso. Los eventos distintos conservan entradas separadas.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-colores-miniaturas-y-entrada-unica-cs-2026-12-08"
+      }
+    },
+    "RN-CS-30": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-30",
+        "regla": "Mientras el recordatorio vinculado esté pendiente, su fecha se modifica en Preventive Care. Al guardar se actualiza el calendario y se reprograma el aviso, conservando la hora específica o usando el horario general si no tiene hora.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-cambios-origen-aviso-vinculado-cs-2026-12-08"
+      }
+    },
+    "RN-CS-31": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-31",
+        "regla": "Si se quita la próxima fecha o se elimina el registro de origen, se cancela el aviso pendiente vinculado y desaparece la entrada prevista. Quitar únicamente la próxima fecha conserva la aplicación ya registrada en el historial.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-cambios-origen-aviso-vinculado-cs-2026-12-08"
+      }
+    },
+    "RN-CS-32": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-32",
+        "regla": "Marcar un recordatorio vinculado como completado cambia su estado y cancela su aviso, pero no registra automáticamente una vacuna o un antiparasitario como aplicado.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-completar-y-registrar-aplicacion-cs-2026-12-08"
+      }
+    },
+    "RN-CS-33": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-33",
+        "regla": "Para un recordatorio vinculado se ofrece opcionalmente Registrar aplicación: abre Preventive Care con perro y producto precargados. El usuario elige la fecha real y confirma el guardado de una nueva aplicación, conservando la anterior.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-completar-y-registrar-aplicacion-cs-2026-12-08"
+      }
+    },
+    "RN-CS-34": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-34",
+        "regla": "Los recordatorios independientes son únicos por defecto y admiten repetición opcional elegida por el propietario.",
+        "estado": "Aprobada",
+        "evidencia": "eleccion-repeticion-opcional-cs-2026-12-08"
+      }
+    },
+    "RN-CS-35": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-35",
+        "regla": "Los recordatorios vinculados a Preventive Care siguen la próxima fecha del registro de origen, sin añadirles una repetición automática independiente.",
+        "estado": "Aprobada",
+        "evidencia": "eleccion-repeticion-opcional-cs-2026-12-08"
+      }
+    },
+    "RN-CS-36": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-36",
+        "regla": "La repetición opcional permite elegir Repetir cada N días, semanas, meses o años, con el intervalo definido por el propietario.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-intervalos-y-ocurrencias-cs-2026-12-08"
+      }
+    },
+    "RN-CS-37": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-37",
+        "regla": "Cada ocurrencia de una serie se gestiona por separado. Completar una no cancela la serie; las siguientes mantienen las fechas programadas aunque una anterior quede sin completar. Completar tarde no desplaza las siguientes.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-intervalos-y-ocurrencias-cs-2026-12-08"
+      }
+    },
+    "RN-CS-38": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-38",
+        "regla": "Una serie podrá repetirse sin fecha de fin o hasta una fecha elegida por el propietario, incluida esa fecha.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-fin-y-edicion-serie-cs-2026-12-08"
+      }
+    },
+    "RN-CS-39": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-39",
+        "regla": "Al editar una serie se ofrecerán Solo esta ocurrencia o Esta y las siguientes, conservando el historial de las ya completadas.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-fin-y-edicion-serie-cs-2026-12-08"
+      }
+    },
+    "RN-CS-40": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-40",
+        "regla": "Al cancelar una serie se ofrecerán Solo esta ocurrencia o Esta y las siguientes, con confirmación. Se cancelan sus avisos y se conserva el historial.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-cancelacion-y-fechas-inexistentes-cs-2026-12-08"
+      }
+    },
+    "RN-CS-41": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-41",
+        "regla": "Si el día elegido no existe en un mes de una repetición mensual, se usa el último día de ese mes y se recupera el día original cuando exista en meses siguientes. Se aplica el mismo criterio al 29 de febrero en repeticiones anuales.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-cancelacion-y-fechas-inexistentes-cs-2026-12-08"
+      }
+    },
+    "RN-CS-42": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-42",
+        "regla": "Para el MVP, los avisos se realizan mediante notificaciones de Drako en el dispositivo, sin correo ni SMS.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-canal-y-permisos-cs-2026-12-08"
+      }
+    },
+    "RN-CS-43": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-43",
+        "regla": "Si el usuario no permite notificaciones, puede seguir usando el calendario y guardando recordatorios. Drako indica que los avisos están desactivados y ofrece acceso para habilitarlos.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-canal-y-permisos-cs-2026-12-08"
+      }
+    },
+    "RN-CS-44": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-44",
+        "regla": "El horario general inicial de avisos es 7:00 a. m., modificable en ajustes. Cambiarlo reprograma únicamente los avisos pendientes de recordatorios sin hora específica.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-horario-inicial-7-y-zona-cs-2026-12-08"
+      }
+    },
+    "RN-CS-45": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-45",
+        "regla": "Cada recordatorio conserva una zona de referencia del cuidado. Se usa una zona habitual por defecto, inicialmente tomada del dispositivo y configurable, sin exigirla en cada formulario; puede ajustarse por perro o recordatorio cuando sea necesario. El viaje del propietario no cambia por sí solo la programación de los cuidados.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-zona-cuidado-y-visualizacion-local-cs-2026-12-09",
+        "version_regla": 2,
+        "historial": "historial-reglas.json"
+      }
+    },
+    "RN-CS-46": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-46",
+        "regla": "Los nuevos recordatorios pendientes admiten hoy o una fecha futura. Si se indica para hoy una hora específica que ya pasó, se solicita corregir la hora o la fecha. Los eventos históricos de Preventive Care y Health Records siguen apareciendo en el calendario.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-fechas-y-aviso-hoy-cs-2026-12-08"
+      }
+    },
+    "RN-CS-47": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-47",
+        "regla": "Si se crea un recordatorio para hoy sin hora y el horario general ya pasó, se informa que se enviará un único aviso al guardar, siempre que las notificaciones estén habilitadas.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-fechas-y-aviso-hoy-cs-2026-12-08"
+      }
+    },
+    "RN-CS-48": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-48",
+        "regla": "Cancelar un recordatorio único requiere confirmación, cancela cualquier aviso pendiente y conserva el recordatorio en Cancelados.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-cancelar-unico-y-aviso-vinculado-cs-2026-12-08"
+      }
+    },
+    "RN-CS-49": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-49",
+        "regla": "Si se cancela un recordatorio vinculado a Preventive Care, se cancela únicamente el recordatorio; la próxima fecha permanece en el calendario como prevista sin aviso y el registro preventivo se conserva.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-cancelar-unico-y-aviso-vinculado-cs-2026-12-08"
+      }
+    },
+    "RN-CS-50": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-50",
+        "regla": "En el MVP se permite eliminar definitivamente un recordatorio con confirmación.",
+        "estado": "Aprobada",
+        "evidencia": "eleccion-borrado-definitivo-cs-2026-12-08"
+      }
+    },
+    "RN-CS-51": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-51",
+        "regla": "Eliminar un recordatorio no elimina registros de Preventive Care ni Health Records.",
+        "estado": "Aprobada",
+        "evidencia": "eleccion-borrado-definitivo-cs-2026-12-08"
+      }
+    },
+    "RN-CS-52": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-52",
+        "regla": "Al eliminar un recordatorio se cancelan sus avisos pendientes. Si estaba vinculado, se conserva la próxima fecha de Preventive Care como evento previsto sin aviso.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-alcance-borrado-y-avisos-cs-2026-12-09"
+      }
+    },
+    "RN-CS-53": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-53",
+        "regla": "Al eliminar en una serie se permite elegir Solo esta ocurrencia o Esta y las siguientes. La confirmación indica qué se eliminará y las ocurrencias anteriores se conservan.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-alcance-borrado-y-avisos-cs-2026-12-09"
+      }
+    },
+    "RN-CS-54": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-54",
+        "regla": "Sin conexión se podrán consultar el calendario y los detalles de recordatorios y eventos previamente sincronizados.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-consulta-offline-y-cambios-online-cs-2026-12-09"
+      }
+    },
+    "RN-CS-55": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-55",
+        "regla": "Crear, editar, completar, cancelar o eliminar requiere conexión a internet, respetando el contrato general de Dog Profile.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-consulta-offline-y-cambios-online-cs-2026-12-09"
+      }
+    },
+    "RN-CS-56": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-56",
+        "regla": "Los avisos ya programados en ese dispositivo deben funcionar sin internet, siempre que las notificaciones estén habilitadas.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-avisos-offline-y-sincronizacion-cs-2026-12-09"
+      }
+    },
+    "RN-CS-57": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-57",
+        "regla": "Si otro dispositivo modifica o cancela un recordatorio, el teléfono sin conexión actualiza sus avisos cuando vuelva a conectarse y sincronice. Mientras tanto conserva la última programación recibida.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-avisos-offline-y-sincronizacion-cs-2026-12-09"
+      }
+    },
+    "RN-CS-58": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-58",
+        "regla": "El título es texto libre obligatorio, hasta 120 caracteres. Se rechaza vacío o solo espacios y se quitan espacios iniciales/finales. Si supera el límite, se avisa y se solicita corregirlo, sin recortarlo automáticamente.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-textos-recordatorio-cs-2026-12-09"
+      }
+    },
+    "RN-CS-59": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-59",
+        "regla": "Las notas son opcionales, hasta 5.000 caracteres. Solo espacios equivale a vacío; se conservan párrafos y saltos de línea. Si se supera el límite, se avisa y se solicita corregirlo, sin recortarlo automáticamente.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-textos-recordatorio-cs-2026-12-09"
+      }
+    },
+    "RN-CS-60": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-60",
+        "regla": "Al salir de un formulario con cambios sin guardar se ofrecen Seguir editando o Descartar cambios. Descartar conserva los datos y la programación originales; sin cambios se sale directamente.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-salida-y-errores-formulario-cs-2026-12-09"
+      }
+    },
+    "RN-CS-61": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-61",
+        "regla": "Si falla el guardado se conserva el formulario, se informa del error y se permite reintentar sin duplicar recordatorios ni avisos. Solo se muestra éxito cuando se confirma el guardado.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-salida-y-errores-formulario-cs-2026-12-09"
+      }
+    },
+    "RN-CS-62": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-62",
+        "regla": "Los recordatorios usan los estados Pendiente, Vencido, Completado y Cancelado. Estos estados no se asignan automáticamente a notas de salud ni aplicaciones ya registradas.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-estados-y-vencimiento-cs-2026-12-09"
+      }
+    },
+    "RN-CS-63": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-63",
+        "regla": "Un recordatorio pendiente se muestra como Vencido al pasar el momento programado del cuidado si tiene hora específica, o al terminar ese día en la zona de referencia del cuidado si no tiene hora. Cambiar la zona del teléfono solo modifica la visualización, sin adelantar ni retrasar el vencimiento. El aviso general de las 7:00 a. m. no hace vencer una tarea sin hora a esa hora.",
+        "estado": "Aprobada",
+        "evidencia": "confirmacion-vencimiento-zona-cuidado-cs-2026-12-09",
+        "version_regla": 2,
+        "historial": "historial-reglas.json"
+      }
+    },
+    "RN-CS-64": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-64",
+        "regla": "El recordatorio vinculado completado conserva su fecha de programación y estado Completado en el historial. Cambiar después la próxima fecha de Preventive Care no lo reabre ni lo reprograma.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-vinculo-completado-y-nueva-prevision-cs-2026-12-09"
+      }
+    },
+    "RN-CS-65": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-65",
+        "regla": "Al cambiar la próxima fecha después de completar su recordatorio, la nueva fecha se muestra como prevista sin aviso. Si el propietario quiere un aviso, confirma un nuevo recordatorio vinculado, sin reutilizar el completado.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-vinculo-completado-y-nueva-prevision-cs-2026-12-09"
+      }
+    },
+    "RN-CS-66": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-66",
+        "regla": "Cuando el teléfono del propietario cambia de zona, se convierte automáticamente la hora mostrada a su hora local, conservando el instante programado del cuidado. Se muestra la referencia del cuidado y su equivalente local cuando difieren; las fechas de hechos registrados permanecen intactas.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-zona-cuidado-y-visualizacion-local-cs-2026-12-09",
+        "version_regla": 2,
+        "historial": "historial-reglas.json"
+      }
+    },
+    "RN-CS-67": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-67",
+        "regla": "Si viaja un perro, el propietario selecciona el perro y confirma qué recordatorios futuros se ajustan a la nueva zona. Los demás perros y el historial mantienen su referencia; una cita no cambia de zona sin selección explícita.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-zona-cuidado-y-visualizacion-local-cs-2026-12-09"
+      }
+    },
+    "RN-CS-68": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-68",
+        "regla": "Los avisos se reciben en todos los dispositivos con sesión y notificaciones habilitadas, respetando la agrupación por perro y sin repetir avisos dentro de cada dispositivo. No se exige elegir un dispositivo principal.",
+        "estado": "Aprobada",
+        "evidencia": "eleccion-avisos-todos-dispositivos-cs-2026-12-09"
+      }
+    },
+    "RN-CS-69": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-69",
+        "regla": "Únicamente si una hora local no existe por adelantarse el reloj en un cambio estacional de la zona del cuidado, desplazar esa ocurrencia hacia delante por la duración del salto. Las siguientes conservan su hora habitual. No aplicar esta excepción a viajes ni cambios manuales de horario.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-excepciones-estacionales-especificas-cs-2026-12-09"
+      }
+    },
+    "RN-CS-70": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-70",
+        "regla": "Únicamente si una hora local se repite por atrasarse el reloj en un cambio estacional de la zona del cuidado, usar su primera aparición y emitir un solo aviso por esa ocurrencia, respetando la agrupación por perro. No aplicar esta excepción a viajes ni cambios manuales de horario.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-excepciones-estacionales-especificas-cs-2026-12-09"
+      }
+    },
+    "RN-CS-71": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-71",
+        "regla": "Una próxima fecha tendrá como máximo un recordatorio activo vinculado. Si ya existe, se abre para consultarlo o editarlo, sin crear otro.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-vinculo-activo-unico-y-ajuste-manual-pasado-cs-2026-12-09"
+      }
+    },
+    "RN-CS-72": {
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "record": {
+        "id": "RN-CS-72",
+        "regla": "Si un cambio manual de horario o zona del cuidado deja el aviso de hoy en el pasado, se informa al propietario y se ofrece reprogramarlo, sin enviar un aviso tardío automáticamente. Las siguientes ocurrencias mantienen la nueva configuración. Se conserva el aviso único al guardar un recordatorio nuevo para hoy sin hora cuando pasó el horario general.",
+        "estado": "Aprobada",
+        "evidencia": "aprobacion-vinculo-activo-unico-y-ajuste-manual-pasado-cs-2026-12-09"
+      }
+    },
+    "RN-HR-01": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-01",
+        "regla": "La información de salud podrá registrarse como una nota en texto libre.",
+        "evidencia": "Aprobación del enfoque de notas.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-02": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-02",
+        "regla": "El texto será el único campo visible obligatorio para crear la nota.",
+        "evidencia": "Propuesta de notas aceptada por el usuario.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-03": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-03",
+        "regla": "El tipo será opcional: enfermedad, consulta, alergia, cirugía o análisis.",
+        "evidencia": "Selección de tipos y posterior aceptación de su carácter opcional.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-04": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-04",
+        "regla": "La fecha del evento será opcional.",
+        "evidencia": "Decisión explícita del usuario.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-05": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-05",
+        "regla": "Se podrán registrar síntomas sin contar con un diagnóstico.",
+        "evidencia": "Decisión explícita del usuario.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-06": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-06",
+        "regla": "El tratamiento podrá escribirse en el cuerpo de la nota, sin formulario independiente.",
+        "evidencia": "Texto libre solicitado y enfoque posterior aceptado.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-07": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-07",
+        "regla": "Los adjuntos serán opcionales.",
+        "evidencia": "Propuesta de notas aceptada por el usuario.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-08": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-08",
+        "regla": "Una nota podrá editarse después de su creación.",
+        "evidencia": "Propuesta de notas aceptada por el usuario.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-09": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-09",
+        "regla": "Añadir nuevas notas será decisión del propietario; no habrá seguimiento obligatorio.",
+        "evidencia": "Solicitud de reducir la carga y aceptación del enfoque flexible.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-10": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-10",
+        "regla": "Las notas se presentarán en un historial cronológico.",
+        "evidencia": "Enfoque aprobado; RN-HR-14/15/16 concretan el orden sin cambiar este ID.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-11": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-11",
+        "regla": "El usuario podrá eliminar una nota de salud.",
+        "evidencia": "Respuesta afirmativa a la decisión 1 sobre eliminación.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-12": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-12",
+        "regla": "Antes de eliminar una nota se solicitará confirmación.",
+        "evidencia": "La decisión 1 incluía explícitamente la confirmación.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-13": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-13",
+        "regla": "El usuario podrá elegir la fecha en que ocurrió el evento de salud.",
+        "evidencia": "Decisión 2: elegir la fecha de aquella consulta; no vuelve obligatorio el campo.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-14": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-14",
+        "regla": "Cuando se indique una fecha del evento, la nota se ubicará en esa fecha del historial, aunque se haya registrado después.",
+        "evidencia": "Respuesta a la elección entre fecha del evento y fecha de registro.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-15": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-15",
+        "regla": "Si no se indica una fecha del evento, se utilizará la fecha de creación de la nota para ubicarla en el historial.",
+        "evidencia": "Respuesta afirmativa a la propuesta de orden alternativo del 5 de diciembre de 2026.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-16": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-16",
+        "regla": "El historial mostrará primero las notas más recientes, usando la fecha del evento o, cuando falte, la fecha de creación.",
+        "evidencia": "Misma propuesta de orden aceptada.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-17": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-17",
+        "regla": "Se permitirán fotografías y archivos PDF como adjuntos opcionales de las notas.",
+        "evidencia": "Respuesta afirmativa a permitir ambos tipos de adjuntos.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-18": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-18",
+        "regla": "Al confirmar la eliminación, la nota se borra de forma definitiva, sin papelera ni recuperación desde la aplicación.",
+        "evidencia": "Usuario elige «1» ante las opciones borrado definitivo o papelera recuperable.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-19": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-19",
+        "regla": "Eliminar definitivamente una nota elimina también sus fotografías y PDF adjuntos. Una sola confirmación informa que la nota y los archivos no podrán recuperarse.",
+        "evidencia": "Usuario responde «si» a la pregunta sobre eliminación conjunta y aviso único del 7 de diciembre de 2026.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-20": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-20",
+        "regla": "Cada nota admite como máximo 5 archivos adjuntos en total, entre fotografías y PDF; los adjuntos siguen siendo opcionales.",
+        "evidencia": "Usuario aprueba «hasta 5 archivos por nota y 10 MB por archivo» para el MVP.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-21": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-21",
+        "regla": "Cada archivo adjunto admite un tamaño de hasta 10 MB.",
+        "evidencia": "Misma aprobación del 7 de diciembre de 2026.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-22": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-22",
+        "regla": "La edición de una nota conserva su fecha original de registro.",
+        "evidencia": "Usuario acepta la propuesta de conservar registro y reubicar solo al cambiar o quitar fecha del evento.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-23": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-23",
+        "regla": "La edición cambia la posición de la nota solo si se modifica o quita la fecha del evento. Si se quita, se utiliza la fecha original de registro para ordenar.",
+        "evidencia": "Misma aprobación del 7 de diciembre de 2026.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-24": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-24",
+        "regla": "Se podrán leer sin internet las notas previamente sincronizadas.",
+        "evidencia": "Usuario aprueba la propuesta de conexión para el MVP.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-25": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-25",
+        "regla": "Sin internet solo se podrán abrir fotografías/PDF adjuntos que ya estén guardados en el dispositivo.",
+        "evidencia": "Misma aprobación del 7 de diciembre de 2026.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    },
+    "RN-HR-26": {
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "record": {
+        "id": "RN-HR-26",
+        "regla": "Crear, editar y eliminar notas requerirá conexión a internet.",
+        "evidencia": "Misma aprobación; coherente con RN-DP-28.",
+        "estado": "Documentada en HR r6; conservar alcance de la fuente"
+      }
+    }
+  }
+}

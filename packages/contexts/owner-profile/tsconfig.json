@@ -1,0 +1,11 @@
+{
+  "extends": "../../../tooling/typescript/domain.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": "src",
+    "outDir": "dist",
+    "tsBuildInfoFile": "dist/tsconfig.tsbuildinfo"
+  },
+  "references": [{ "path": "../identity-access" }],
+  "include": ["src/**/*.ts"]
+}

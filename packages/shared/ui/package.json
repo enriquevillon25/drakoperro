@@ -1,0 +1,21 @@
+{
+  "name": "@drako/ui",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./config": "./src/tamagui.config.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@tamagui/core": "3.3.3",
+    "@tamagui/config": "3.3.3"
+  },
+  "peerDependencies": {
+    "react": "19.3.0",
+    "react-native": "0.88.2"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-11",
+  "jsonValid": true,
+  "boundedContexts": 9,
+  "referencedRuleIds": 112,
+  "unknownRuleIds": [],
+  "referencedInvariantIds": 1,
+  "unknownInvariantIds": [],
+  "originalInvariantsIndexed": 20,
+  "immutableSourceFilesIntact": 16,
+  "liveIndexStateCaptured": true,
+  "businessRulesAdded": 0,
+  "domainImplemented": false,
+  "backendStackSelected": false,
+  "strategicClassificationApproved": false,
+  "sourceVersionChecks": [
+    "RN-CS-45 v2 retained",
+    "RN-DP-15 death dates",
+    "RN-DP-59 breed-photo fallback"
+  ],
+  "note": "Validación documental y de referencias; no pruebas ejecutadas de dominio o infraestructura."
+}

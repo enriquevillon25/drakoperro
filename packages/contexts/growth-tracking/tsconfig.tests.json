@@ -1,0 +1,5 @@
+{
+  "extends": "../../../tooling/typescript/domain.json",
+  "compilerOptions": { "noEmit": true },
+  "include": ["src/**/*.ts", "tests/types.test.ts"]
+}

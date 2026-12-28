@@ -1,0 +1,34 @@
+{
+  "name": "@drako/owner-profile",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Dominio y consultas del propietario de Drako",
+  "exports": {
+    "./contracts": {
+      "types": "./dist/contracts/index.d.ts",
+      "import": "./dist/contracts/index.js"
+    },
+    "./application": {
+      "types": "./dist/application/index.d.ts",
+      "import": "./dist/application/index.js"
+    },
+    "./infrastructure": {
+      "types": "./dist/infrastructure/postgres-owner-repository.d.ts",
+      "import": "./dist/infrastructure/postgres-owner-repository.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc -p tsconfig.tests.json"
+  },
+  "dependencies": {
+    "@drako/identity-access": "0.3.0"
+  },
+  "devDependencies": {
+    "@types/pg": "8.23.1",
+    "pg": "8.23.1"
+  },
+  "files": [
+    "dist"
+  ]
+}

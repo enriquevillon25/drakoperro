@@ -1,0 +1,35 @@
+{
+  "version": "DDD v0.2",
+  "date": "2026-12-11",
+  "timezone": "America/Lima",
+  "state": "Verificación aprobada en destino /Users/enriquevillon/Documents/ChatGPT/Drako io",
+  "sourceRules": 240,
+  "originalInvariants": 20,
+  "historicalSourcesUnchanged": true,
+  "liveIndexChangedSinceV01": true,
+  "limitations": [
+    "Sin garantía transaccional ejecutable",
+    "Sin backend/DB/auth/storage",
+    "Sin casos de uso persistentes",
+    "Sin UI ni avisos reales",
+    "Ocho contextos solo modelados",
+    "Contratos/eventos candidatos sin publicación"
+  ],
+  "checks": {
+    "typescriptStrict": "passed; strict/noUncheckedIndexedAccess/exactOptionalPropertyTypes + pruebas negativas de tipos",
+    "domainTests": {
+      "passed": 34,
+      "failed": 0,
+      "skipped": 0
+    },
+    "architecture": "passed: 240 RN y 20 INV, sin dependencias externas en domain",
+    "offlineCleanInstall": "passed: npm ci --offline --ignore-scripts",
+    "destination": "npm ci --offline --ignore-scripts y npm run check aprobados; hashes, fuentes originales y enlaces locales verificados"
+  },
+  "toolchain": {
+    "node": "20.20.2",
+    "typescript": "6.0.3",
+    "testRunner": "node:test",
+    "runtimeDependencies": []
+  }
+}

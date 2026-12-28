@@ -1,0 +1,23 @@
+{
+  "name": "@drako/preventive-care",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Arquitectura candidata de Preventive Care: aplicaciones, contratos y puertos sin casos ejecutables",
+  "exports": {
+    "./contracts": {
+      "types": "./dist/contracts/index.d.ts",
+      "import": "./dist/contracts/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc -p tsconfig.tests.json"
+  },
+  "dependencies": {
+    "@drako/dog-profile": "0.3.0",
+    "@drako/identity-access": "0.3.0"
+  },
+  "files": [
+    "dist"
+  ]
+}

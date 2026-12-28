@@ -1,0 +1,60 @@
+{
+  "version": "0.3.0",
+  "classificationStatus": "Propuestas estratégicas, no aprobación de producto",
+  "contexts": [
+    {
+      "slug": "identity-access",
+      "name": "Identity & Access",
+      "strategicRole": "Generic",
+      "implementationStatus": "Modelado; sin código"
+    },
+    {
+      "slug": "owner-profile",
+      "name": "Owner Profile",
+      "strategicRole": "Supporting",
+      "implementationStatus": "Modelado; sin código"
+    },
+    {
+      "slug": "dog-profile",
+      "name": "Dog Profile",
+      "strategicRole": "Fundación del dominio; candidato Core",
+      "implementationStatus": "Núcleo local y primer caso de uso con puertos, sin persistencia"
+    },
+    {
+      "slug": "health-records",
+      "name": "Health Records",
+      "strategicRole": "Candidato Core",
+      "implementationStatus": "Modelado; sin código"
+    },
+    {
+      "slug": "preventive-care",
+      "name": "Preventive Care",
+      "strategicRole": "Candidato Core",
+      "implementationStatus": "Modelado; sin código"
+    },
+    {
+      "slug": "growth-tracking",
+      "name": "Growth Tracking",
+      "strategicRole": "Candidato por validar",
+      "implementationStatus": "Modelado; sin código"
+    },
+    {
+      "slug": "care-scheduling",
+      "name": "Care Scheduling",
+      "strategicRole": "Candidato Core",
+      "implementationStatus": "Modelado; sin código"
+    },
+    {
+      "slug": "breed-knowledge",
+      "name": "Breed Knowledge",
+      "strategicRole": "Supporting propuesto",
+      "implementationStatus": "Modelado; sin código"
+    },
+    {
+      "slug": "health-reports",
+      "name": "Health Reports",
+      "strategicRole": "Supporting propuesto",
+      "implementationStatus": "Modelado; sin código"
+    }
+  ]
+}

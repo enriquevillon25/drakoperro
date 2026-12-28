@@ -1,0 +1,25 @@
+{
+  "version": "0.3.0",
+  "state": "Verificación aprobada en la raíz definitiva Drako io",
+  "unitTests": 52,
+  "nativeBinaryBuilds": "No ejecutados; exportar bundles no equivale a build nativo/dispositivo",
+  "ci": "Configurada localmente; no ejecutada en GitHub",
+  "businessFeatureStatus": "Shell inicial y caso local con puertos; sin backend/persistencia/funcionalidad completa",
+  "checks": {
+    "unitTests": {
+      "passed": 52,
+      "failed": 0
+    },
+    "typecheck": "passed",
+    "lint": "passed",
+    "format": "passed",
+    "architecture": "passed; 240 RN y 20 INV conservadas",
+    "webBundle": "passed",
+    "nativeBundles": "iOS y Android Hermes exportados en destino; no son binarios instalables",
+    "browser": "Arranque web renderizado y consola sin errores/advertencias",
+    "installation": "npm ci --offline aprobado en destino",
+    "expoDependencies": "expo install --check: Dependencies are up to date",
+    "toolchain": "Node 24.22.1 instalado previamente en nvm; alias default 20 conservado"
+  },
+  "toolchain": "Node 24.22.1 y TypeScript 6.0.3; Node global/default sin cambios"
+}

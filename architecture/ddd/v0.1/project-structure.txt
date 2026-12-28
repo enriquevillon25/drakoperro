@@ -1,0 +1,39 @@
+ORGANIZACIÓN PROPUESTA · no es un scaffold implementado
+
+workspace/
+  architecture/ddd/v0.1/          <- este arranque real y sus fuentes
+  output/                        <- entregables históricos; conservarlos
+  apps/
+    mobile/                      <- dirección RN + Expo/Tamagui, sin crear app aún
+    backend/                     <- lenguaje y framework pendientes
+      modules/
+        dog-profile/
+          domain/
+            aggregates/          Dog, DogCollection, ProfileShare
+            entities/            DogPhoto
+            value-objects/
+            policies/
+            events/              solo hechos y payloads por definir
+            repositories/        interfaces puras por agregado
+          application/
+            use-cases/
+            ports/               reloj, autorización externa, fotos, peso inicial
+          infrastructure/        adaptadores concretos, no entidades de negocio
+          presentation/          API/DTOs, tecnología pendiente
+          tests/                 reglas y casos significativos
+        health-records/          misma separación, HealthNote
+        preventive-care/         misma separación, modelo candidato
+        care-scheduling/         misma separación, series/ocurrencias por validar
+        growth-tracking/         esqueleto solo al definir reglas de medición
+        identity-access/         límites propios; proveedor pendiente
+        owner-profile/           límites propios
+        breed-knowledge/         reservado en mapa, sin carpetas vacías por anticipación
+        health-reports/          reservado en mapa, sin carpetas vacías por anticipación
+  contracts/                     contratos públicos versionados cuando se definan
+
+Estas rutas no seleccionan extensión, package manager ni monorepo tool. Se adaptarán
+al backend elegido. No crear base de datos por contexto ni microservicios por defecto.
+Los repositorios de dominio son puertos, no implementaciones ORM. Los adaptadores de
+otros contextos viven en application/infrastructure, no importan su Dog privado.
+No crear una entidad global User o Dog para todos los modelos. Account y OwnerProfile
+conservan responsabilidades distintas; no asumir AccountId == OwnerId.

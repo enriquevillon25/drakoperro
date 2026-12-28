@@ -1,0 +1,105 @@
+{
+  "note": "IDs originales; no se crean invariantes INV nuevas en este arranque. INV-DP-09 significa como máximo una foto personalizada, no obligatoriedad de aportarla.",
+  "invariants": {
+    "INV-DP-01": {
+      "text": "Debe tener un identificador único.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-DP-02": {
+      "text": "Debe pertenecer a un único propietario.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-DP-03": {
+      "text": "Nombre, raza y sexo no pueden estar vacíos.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-DP-04": {
+      "text": "La fecha de nacimiento no puede ser futura.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-DP-05": {
+      "text": "La altura debe ser positiva cuando se registre.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-DP-06": {
+      "text": "No puede tener más de cinco fotografías adicionales.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-DP-07": {
+      "text": "La fecha de fallecimiento no puede ser anterior al nacimiento conocido.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-DP-08": {
+      "text": "La fecha de fallecimiento no puede ser futura.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-DP-09": {
+      "text": "Solo puede existir una fotografía de perfil.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-DP-10": {
+      "text": "El tipo de discapacidad requiere que se haya indicado una discapacidad.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-DC-01": {
+      "text": "Todos los perros de la colección pertenecen al mismo propietario.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-DC-02": {
+      "text": "No pueden existir identificadores de perros duplicados.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-DC-03": {
+      "text": "El orden personalizado no puede omitir ni duplicar perros activos.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-DC-04": {
+      "text": "Un perro recién registrado se añade al final.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-PS-01": {
+      "text": "El enlace pertenece a un único perro.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-PS-02": {
+      "text": "Debe contener al menos una sección autorizada.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-PS-03": {
+      "text": "Su duración será de 24 horas desde su creación.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-PS-04": {
+      "text": "Un enlace revocado no puede volver a utilizarse.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-PS-05": {
+      "text": "Un enlace caducado no puede permitir acceso.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    },
+    "INV-PS-06": {
+      "text": "El acceso será exclusivamente de lectura.",
+      "source": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "status": "Invariante original recuperada; revisar aclaraciones y reglas posteriores de la fuente"
+    }
+  }
+}

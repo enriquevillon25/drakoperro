@@ -1,0 +1,29 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/contexts/dog-profile"
+    },
+    {
+      "path": "./packages/contexts/identity-access"
+    },
+    {
+      "path": "./packages/contexts/owner-profile"
+    },
+    {
+      "path": "./packages/contexts/health-records"
+    },
+    {
+      "path": "./packages/contexts/preventive-care"
+    },
+    {
+      "path": "./packages/contexts/care-scheduling"
+    },
+    {
+      "path": "./packages/contexts/growth-tracking"
+    },
+    {
+      "path": "./packages/contexts/breed-knowledge"
+    }
+  ]
+}

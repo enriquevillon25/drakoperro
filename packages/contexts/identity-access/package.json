@@ -1,0 +1,35 @@
+{
+  "name": "@drako/identity-access",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Casos de uso y contratos para identidad y sesión de Drako",
+  "exports": {
+    "./contracts": {
+      "types": "./dist/contracts/index.d.ts",
+      "import": "./dist/contracts/index.js"
+    },
+    "./application": {
+      "types": "./dist/application/index.d.ts",
+      "import": "./dist/application/index.js"
+    },
+    "./infrastructure": {
+      "types": "./dist/infrastructure/index.d.ts",
+      "import": "./dist/infrastructure/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc -p tsconfig.tests.json"
+  },
+  "dependencies": {
+    "nodemailer": "11.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/pg": "8.23.1",
+    "pg": "8.23.1"
+  },
+  "files": [
+    "dist"
+  ]
+}

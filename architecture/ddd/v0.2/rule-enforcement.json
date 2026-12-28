@@ -1,0 +1,3249 @@
+{
+  "version": "DDD v0.2",
+  "note": "Asignación técnica separada de la evidencia original. Sin adaptadores, ninguna obligación transaccional está implementada. sourceStatus es copia del campo fuente; no aprobación nueva. Para reglas de maqueta se asigna consulta/presentación.",
+  "rules": {
+    "RN-CS-01": {
+      "id": "RN-CS-01",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Reminder / preferencias CS",
+      "protection": "Título/fecha/perro requeridos, hora opcional; límites propios 120/5000; hora específica prevalece sobre general 07:00 configurable, sin segundo aviso.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-02": {
+      "id": "RN-CS-02",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "query",
+        "presentation",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Creación manual y contexto/selección/filtro/apertura correctos; agrupación por perro y avisos a su identidad.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-03": {
+      "id": "RN-CS-03",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Reminder / preferencias CS",
+      "protection": "Título/fecha/perro requeridos, hora opcional; límites propios 120/5000; hora específica prevalece sobre general 07:00 configurable, sin segundo aviso.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-04": {
+      "id": "RN-CS-04",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Reminder / preferencias CS",
+      "protection": "Título/fecha/perro requeridos, hora opcional; límites propios 120/5000; hora específica prevalece sobre general 07:00 configurable, sin segundo aviso.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-05": {
+      "id": "RN-CS-05",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Reminder / preferencias CS",
+      "protection": "Título/fecha/perro requeridos, hora opcional; límites propios 120/5000; hora específica prevalece sobre general 07:00 configurable, sin segundo aviso.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-06": {
+      "id": "RN-CS-06",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Reminder / preferencias CS",
+      "protection": "Título/fecha/perro requeridos, hora opcional; límites propios 120/5000; hora específica prevalece sobre general 07:00 configurable, sin segundo aviso.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-07": {
+      "id": "RN-CS-07",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Reminder / preferencias CS",
+      "protection": "Título/fecha/perro requeridos, hora opcional; límites propios 120/5000; hora específica prevalece sobre general 07:00 configurable, sin segundo aviso.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-08": {
+      "id": "RN-CS-08",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Reminder / preferencias CS",
+      "protection": "Título/fecha/perro requeridos, hora opcional; límites propios 120/5000; hora específica prevalece sobre general 07:00 configurable, sin segundo aviso.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-09": {
+      "id": "RN-CS-09",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "query",
+        "presentation",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Creación manual y contexto/selección/filtro/apertura correctos; agrupación por perro y avisos a su identidad.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-10": {
+      "id": "RN-CS-10",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "query",
+        "presentation",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Creación manual y contexto/selección/filtro/apertura correctos; agrupación por perro y avisos a su identidad.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-11": {
+      "id": "RN-CS-11",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "query",
+        "presentation",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Creación manual y contexto/selección/filtro/apertura correctos; agrupación por perro y avisos a su identidad.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-12": {
+      "id": "RN-CS-12",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "query",
+        "presentation",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Creación manual y contexto/selección/filtro/apertura correctos; agrupación por perro y avisos a su identidad.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-13": {
+      "id": "RN-CS-13",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "query",
+        "presentation",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Creación manual y contexto/selección/filtro/apertura correctos; agrupación por perro y avisos a su identidad.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-14": {
+      "id": "RN-CS-14",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "query",
+        "presentation",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Creación manual y contexto/selección/filtro/apertura correctos; agrupación por perro y avisos a su identidad.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-15": {
+      "id": "RN-CS-15",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "query",
+        "presentation",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Creación manual y contexto/selección/filtro/apertura correctos; agrupación por perro y avisos a su identidad.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-16": {
+      "id": "RN-CS-16",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / ReminderSeries",
+      "protection": "Edición y estados/historial; confirmar cancelación/eliminación y cancelar avisos; nunca borrar HR/PC al eliminar recordatorio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-17": {
+      "id": "RN-CS-17",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / ReminderSeries",
+      "protection": "Edición y estados/historial; confirmar cancelación/eliminación y cancelar avisos; nunca borrar HR/PC al eliminar recordatorio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-18": {
+      "id": "RN-CS-18",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "application"
+      ],
+      "aggregate": null,
+      "protection": "Calendario compone origen/perro/fechas; una entrada por previsión/vínculo y cambios/borrado reflejados; no historial clínico alternativo.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-19": {
+      "id": "RN-CS-19",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "application"
+      ],
+      "aggregate": null,
+      "protection": "Calendario compone origen/perro/fechas; una entrada por previsión/vínculo y cambios/borrado reflejados; no historial clínico alternativo.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-20": {
+      "id": "RN-CS-20",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "application"
+      ],
+      "aggregate": null,
+      "protection": "Calendario compone origen/perro/fechas; una entrada por previsión/vínculo y cambios/borrado reflejados; no historial clínico alternativo.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-21": {
+      "id": "RN-CS-21",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "application"
+      ],
+      "aggregate": null,
+      "protection": "Calendario compone origen/perro/fechas; una entrada por previsión/vínculo y cambios/borrado reflejados; no historial clínico alternativo.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-22": {
+      "id": "RN-CS-22",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "application"
+      ],
+      "aggregate": null,
+      "protection": "Calendario compone origen/perro/fechas; una entrada por previsión/vínculo y cambios/borrado reflejados; no historial clínico alternativo.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-23": {
+      "id": "RN-CS-23",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "application"
+      ],
+      "aggregate": null,
+      "protection": "Calendario compone origen/perro/fechas; una entrada por previsión/vínculo y cambios/borrado reflejados; no historial clínico alternativo.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-24": {
+      "id": "RN-CS-24",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "application"
+      ],
+      "aggregate": null,
+      "protection": "Calendario compone origen/perro/fechas; una entrada por previsión/vínculo y cambios/borrado reflejados; no historial clínico alternativo.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-25": {
+      "id": "RN-CS-25",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder",
+      "protection": "Vínculo confirmado, PC posee fecha; cambios/cancelación/completado respetan origen/historial; completar no aplica producto, nueva aplicación exige guardar en PC.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-26": {
+      "id": "RN-CS-26",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "application"
+      ],
+      "aggregate": null,
+      "protection": "Calendario compone origen/perro/fechas; una entrada por previsión/vínculo y cambios/borrado reflejados; no historial clínico alternativo.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-27": {
+      "id": "RN-CS-27",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "application"
+      ],
+      "aggregate": null,
+      "protection": "Calendario compone origen/perro/fechas; una entrada por previsión/vínculo y cambios/borrado reflejados; no historial clínico alternativo.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-28": {
+      "id": "RN-CS-28",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "application"
+      ],
+      "aggregate": null,
+      "protection": "Calendario compone origen/perro/fechas; una entrada por previsión/vínculo y cambios/borrado reflejados; no historial clínico alternativo.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-29": {
+      "id": "RN-CS-29",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "application"
+      ],
+      "aggregate": null,
+      "protection": "Calendario compone origen/perro/fechas; una entrada por previsión/vínculo y cambios/borrado reflejados; no historial clínico alternativo.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-30": {
+      "id": "RN-CS-30",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder",
+      "protection": "Vínculo confirmado, PC posee fecha; cambios/cancelación/completado respetan origen/historial; completar no aplica producto, nueva aplicación exige guardar en PC.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-31": {
+      "id": "RN-CS-31",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder",
+      "protection": "Vínculo confirmado, PC posee fecha; cambios/cancelación/completado respetan origen/historial; completar no aplica producto, nueva aplicación exige guardar en PC.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-32": {
+      "id": "RN-CS-32",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder",
+      "protection": "Vínculo confirmado, PC posee fecha; cambios/cancelación/completado respetan origen/historial; completar no aplica producto, nueva aplicación exige guardar en PC.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-33": {
+      "id": "RN-CS-33",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder",
+      "protection": "Vínculo confirmado, PC posee fecha; cambios/cancelación/completado respetan origen/historial; completar no aplica producto, nueva aplicación exige guardar en PC.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-34": {
+      "id": "RN-CS-34",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "ReminderSeries / ocurrencias",
+      "protection": "Repetición opcional N/unidad, fin inclusivo, ancla día original, independencia de ocurrencias; completar tarde no desplaza; alcance de edición/cancelación preserva completadas.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-35": {
+      "id": "RN-CS-35",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder",
+      "protection": "Vínculo confirmado, PC posee fecha; cambios/cancelación/completado respetan origen/historial; completar no aplica producto, nueva aplicación exige guardar en PC.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-36": {
+      "id": "RN-CS-36",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "ReminderSeries / ocurrencias",
+      "protection": "Repetición opcional N/unidad, fin inclusivo, ancla día original, independencia de ocurrencias; completar tarde no desplaza; alcance de edición/cancelación preserva completadas.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-37": {
+      "id": "RN-CS-37",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "ReminderSeries / ocurrencias",
+      "protection": "Repetición opcional N/unidad, fin inclusivo, ancla día original, independencia de ocurrencias; completar tarde no desplaza; alcance de edición/cancelación preserva completadas.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-38": {
+      "id": "RN-CS-38",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "ReminderSeries / ocurrencias",
+      "protection": "Repetición opcional N/unidad, fin inclusivo, ancla día original, independencia de ocurrencias; completar tarde no desplaza; alcance de edición/cancelación preserva completadas.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-39": {
+      "id": "RN-CS-39",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "ReminderSeries / ocurrencias",
+      "protection": "Repetición opcional N/unidad, fin inclusivo, ancla día original, independencia de ocurrencias; completar tarde no desplaza; alcance de edición/cancelación preserva completadas.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-40": {
+      "id": "RN-CS-40",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "ReminderSeries / ocurrencias",
+      "protection": "Repetición opcional N/unidad, fin inclusivo, ancla día original, independencia de ocurrencias; completar tarde no desplaza; alcance de edición/cancelación preserva completadas.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-41": {
+      "id": "RN-CS-41",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "ReminderSeries / ocurrencias",
+      "protection": "Repetición opcional N/unidad, fin inclusivo, ancla día original, independencia de ocurrencias; completar tarde no desplaza; alcance de edición/cancelación preserva completadas.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-42": {
+      "id": "RN-CS-42",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Notificaciones dispositivo y permisos; todos habilitados sin duplicado por dispositivo; lectura offline, escrituras online, cambios remotos al sincronizar.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-43": {
+      "id": "RN-CS-43",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Notificaciones dispositivo y permisos; todos habilitados sin duplicado por dispositivo; lectura offline, escrituras online, cambios remotos al sincronizar.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-44": {
+      "id": "RN-CS-44",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Reminder / preferencias CS",
+      "protection": "Título/fecha/perro requeridos, hora opcional; límites propios 120/5000; hora específica prevalece sobre general 07:00 configurable, sin segundo aviso.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-45": {
+      "id": "RN-CS-45",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / política temporal",
+      "protection": "Zona del cuidado separada de visualización; vencimiento sin hora al fin del día, no 07:00; ajustes del perro confirmados, excepciones DST específicas, sin retroactivo automático por cambio manual.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-46": {
+      "id": "RN-CS-46",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / política temporal",
+      "protection": "Zona del cuidado separada de visualización; vencimiento sin hora al fin del día, no 07:00; ajustes del perro confirmados, excepciones DST específicas, sin retroactivo automático por cambio manual.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-47": {
+      "id": "RN-CS-47",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / política temporal",
+      "protection": "Zona del cuidado separada de visualización; vencimiento sin hora al fin del día, no 07:00; ajustes del perro confirmados, excepciones DST específicas, sin retroactivo automático por cambio manual.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-48": {
+      "id": "RN-CS-48",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / ReminderSeries",
+      "protection": "Edición y estados/historial; confirmar cancelación/eliminación y cancelar avisos; nunca borrar HR/PC al eliminar recordatorio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-49": {
+      "id": "RN-CS-49",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder",
+      "protection": "Vínculo confirmado, PC posee fecha; cambios/cancelación/completado respetan origen/historial; completar no aplica producto, nueva aplicación exige guardar en PC.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-50": {
+      "id": "RN-CS-50",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / ReminderSeries",
+      "protection": "Edición y estados/historial; confirmar cancelación/eliminación y cancelar avisos; nunca borrar HR/PC al eliminar recordatorio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-51": {
+      "id": "RN-CS-51",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / ReminderSeries",
+      "protection": "Edición y estados/historial; confirmar cancelación/eliminación y cancelar avisos; nunca borrar HR/PC al eliminar recordatorio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-52": {
+      "id": "RN-CS-52",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / ReminderSeries",
+      "protection": "Edición y estados/historial; confirmar cancelación/eliminación y cancelar avisos; nunca borrar HR/PC al eliminar recordatorio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-53": {
+      "id": "RN-CS-53",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / ReminderSeries",
+      "protection": "Edición y estados/historial; confirmar cancelación/eliminación y cancelar avisos; nunca borrar HR/PC al eliminar recordatorio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-54": {
+      "id": "RN-CS-54",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Notificaciones dispositivo y permisos; todos habilitados sin duplicado por dispositivo; lectura offline, escrituras online, cambios remotos al sincronizar.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-55": {
+      "id": "RN-CS-55",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Notificaciones dispositivo y permisos; todos habilitados sin duplicado por dispositivo; lectura offline, escrituras online, cambios remotos al sincronizar.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-56": {
+      "id": "RN-CS-56",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Notificaciones dispositivo y permisos; todos habilitados sin duplicado por dispositivo; lectura offline, escrituras online, cambios remotos al sincronizar.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-57": {
+      "id": "RN-CS-57",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Notificaciones dispositivo y permisos; todos habilitados sin duplicado por dispositivo; lectura offline, escrituras online, cambios remotos al sincronizar.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-58": {
+      "id": "RN-CS-58",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Reminder / preferencias CS",
+      "protection": "Título/fecha/perro requeridos, hora opcional; límites propios 120/5000; hora específica prevalece sobre general 07:00 configurable, sin segundo aviso.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-59": {
+      "id": "RN-CS-59",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Reminder / preferencias CS",
+      "protection": "Título/fecha/perro requeridos, hora opcional; límites propios 120/5000; hora específica prevalece sobre general 07:00 configurable, sin segundo aviso.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-60": {
+      "id": "RN-CS-60",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Formulario y original conservados, descarte explícito, reintento sin duplicar; éxito tras guardar.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-61": {
+      "id": "RN-CS-61",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Formulario y original conservados, descarte explícito, reintento sin duplicar; éxito tras guardar.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-62": {
+      "id": "RN-CS-62",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / ReminderSeries",
+      "protection": "Edición y estados/historial; confirmar cancelación/eliminación y cancelar avisos; nunca borrar HR/PC al eliminar recordatorio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-63": {
+      "id": "RN-CS-63",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / política temporal",
+      "protection": "Zona del cuidado separada de visualización; vencimiento sin hora al fin del día, no 07:00; ajustes del perro confirmados, excepciones DST específicas, sin retroactivo automático por cambio manual.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-64": {
+      "id": "RN-CS-64",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder",
+      "protection": "Vínculo confirmado, PC posee fecha; cambios/cancelación/completado respetan origen/historial; completar no aplica producto, nueva aplicación exige guardar en PC.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-65": {
+      "id": "RN-CS-65",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder",
+      "protection": "Vínculo confirmado, PC posee fecha; cambios/cancelación/completado respetan origen/historial; completar no aplica producto, nueva aplicación exige guardar en PC.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-66": {
+      "id": "RN-CS-66",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / política temporal",
+      "protection": "Zona del cuidado separada de visualización; vencimiento sin hora al fin del día, no 07:00; ajustes del perro confirmados, excepciones DST específicas, sin retroactivo automático por cambio manual.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-67": {
+      "id": "RN-CS-67",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / política temporal",
+      "protection": "Zona del cuidado separada de visualización; vencimiento sin hora al fin del día, no 07:00; ajustes del perro confirmados, excepciones DST específicas, sin retroactivo automático por cambio manual.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-68": {
+      "id": "RN-CS-68",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Notificaciones dispositivo y permisos; todos habilitados sin duplicado por dispositivo; lectura offline, escrituras online, cambios remotos al sincronizar.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-69": {
+      "id": "RN-CS-69",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / política temporal",
+      "protection": "Zona del cuidado separada de visualización; vencimiento sin hora al fin del día, no 07:00; ajustes del perro confirmados, excepciones DST específicas, sin retroactivo automático por cambio manual.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-70": {
+      "id": "RN-CS-70",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / política temporal",
+      "protection": "Zona del cuidado separada de visualización; vencimiento sin hora al fin del día, no 07:00; ajustes del perro confirmados, excepciones DST específicas, sin retroactivo automático por cambio manual.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-71": {
+      "id": "RN-CS-71",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "Reminder",
+      "protection": "Máximo un activo por próxima fecha con exclusión al commit; abrir existente en vez de duplicar.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-CS-72": {
+      "id": "RN-CS-72",
+      "source": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Reminder / política temporal",
+      "protection": "Zona del cuidado separada de visualización; vencimiento sin hora al fin del día, no 07:00; ajustes del perro confirmados, excepciones DST específicas, sin retroactivo automático por cambio manual.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-01": {
+      "id": "RN-DP-01",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "transaction"
+      ],
+      "aggregate": "Dog",
+      "protection": "Identidad presente e inmutable; unicidad global arbitrada al insertar.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-02": {
+      "id": "RN-DP-02",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "Dog",
+      "protection": "Campos mínimos y referencias de raza; complementarios opcionales.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-03": {
+      "id": "RN-DP-03",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "Dog",
+      "protection": "Campos mínimos y referencias de raza; complementarios opcionales.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-04": {
+      "id": "RN-DP-04",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "Dog",
+      "protection": "Campos mínimos y referencias de raza; complementarios opcionales.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-05": {
+      "id": "RN-DP-05",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "open"
+      ],
+      "aggregate": null,
+      "protection": "Edad derivada; presentación y calendario exactos por precisar.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-06": {
+      "id": "RN-DP-06",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Dog",
+      "protection": "Validar nacimiento/fallecimiento contra hoy confiable y entre sí, también al editar.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-07": {
+      "id": "RN-DP-07",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "open"
+      ],
+      "aggregate": "Dog / Growth Tracking",
+      "protection": "Dog protege altura positiva; GT posee peso positivo y reglas completas pendientes.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-08": {
+      "id": "RN-DP-08",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction"
+      ],
+      "aggregate": "Dog / DogCollection / GT",
+      "protection": "Coordinar alta y primera medición opcional; comportamiento ante fallo parcial pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-09": {
+      "id": "RN-DP-09",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "open"
+      ],
+      "aggregate": null,
+      "protection": "Consultar último peso a GT; criterio exacto de última medición pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-10": {
+      "id": "RN-DP-10",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "post-MVP",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "post-mvp"
+      ],
+      "aggregate": null,
+      "protection": "3D fuera del MVP; estado original preservado.",
+      "implementationStatus": "Fuera del MVP"
+    },
+    "RN-DP-11": {
+      "id": "RN-DP-11",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "post-MVP",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "post-mvp"
+      ],
+      "aggregate": null,
+      "protection": "3D fuera del MVP; estado original preservado.",
+      "implementationStatus": "Fuera del MVP"
+    },
+    "RN-DP-12": {
+      "id": "RN-DP-12",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente_parcial",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "infrastructure"
+      ],
+      "aggregate": "Dog",
+      "protection": "Cero/una foto personalizada y cinco adicionales independientes; storage pendiente.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-13": {
+      "id": "RN-DP-13",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "post-MVP",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "post-mvp"
+      ],
+      "aggregate": null,
+      "protection": "3D fuera del MVP; estado original preservado.",
+      "implementationStatus": "Fuera del MVP"
+    },
+    "RN-DP-14": {
+      "id": "RN-DP-14",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "presentation"
+      ],
+      "aggregate": "Dog",
+      "protection": "Tipo de discapacidad solo cuando status indica discapacidad.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-15": {
+      "id": "RN-DP-15",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Dog",
+      "protection": "Validar nacimiento/fallecimiento contra hoy confiable y entre sí, también al editar.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-16": {
+      "id": "RN-DP-16",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Dog / DogCollection",
+      "protection": "Owner inmutable, sin transferencia ni límite de perros; aplicación valida actor y propiedad.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-17": {
+      "id": "RN-DP-17",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Dog / DogCollection",
+      "protection": "Owner inmutable, sin transferencia ni límite de perros; aplicación valida actor y propiedad.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-18": {
+      "id": "RN-DP-18",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "Dog",
+      "protection": "Comparación exacta sensible a mayúsculas; commit atómico de nombre por propietario al crear/renombrar, normalización pendiente.",
+      "implementationStatus": "Política previa probada; garantía de persistencia no implementada"
+    },
+    "RN-DP-19": {
+      "id": "RN-DP-19",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Dog / DogCollection",
+      "protection": "Owner inmutable, sin transferencia ni límite de perros; aplicación valida actor y propiedad.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-20": {
+      "id": "RN-DP-20",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente_parcial",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "query"
+      ],
+      "aggregate": "Dog",
+      "protection": "Cambio de raza vigente; actualización 3D del texto histórico queda post-MVP.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-21": {
+      "id": "RN-DP-21",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "infrastructure"
+      ],
+      "aggregate": "Dog",
+      "protection": "Cero/una foto personalizada y cinco adicionales independientes; storage pendiente.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-22": {
+      "id": "RN-DP-22",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Borrado definitivo coordinado de todos los asociados/archivos/enlaces; confirmar solo al terminar.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-23": {
+      "id": "RN-DP-23",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "Dog / DogCollection",
+      "protection": "Fecha define ciclo de vida; conservar historiales, mover a Recuerdos y desactivar pendientes CS con coordinación recuperable.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-24": {
+      "id": "RN-DP-24",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "Dog / DogCollection",
+      "protection": "Fecha define ciclo de vida; conservar historiales, mover a Recuerdos y desactivar pendientes CS con coordinación recuperable.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-25": {
+      "id": "RN-DP-25",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Privacidad y autorización por actor autenticado mediante contrato DP; no confiar OwnerId del cliente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-26": {
+      "id": "RN-DP-26",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "ProfileShare",
+      "protection": "Permisos de compartir y operación por propietario; acceso público no implementado.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-27": {
+      "id": "RN-DP-27",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Lectura previamente sincronizada; mutaciones requieren internet. El agregado no consulta conectividad.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-28": {
+      "id": "RN-DP-28",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Lectura previamente sincronizada; mutaciones requieren internet. El agregado no consulta conectividad.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-29": {
+      "id": "RN-DP-29",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Privacidad y autorización por actor autenticado mediante contrato DP; no confiar OwnerId del cliente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-30": {
+      "id": "RN-DP-30",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Borrado definitivo coordinado de todos los asociados/archivos/enlaces; confirmar solo al terminar.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-31": {
+      "id": "RN-DP-31",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "ProfileShare",
+      "protection": "Lectura por secciones completas, 24 h; etiqueta preventiva PC r5. Revalidar cada consulta/archivo y proyectar origen actual.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-32": {
+      "id": "RN-DP-32",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Dog",
+      "protection": "Fallecimiento corregible/eliminable; perfil e historial siguen editables; efectos externos coordinados.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-33": {
+      "id": "RN-DP-33",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction",
+        "query"
+      ],
+      "aggregate": "Dog / DogCollection",
+      "protection": "Recuerdos y retorno al final; permitir nuevos recordatorios sin reactivar antiguos.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-34": {
+      "id": "RN-DP-34",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "Dog",
+      "protection": "Fallecimiento corregible/eliminable; perfil e historial siguen editables; efectos externos coordinados.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-35": {
+      "id": "RN-DP-35",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "Dog",
+      "protection": "Comparación exacta sensible a mayúsculas; commit atómico de nombre por propietario al crear/renombrar, normalización pendiente.",
+      "implementationStatus": "Política previa probada; garantía de persistencia no implementada"
+    },
+    "RN-DP-36": {
+      "id": "RN-DP-36",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "DogCollection",
+      "protection": "Permutación exacta sin duplicados/omisiones; alta al final; revisión optimista del orden.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-37": {
+      "id": "RN-DP-37",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "ProfileShare",
+      "protection": "Lectura por secciones completas, 24 h; etiqueta preventiva PC r5. Revalidar cada consulta/archivo y proyectar origen actual.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-38": {
+      "id": "RN-DP-38",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "ProfileShare",
+      "protection": "Lectura por secciones completas, 24 h; etiqueta preventiva PC r5. Revalidar cada consulta/archivo y proyectar origen actual.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-39": {
+      "id": "RN-DP-39",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction",
+        "query"
+      ],
+      "aggregate": "Dog / DogCollection",
+      "protection": "Recuerdos y retorno al final; permitir nuevos recordatorios sin reactivar antiguos.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-40": {
+      "id": "RN-DP-40",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction",
+        "query"
+      ],
+      "aggregate": "Dog / DogCollection",
+      "protection": "Recuerdos y retorno al final; permitir nuevos recordatorios sin reactivar antiguos.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-41": {
+      "id": "RN-DP-41",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "ProfileShare",
+      "protection": "Lectura por secciones completas, 24 h; etiqueta preventiva PC r5. Revalidar cada consulta/archivo y proyectar origen actual.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-42": {
+      "id": "RN-DP-42",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "ProfileShare",
+      "protection": "Política previa detecta vigente; exclusión por DogId al commit entre creación/revocación/caducidad.",
+      "implementationStatus": "Política previa probada; garantía de persistencia no implementada"
+    },
+    "RN-DP-43": {
+      "id": "RN-DP-43",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "presentation",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Destinatario consulta sin cuenta solo bajo permiso del enlace; no implementado acceso real.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-44": {
+      "id": "RN-DP-44",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "DogCollection",
+      "protection": "Permutación exacta sin duplicados/omisiones; alta al final; revisión optimista del orden.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-45": {
+      "id": "RN-DP-45",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente_parcial",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Foto visible en MVP y Recuerdos; 3D post-MVP. Estado vigente_parcial intacto.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-46": {
+      "id": "RN-DP-46",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "Dog",
+      "protection": "Dos sociabilidades independientes opcionales de cuatro niveles; hasta tres temperamentos sin cerrar catálogo.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-47": {
+      "id": "RN-DP-47",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "ProfileShare",
+      "protection": "Política previa detecta vigente; exclusión por DogId al commit entre creación/revocación/caducidad.",
+      "implementationStatus": "Política previa probada; garantía de persistencia no implementada"
+    },
+    "RN-DP-48": {
+      "id": "RN-DP-48",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "query",
+        "infrastructure"
+      ],
+      "aggregate": "ProfileShare",
+      "protection": "Consultar información actual autorizada; no snapshots congelados ni ampliación automática de permisos.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-49": {
+      "id": "RN-DP-49",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "transaction",
+        "query"
+      ],
+      "aggregate": "Dog / DogCollection",
+      "protection": "Recuerdos y retorno al final; permitir nuevos recordatorios sin reactivar antiguos.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-50": {
+      "id": "RN-DP-50",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "Dog",
+      "protection": "Dos sociabilidades independientes opcionales de cuatro niveles; hasta tres temperamentos sin cerrar catálogo.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-51": {
+      "id": "RN-DP-51",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "Dog",
+      "protection": "Dos sociabilidades independientes opcionales de cuatro niveles; hasta tres temperamentos sin cerrar catálogo.",
+      "implementationStatus": "Dominio local implementado y probado; coordinación externa pendiente"
+    },
+    "RN-DP-52": {
+      "id": "RN-DP-52",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "post-MVP",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "post-mvp"
+      ],
+      "aggregate": null,
+      "protection": "3D fuera del MVP; estado original preservado.",
+      "implementationStatus": "Fuera del MVP"
+    },
+    "RN-DP-53": {
+      "id": "RN-DP-53",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "open"
+      ],
+      "aggregate": null,
+      "protection": "Completitud con ponderaciones recuperadas; granularidad/redondeo pendientes. No implementar desde ejemplos.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-54": {
+      "id": "RN-DP-54",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "open"
+      ],
+      "aggregate": null,
+      "protection": "Completitud con ponderaciones recuperadas; granularidad/redondeo pendientes. No implementar desde ejemplos.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-55": {
+      "id": "RN-DP-55",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "open"
+      ],
+      "aggregate": null,
+      "protection": "Completitud con ponderaciones recuperadas; granularidad/redondeo pendientes. No implementar desde ejemplos.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-56": {
+      "id": "RN-DP-56",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Regla de navegación/presentación; no convierte pantallas en agregados ni cambia el dominio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-57": {
+      "id": "RN-DP-57",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente_parcial",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Foto visible en MVP y Recuerdos; 3D post-MVP. Estado vigente_parcial intacto.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-58": {
+      "id": "RN-DP-58",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente_parcial",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Foto visible en MVP y Recuerdos; 3D post-MVP. Estado vigente_parcial intacto.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-59": {
+      "id": "RN-DP-59",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Fallback de raza derivado si no hay foto personalizada; no se persiste como foto del usuario.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-60": {
+      "id": "RN-DP-60",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "No guardar antes de terminar registro; abandono no crea perfil; confirmar éxito tras commit y coordinación.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-61": {
+      "id": "RN-DP-61",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "No guardar antes de terminar registro; abandono no crea perfil; confirmar éxito tras commit y coordinación.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-62": {
+      "id": "RN-DP-62",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Regla de navegación/presentación; no convierte pantallas en agregados ni cambia el dominio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-63": {
+      "id": "RN-DP-63",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Regla de navegación/presentación; no convierte pantallas en agregados ni cambia el dominio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-64": {
+      "id": "RN-DP-64",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Regla de navegación/presentación; no convierte pantallas en agregados ni cambia el dominio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-65": {
+      "id": "RN-DP-65",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Regla de navegación/presentación; no convierte pantallas en agregados ni cambia el dominio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-66": {
+      "id": "RN-DP-66",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query"
+      ],
+      "aggregate": null,
+      "protection": "Consultar próxima vacuna/antipulgas de PC; no duplicar aplicación en Dog.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-67": {
+      "id": "RN-DP-67",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query"
+      ],
+      "aggregate": null,
+      "protection": "Consultar próxima vacuna/antipulgas de PC; no duplicar aplicación en Dog.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-68": {
+      "id": "RN-DP-68",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "open",
+        "query"
+      ],
+      "aggregate": null,
+      "protection": "Conflicto con HR notas libres; no inferir enfermedad activa ni crear agregado Disease.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-69": {
+      "id": "RN-DP-69",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "open"
+      ],
+      "aggregate": null,
+      "protection": "Consultar último peso a GT; criterio exacto de última medición pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-70": {
+      "id": "RN-DP-70",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "open"
+      ],
+      "aggregate": null,
+      "protection": "Acceso a información preventiva por raza; catálogo Breed Knowledge pendiente, sin recomendaciones clínicas inventadas.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-71": {
+      "id": "RN-DP-71",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Regla de navegación/presentación; no convierte pantallas en agregados ni cambia el dominio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-72": {
+      "id": "RN-DP-72",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Regla de navegación/presentación; no convierte pantallas en agregados ni cambia el dominio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-73": {
+      "id": "RN-DP-73",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "No guardar antes de terminar registro; abandono no crea perfil; confirmar éxito tras commit y coordinación.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-74": {
+      "id": "RN-DP-74",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Regla de navegación/presentación; no convierte pantallas en agregados ni cambia el dominio.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-DP-75": {
+      "id": "RN-DP-75",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "open"
+      ],
+      "aggregate": null,
+      "protection": "Completitud con ponderaciones recuperadas; granularidad/redondeo pendientes. No implementar desde ejemplos.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-01": {
+      "id": "RN-HR-01",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Texto libre único campo visible obligatorio; opciones no obligatorias; sin estado clínico/seguimiento estructurado.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-02": {
+      "id": "RN-HR-02",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Texto libre único campo visible obligatorio; opciones no obligatorias; sin estado clínico/seguimiento estructurado.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-03": {
+      "id": "RN-HR-03",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Texto libre único campo visible obligatorio; opciones no obligatorias; sin estado clínico/seguimiento estructurado.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-04": {
+      "id": "RN-HR-04",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Texto libre único campo visible obligatorio; opciones no obligatorias; sin estado clínico/seguimiento estructurado.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-05": {
+      "id": "RN-HR-05",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Texto libre único campo visible obligatorio; opciones no obligatorias; sin estado clínico/seguimiento estructurado.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-06": {
+      "id": "RN-HR-06",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Texto libre único campo visible obligatorio; opciones no obligatorias; sin estado clínico/seguimiento estructurado.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-07": {
+      "id": "RN-HR-07",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Texto libre único campo visible obligatorio; opciones no obligatorias; sin estado clínico/seguimiento estructurado.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-08": {
+      "id": "RN-HR-08",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Texto libre único campo visible obligatorio; opciones no obligatorias; sin estado clínico/seguimiento estructurado.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-09": {
+      "id": "RN-HR-09",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Texto libre único campo visible obligatorio; opciones no obligatorias; sin estado clínico/seguimiento estructurado.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-10": {
+      "id": "RN-HR-10",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "query",
+        "open"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Conservar creación original; ordenar fecha del evento o creación descendente, reubicar solo por cambio de fecha. Precisión/desempate pendientes.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-11": {
+      "id": "RN-HR-11",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Confirmación única y borrado definitivo de nota/adjuntos; no basta borrar metadatos.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-12": {
+      "id": "RN-HR-12",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Confirmación única y borrado definitivo de nota/adjuntos; no basta borrar metadatos.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-13": {
+      "id": "RN-HR-13",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "query",
+        "open"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Conservar creación original; ordenar fecha del evento o creación descendente, reubicar solo por cambio de fecha. Precisión/desempate pendientes.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-14": {
+      "id": "RN-HR-14",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "query",
+        "open"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Conservar creación original; ordenar fecha del evento o creación descendente, reubicar solo por cambio de fecha. Precisión/desempate pendientes.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-15": {
+      "id": "RN-HR-15",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "query",
+        "open"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Conservar creación original; ordenar fecha del evento o creación descendente, reubicar solo por cambio de fecha. Precisión/desempate pendientes.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-16": {
+      "id": "RN-HR-16",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "query",
+        "open"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Conservar creación original; ordenar fecha del evento o creación descendente, reubicar solo por cambio de fecha. Precisión/desempate pendientes.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-17": {
+      "id": "RN-HR-17",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "infrastructure",
+        "open"
+      ],
+      "aggregate": "HealthNote / HealthAttachment",
+      "protection": "Fotografías/PDF opcionales, cinco archivos, 10 MB; formato concreto imagen y MB/MiB pendientes; validar contenido real.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-18": {
+      "id": "RN-HR-18",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Confirmación única y borrado definitivo de nota/adjuntos; no basta borrar metadatos.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-19": {
+      "id": "RN-HR-19",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Confirmación única y borrado definitivo de nota/adjuntos; no basta borrar metadatos.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-20": {
+      "id": "RN-HR-20",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "infrastructure",
+        "open"
+      ],
+      "aggregate": "HealthNote / HealthAttachment",
+      "protection": "Fotografías/PDF opcionales, cinco archivos, 10 MB; formato concreto imagen y MB/MiB pendientes; validar contenido real.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-21": {
+      "id": "RN-HR-21",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "infrastructure",
+        "open"
+      ],
+      "aggregate": "HealthNote / HealthAttachment",
+      "protection": "Fotografías/PDF opcionales, cinco archivos, 10 MB; formato concreto imagen y MB/MiB pendientes; validar contenido real.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-22": {
+      "id": "RN-HR-22",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "query",
+        "open"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Conservar creación original; ordenar fecha del evento o creación descendente, reubicar solo por cambio de fecha. Precisión/desempate pendientes.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-23": {
+      "id": "RN-HR-23",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "query",
+        "open"
+      ],
+      "aggregate": "HealthNote",
+      "protection": "Conservar creación original; ordenar fecha del evento o creación descendente, reubicar solo por cambio de fecha. Precisión/desempate pendientes.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-24": {
+      "id": "RN-HR-24",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Leer sincronizado offline; adjuntos solo locales; mutar con internet.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-25": {
+      "id": "RN-HR-25",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Leer sincronizado offline; adjuntos solo locales; mutar con internet.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-HR-26": {
+      "id": "RN-HR-26",
+      "source": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sourceStatus": "Documentada en HR r6; conservar alcance de la fuente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Leer sincronizado offline; adjuntos solo locales; mutar con internet.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-01": {
+      "id": "RN-IA-01",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure",
+        "transaction"
+      ],
+      "aggregate": "Account / desafíos candidatos",
+      "protection": "Proveedor o modelo local protege verificación, TTL/intentos y sesiones con reloj y atomicidad; proveedor pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-02": {
+      "id": "RN-IA-02",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure",
+        "transaction"
+      ],
+      "aggregate": "Account / desafíos candidatos",
+      "protection": "Proveedor o modelo local protege verificación, TTL/intentos y sesiones con reloj y atomicidad; proveedor pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-03": {
+      "id": "RN-IA-03",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure",
+        "transaction"
+      ],
+      "aggregate": "Account / desafíos candidatos",
+      "protection": "Proveedor o modelo local protege verificación, TTL/intentos y sesiones con reloj y atomicidad; proveedor pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-04": {
+      "id": "RN-IA-04",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure",
+        "transaction"
+      ],
+      "aggregate": "Account / desafíos candidatos",
+      "protection": "Proveedor o modelo local protege verificación, TTL/intentos y sesiones con reloj y atomicidad; proveedor pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-05": {
+      "id": "RN-IA-05",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "open",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "Account candidato",
+      "protection": "Estado vigente conservado, evidencia sin respuesta individual específica; no promover a aprobación recuperada.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-06": {
+      "id": "RN-IA-06",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure",
+        "transaction"
+      ],
+      "aggregate": "Account / desafíos candidatos",
+      "protection": "Proveedor o modelo local protege verificación, TTL/intentos y sesiones con reloj y atomicidad; proveedor pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-07": {
+      "id": "RN-IA-07",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Account / sesiones candidatas",
+      "protection": "Persistencia de sesión, salida/invalidación y múltiples dispositivos según contratos IA.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-08": {
+      "id": "RN-IA-08",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Account / sesiones candidatas",
+      "protection": "Persistencia de sesión, salida/invalidación y múltiples dispositivos según contratos IA.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-09": {
+      "id": "RN-IA-09",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "post-MVP",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "post-mvp"
+      ],
+      "aggregate": null,
+      "protection": "Vinculación de proveedores pospuesta; no implementar por inferencia.",
+      "implementationStatus": "Fuera del MVP"
+    },
+    "RN-IA-10": {
+      "id": "RN-IA-10",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure",
+        "transaction"
+      ],
+      "aggregate": "Account / desafíos candidatos",
+      "protection": "Proveedor o modelo local protege verificación, TTL/intentos y sesiones con reloj y atomicidad; proveedor pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-11": {
+      "id": "RN-IA-11",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Confirmación y reautenticación; eliminación coordinada de cuenta/perros/datos y éxito final verificable.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-12": {
+      "id": "RN-IA-12",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Confirmación y reautenticación; eliminación coordinada de cuenta/perros/datos y éxito final verificable.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-13": {
+      "id": "RN-IA-13",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "open",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "Account candidato",
+      "protection": "Estado vigente conservado, evidencia sin respuesta individual específica; no promover a aprobación recuperada.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-14": {
+      "id": "RN-IA-14",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "open",
+        "application",
+        "transaction"
+      ],
+      "aggregate": "Account candidato",
+      "protection": "Estado vigente conservado, evidencia sin respuesta individual específica; no promover a aprobación recuperada.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-15": {
+      "id": "RN-IA-15",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure",
+        "transaction"
+      ],
+      "aggregate": "Account / desafíos candidatos",
+      "protection": "Proveedor o modelo local protege verificación, TTL/intentos y sesiones con reloj y atomicidad; proveedor pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-16": {
+      "id": "RN-IA-16",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure",
+        "transaction"
+      ],
+      "aggregate": "Account / desafíos candidatos",
+      "protection": "Proveedor o modelo local protege verificación, TTL/intentos y sesiones con reloj y atomicidad; proveedor pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-17": {
+      "id": "RN-IA-17",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure",
+        "transaction"
+      ],
+      "aggregate": "Account / desafíos candidatos",
+      "protection": "Proveedor o modelo local protege verificación, TTL/intentos y sesiones con reloj y atomicidad; proveedor pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-18": {
+      "id": "RN-IA-18",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure",
+        "transaction"
+      ],
+      "aggregate": "Account / desafíos candidatos",
+      "protection": "Proveedor o modelo local protege verificación, TTL/intentos y sesiones con reloj y atomicidad; proveedor pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-19": {
+      "id": "RN-IA-19",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "Account / sesiones candidatas",
+      "protection": "Persistencia de sesión, salida/invalidación y múltiples dispositivos según contratos IA.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-20": {
+      "id": "RN-IA-20",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure",
+        "transaction"
+      ],
+      "aggregate": "Account / desafíos candidatos",
+      "protection": "Proveedor o modelo local protege verificación, TTL/intentos y sesiones con reloj y atomicidad; proveedor pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-21": {
+      "id": "RN-IA-21",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure",
+        "transaction"
+      ],
+      "aggregate": "Account / desafíos candidatos",
+      "protection": "Proveedor o modelo local protege verificación, TTL/intentos y sesiones con reloj y atomicidad; proveedor pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-22": {
+      "id": "RN-IA-22",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "propuesta_no_aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "open"
+      ],
+      "aggregate": null,
+      "protection": "Propuestas no aprobadas conservadas; no implementar como nuevas reglas vigentes.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-23": {
+      "id": "RN-IA-23",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "propuesta_no_aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "open"
+      ],
+      "aggregate": null,
+      "protection": "Propuestas no aprobadas conservadas; no implementar como nuevas reglas vigentes.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-24": {
+      "id": "RN-IA-24",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "propuesta_no_aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "open"
+      ],
+      "aggregate": null,
+      "protection": "Propuestas no aprobadas conservadas; no implementar como nuevas reglas vigentes.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-IA-25": {
+      "id": "RN-IA-25",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "propuesta_no_aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "open"
+      ],
+      "aggregate": null,
+      "protection": "Propuestas no aprobadas conservadas; no implementar como nuevas reglas vigentes.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-OP-01": {
+      "id": "RN-OP-01",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "transaction"
+      ],
+      "aggregate": "OwnerProfile",
+      "protection": "Identificador único y vínculo con AccountId; exclusión de identidad al commit.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-OP-02": {
+      "id": "RN-OP-02",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "OwnerProfile",
+      "protection": "Nombre/apellidos requeridos, país opcional, modificación autorizada; no copiar longitudes de otros contextos.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-OP-03": {
+      "id": "RN-OP-03",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "OwnerProfile",
+      "protection": "Nombre/apellidos requeridos, país opcional, modificación autorizada; no copiar longitudes de otros contextos.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-OP-04": {
+      "id": "RN-OP-04",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Sin foto personalizada; avatar de iniciales derivado, algoritmo pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-OP-05": {
+      "id": "RN-OP-05",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Onboarding permite omitir país/perro; uso sin perros permitido.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-OP-06": {
+      "id": "RN-OP-06",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Onboarding permite omitir país/perro; uso sin perros permitido.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-OP-07": {
+      "id": "RN-OP-07",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Onboarding permite omitir país/perro; uso sin perros permitido.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-OP-08": {
+      "id": "RN-OP-08",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "OwnerProfile",
+      "protection": "Nombre/apellidos requeridos, país opcional, modificación autorizada; no copiar longitudes de otros contextos.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-OP-09": {
+      "id": "RN-OP-09",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Onboarding permite omitir país/perro; uso sin perros permitido.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-OP-10": {
+      "id": "RN-OP-10",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "OwnerProfile",
+      "protection": "Nombre/apellidos requeridos, país opcional, modificación autorizada; no copiar longitudes de otros contextos.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-OP-11": {
+      "id": "RN-OP-11",
+      "source": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sourceStatus": "vigente",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query",
+        "presentation"
+      ],
+      "aggregate": null,
+      "protection": "Sin foto personalizada; avatar de iniciales derivado, algoritmo pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-01": {
+      "id": "RN-PC-01",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Campos y fechas propios de PC; producto trim/no blanco 120, notas 5000, fecha aplicada no futura, próxima posterior opcional/manual incluso histórica; cómputo caracteres pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-02": {
+      "id": "RN-PC-02",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Campos y fechas propios de PC; producto trim/no blanco 120, notas 5000, fecha aplicada no futura, próxima posterior opcional/manual incluso histórica; cómputo caracteres pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-03": {
+      "id": "RN-PC-03",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Campos y fechas propios de PC; producto trim/no blanco 120, notas 5000, fecha aplicada no futura, próxima posterior opcional/manual incluso histórica; cómputo caracteres pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-04": {
+      "id": "RN-PC-04",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Campos y fechas propios de PC; producto trim/no blanco 120, notas 5000, fecha aplicada no futura, próxima posterior opcional/manual incluso histórica; cómputo caracteres pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-05": {
+      "id": "RN-PC-05",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Campos y fechas propios de PC; producto trim/no blanco 120, notas 5000, fecha aplicada no futura, próxima posterior opcional/manual incluso histórica; cómputo caracteres pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-06": {
+      "id": "RN-PC-06",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "PreventiveCareRecord / PreventiveAttachment",
+      "protection": "Cinco adjuntos, 10 MB, JPG/JPEG/PNG/HEIC/PDF; validar archivos reales y conservar formulario al rechazar incompatible.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-07": {
+      "id": "RN-PC-07",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "PreventiveCareRecord / PreventiveAttachment",
+      "protection": "Cinco adjuntos, 10 MB, JPG/JPEG/PNG/HEIC/PDF; validar archivos reales y conservar formulario al rechazar incompatible.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-08": {
+      "id": "RN-PC-08",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "PreventiveCareRecord / PreventiveAttachment",
+      "protection": "Cinco adjuntos, 10 MB, JPG/JPEG/PNG/HEIC/PDF; validar archivos reales y conservar formulario al rechazar incompatible.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-09": {
+      "id": "RN-PC-09",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure",
+        "presentation"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Guardar explícito, reintento idempotente y original conservado ante fallo; ningún adjunto omitido automáticamente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-10": {
+      "id": "RN-PC-10",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Borrado definitivo conjunto tras confirmación única; cancelar conserva original.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-11": {
+      "id": "RN-PC-11",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Borrado definitivo conjunto tras confirmación única; cancelar conserva original.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-12": {
+      "id": "RN-PC-12",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Orden descendente aplicación/creación original; edición notas/adjuntos no reordena.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-13": {
+      "id": "RN-PC-13",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Campos y fechas propios de PC; producto trim/no blanco 120, notas 5000, fecha aplicada no futura, próxima posterior opcional/manual incluso histórica; cómputo caracteres pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-14": {
+      "id": "RN-PC-14",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Campos y fechas propios de PC; producto trim/no blanco 120, notas 5000, fecha aplicada no futura, próxima posterior opcional/manual incluso histórica; cómputo caracteres pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-15": {
+      "id": "RN-PC-15",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Campos y fechas propios de PC; producto trim/no blanco 120, notas 5000, fecha aplicada no futura, próxima posterior opcional/manual incluso histórica; cómputo caracteres pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-16": {
+      "id": "RN-PC-16",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Campos y fechas propios de PC; producto trim/no blanco 120, notas 5000, fecha aplicada no futura, próxima posterior opcional/manual incluso histórica; cómputo caracteres pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-17": {
+      "id": "RN-PC-17",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "PreventiveCareRecord / PreventiveAttachment",
+      "protection": "Cinco adjuntos, 10 MB, JPG/JPEG/PNG/HEIC/PDF; validar archivos reales y conservar formulario al rechazar incompatible.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-18": {
+      "id": "RN-PC-18",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure",
+        "presentation"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Guardar explícito, reintento idempotente y original conservado ante fallo; ningún adjunto omitido automáticamente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-19": {
+      "id": "RN-PC-19",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure",
+        "presentation"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Guardar explícito, reintento idempotente y original conservado ante fallo; ningún adjunto omitido automáticamente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-20": {
+      "id": "RN-PC-20",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure",
+        "presentation"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Guardar explícito, reintento idempotente y original conservado ante fallo; ningún adjunto omitido automáticamente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-21": {
+      "id": "RN-PC-21",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Lectura sincronizada offline y adjuntos solo locales; no borradores offline inventados.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-22": {
+      "id": "RN-PC-22",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Lectura sincronizada offline y adjuntos solo locales; no borradores offline inventados.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-23": {
+      "id": "RN-PC-23",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure",
+        "presentation"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Guardar explícito, reintento idempotente y original conservado ante fallo; ningún adjunto omitido automáticamente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-24": {
+      "id": "RN-PC-24",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "transaction",
+        "infrastructure",
+        "presentation"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Guardar explícito, reintento idempotente y original conservado ante fallo; ningún adjunto omitido automáticamente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-25": {
+      "id": "RN-PC-25",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Campos y fechas propios de PC; producto trim/no blanco 120, notas 5000, fecha aplicada no futura, próxima posterior opcional/manual incluso histórica; cómputo caracteres pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-26": {
+      "id": "RN-PC-26",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "query"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Orden descendente aplicación/creación original; edición notas/adjuntos no reordena.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-27": {
+      "id": "RN-PC-27",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "PreventiveCareRecord / PreventiveAttachment",
+      "protection": "Cinco adjuntos, 10 MB, JPG/JPEG/PNG/HEIC/PDF; validar archivos reales y conservar formulario al rechazar incompatible.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-28": {
+      "id": "RN-PC-28",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "domain",
+        "application",
+        "infrastructure"
+      ],
+      "aggregate": "PreventiveCareRecord / PreventiveAttachment",
+      "protection": "Cinco adjuntos, 10 MB, JPG/JPEG/PNG/HEIC/PDF; validar archivos reales y conservar formulario al rechazar incompatible.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-29": {
+      "id": "RN-PC-29",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "query"
+      ],
+      "aggregate": "PreventiveCareRecord",
+      "protection": "Próxima fecha no crea aviso. Pendiente histórico de vínculo concretado por CS r2; su coordinación sigue pendiente.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-30": {
+      "id": "RN-PC-30",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "query",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Sección Cuidados preventivos completa y adjuntos existentes solo si autorizada; vigencia/revocación DP.",
+      "implementationStatus": "Modelado; sin implementación"
+    },
+    "RN-PC-31": {
+      "id": "RN-PC-31",
+      "source": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sourceStatus": "Aprobada",
+      "assignmentStatus": "Propuesta técnica de responsabilidad",
+      "layers": [
+        "application",
+        "query",
+        "infrastructure"
+      ],
+      "aggregate": null,
+      "protection": "Sección Cuidados preventivos completa y adjuntos existentes solo si autorizada; vigencia/revocación DP.",
+      "implementationStatus": "Modelado; sin implementación"
+    }
+  }
+}

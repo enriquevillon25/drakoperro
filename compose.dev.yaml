@@ -1,0 +1,39 @@
+name: drako-local
+
+services:
+  postgres:
+    image: postgres:18@sha256:5bf055c7e002b432aea71501b03b09c53097f68e4456a87529efb48637fae579
+    environment:
+      POSTGRES_USER: drako_admin
+      POSTGRES_DB: drako_dev
+      POSTGRES_PASSWORD: ${DRAKO_DEV_DATABASE_PASSWORD:?Ejecuta npm run dev:setup}
+      POSTGRES_HOST_AUTH_METHOD: scram-sha-256
+    ports:
+      - '127.0.0.1:5433:5432'
+    volumes:
+      - postgres_data:/var/lib/postgresql
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U drako_admin -d drako_dev']
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  mailpit:
+    image: axllent/mailpit@sha256:1f1a10999bb1ff72519f4d2693b1e08d878dd90f3beeb6abb5ecf1889f960721
+    environment:
+      MP_SMTP_TLS_CERT: /certs/server.crt
+      MP_SMTP_TLS_KEY: /certs/server.key
+      MP_SMTP_REQUIRE_STARTTLS: 'true'
+      MP_UI_TLS_CERT: /certs/server.crt
+      MP_UI_TLS_KEY: /certs/server.key
+      MP_DATABASE: /data/mailpit.db
+      MP_DISABLE_VERSION_CHECK: 'true'
+    ports:
+      - '127.0.0.1:1025:1025'
+      - '127.0.0.1:8025:8025'
+    volumes:
+      - ./.local/tls:/certs:ro
+      - mail_data:/data
+
+volumes:
+  postgres_data:
+  mail_data:

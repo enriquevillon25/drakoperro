@@ -1,0 +1,698 @@
+{
+  "info": {
+    "name": "Drako · Backend local",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Backend NestJS con PostgreSQL y cookie de sesión. Importa el entorno local, agrega .local/tls/ca.crt como CA en Postman y mantén activa la validación SSL. No requiere Bearer token. El registro público aún no está implementado. Las cuentas incluidas son fixtures locales. Registro coordinado y recuperación disponibles según configuración del entorno. Las versiones legales reales siguen pendientes; la colección no proporciona documentos ni aprobación de producto."
+  },
+  "auth": {
+    "type": "noauth"
+  },
+  "item": [
+    {
+      "name": "01 · Infraestructura",
+      "item": [
+        {
+          "name": "Salud",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              }
+            ],
+            "url": "{{baseUrl}}/api/health",
+            "description": ""
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": ["pm.test('HTTP 200', () => pm.response.to.have.status(200));"]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Base de datos",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              }
+            ],
+            "url": "{{baseUrl}}/api/database",
+            "description": ""
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": ["pm.test('HTTP 200', () => pm.response.to.have.status(200));"]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "02 · Sesión",
+      "item": [
+        {
+          "name": "Iniciar sesión",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/auth/password",
+            "description": "Postman guarda la cookie Secure automáticamente. Conserva habilitado el cookie jar.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{email}}\",\n  \"password\": \"{{password}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "const data = pm.response.json();",
+                  "pm.test('Sesión confirmada', () => pm.expect(data.status).to.eql('authenticated'));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Consultar sesión",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/auth/session",
+            "description": ""
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": ["pm.test('HTTP 200', () => pm.response.to.have.status(200));"]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Cerrar sesión",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/auth/sign-out",
+            "description": ""
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": ["pm.test('HTTP 200', () => pm.response.to.have.status(200));"]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03 · Perfil del propietario",
+      "item": [
+        {
+          "name": "Consultar mi perfil y guardar revisión",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/owner-profile",
+            "description": ""
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "const data = pm.response.json();",
+                  "if (data.profile) pm.environment.set('ownerRevision', data.profile.revision);"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Cambiar nombre",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/owner-profile/name",
+            "description": "Ejecuta primero Consultar mi perfil. La respuesta actualiza ownerRevision; una revisión obsoleta devuelve 409.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"firstName\": \"Usuario\",\n  \"lastName\": \"Postman\",\n  \"expectedRevision\": \"{{ownerRevision}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "const data = pm.response.json();",
+                  "if (data.profile) pm.environment.set('ownerRevision', data.profile.revision);"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "04 · Mis perros",
+      "item": [
+        {
+          "name": "Listar mis perros",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/dogs",
+            "description": ""
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "const data = pm.response.json();",
+                  "if (data.status === 'found') {",
+                  "  const dogs = [...data.active, ...data.remembered];",
+                  "  const selectedId = pm.environment.get('dogId');",
+                  "  const selected = selectedId ? dogs.find((dog) => dog.dogId === selectedId) : dogs[0];",
+                  "  if (selected) {",
+                  "    pm.environment.set('dogId', selected.dogId);",
+                  "    pm.environment.set('dogRevision', selected.revision);",
+                  "  } else {",
+                  "    pm.environment.unset('dogRevision');",
+                  "  }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Registrar perro",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/dogs",
+            "description": "Para reintentar conserva operationRef y el mismo body. Para otro perro cambia dogName y vacía operationRef. No se envían ownerId ni accountId.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"operationRef\": \"{{operationRef}}\",\n  \"name\": \"{{dogName}}\",\n  \"breed\": {\n    \"kind\": \"mixed\"\n  },\n  \"sex\": \"unknown\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 201', () => pm.response.to.have.status(201));",
+                  "const data = pm.response.json();",
+                  "if (data.status === 'registered') {",
+                  "  pm.environment.set('dogId', data.dogId);",
+                  "  pm.environment.unset('dogRevision');",
+                  "}"
+                ]
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (!pm.environment.get('operationRef')) pm.environment.set('operationRef', pm.variables.replaceIn('{{$guid}}'));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Cambiar nombre del perro",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/dogs/{{dogId}}/name",
+            "description": "Ejecuta Listar mis perros para guardar dogRevision. dogId se guarda al registrar o puedes elegirlo manualmente. expectedRevision es numérico. Una revisión obsoleta o nombre exacto ocupado devuelve 409. Consulta otra vez antes de reintentar un resultado incierto.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"{{newDogName}}\",\n  \"expectedRevision\": {{dogRevision}}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "const data = pm.response.json();",
+                  "if (data.status === 'renamed') pm.environment.set('dogRevision', data.revision);"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "05 · Verificar correo (cuenta pendiente)",
+      "item": [
+        {
+          "name": "Login de cuenta pendiente",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/auth/password",
+            "description": "Guarda continuationRef. La cuenta queda verificada después de confirmar el código; los siguientes logins ya devuelven authenticated.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{pendingEmail}}\",\n  \"password\": \"{{pendingPassword}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "const data = pm.response.json();",
+                  "if (data.status === 'requires-email-verification') {",
+                  "  pm.environment.set('continuationRef', data.continuation.continuationRef);",
+                  "  pm.environment.unset('challengeRef');",
+                  "  pm.environment.unset('verificationCode');",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Solicitar código",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/auth/email-verification/code",
+            "description": "Abre el buzón https://127.0.0.1:8025 y copia los seis dígitos en verificationCode. Hay una espera de 30 segundos entre envíos.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"continuationRef\": \"{{continuationRef}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "const data = pm.response.json();",
+                  "if (data.status === 'requested') pm.environment.set('challengeRef', data.challengeRef);"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Confirmar código",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/auth/email-verification/confirm",
+            "description": "Código como texto, conserva ceros iniciales. No crea sesión: vuelve a ejecutar Login de cuenta pendiente después de verificar.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"continuationRef\": \"{{continuationRef}}\",\n  \"challengeRef\": \"{{challengeRef}}\",\n  \"code\": \"{{verificationCode}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": ["pm.test('HTTP 200', () => pm.response.to.have.status(200));"]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "06 · Registro de cuenta",
+      "item": [
+        {
+          "name": "Consultar versiones de documentos",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/auth/registration-policy",
+            "description": "Requiere configurar DRAKO_TERMS_VERSION y DRAKO_PRIVACY_VERSION en el backend. No existen documentos legales de producto definidos todavía; las versiones de prueba deben identificarse como tales."
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "const data = pm.response.json();",
+                  "if (data.termsVersion && data.privacyVersion) {",
+                  "  pm.environment.set('termsVersion', data.termsVersion);",
+                  "  pm.environment.set('privacyVersion', data.privacyVersion);",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Registrar cuenta y propietario",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/auth/register",
+            "description": "No crea sesión ni perro y deja país ausente. Solicita y confirma el código con el grupo 05. Después usa registrationEmail y registrationPassword para iniciar sesión. Mismo correo exacto ya registrado: 409; tras un resultado incierto intenta login antes de repetir el alta.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{registrationEmail}}\",\n  \"password\": \"{{registrationPassword}}\",\n  \"firstName\": \"Usuario\",\n  \"lastName\": \"De prueba\",\n  \"consent\": {\n    \"termsVersion\": \"{{termsVersion}}\",\n    \"privacyVersion\": \"{{privacyVersion}}\",\n    \"termsAccepted\": true,\n    \"privacyAcknowledged\": true\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 201', () => pm.response.to.have.status(201));",
+                  "const data = pm.response.json();",
+                  "if (data.status === 'requires-email-verification') pm.environment.set('continuationRef', data.continuation.continuationRef);"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "07 · Recuperación de contraseña",
+      "item": [
+        {
+          "name": "Solicitar recuperación",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/auth/password-recovery/code",
+            "description": "Acepta la solicitud sin revelar si existe el correo. Abre Mailpit y copia el código de recuperación en recoveryCode. Antes de treinta segundos no se reenvía otro mensaje; una nueva referencia usa el mismo desafío vigente.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{recoveryEmail}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 202', () => pm.response.to.have.status(202));",
+                  "const data = pm.response.json();",
+                  "if (data.status === 'accepted') {",
+                  "  pm.environment.set('recoveryRef', data.recoveryRef);",
+                  "  pm.environment.unset('resetRef');",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Validar código de recuperación",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/auth/password-recovery/confirm",
+            "description": "Entrega una autorización restringida, no una sesión. Usa el código de recuperación, distinto del de verificación de correo. Diez minutos desde la emisión y máximo cinco errores por código.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"recoveryRef\": \"{{recoveryRef}}\",\n  \"code\": \"{{recoveryCode}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "const data = pm.response.json();",
+                  "if (data.status === 'reset-authorized') pm.environment.set('resetRef', data.resetRef);"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Restablecer contraseña",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "{{webOrigin}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/auth/password-recovery/reset",
+            "description": "Cambia el verificador y revoca todas las sesiones de la cuenta en una transacción. No inicia sesión ni verifica automáticamente el correo. Vuelve al login con la contraseña nueva. La autorización de restablecimiento no se reutiliza; ante outcome-unknown comprueba login antes de reintentar.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"resetRef\": \"{{resetRef}}\",\n  \"newPassword\": \"{{recoveryNewPassword}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": ["pm.test('HTTP 200', () => pm.response.to.have.status(200));"]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "dogId",
+      "value": ""
+    },
+    {
+      "key": "dogRevision",
+      "value": ""
+    },
+    {
+      "key": "newDogName",
+      "value": "Drako actualizado"
+    }
+  ]
+}

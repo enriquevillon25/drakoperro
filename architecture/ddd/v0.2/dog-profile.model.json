@@ -1,0 +1,323 @@
+{
+  "version": "DDD v0.2",
+  "boundedContext": "Dog Profile",
+  "status": "Propuesta técnica basada en nombres ya recuperados",
+  "aggregateRoots": [
+    {
+      "name": "Dog",
+      "identity": "DogId",
+      "fields": {
+        "ownerId": "OwnerId: referencia al propietario único",
+        "name": "DogName: obligatorio; comparación sensible a mayúsculas",
+        "breed": "BreedSelection: raza identificada, mestizo o desconocida; representación propuesta",
+        "sex": "DogSex: requerido; admite desconocido según diseño recuperado",
+        "birthDate": "Fecha de calendario opcional",
+        "deathDate": "Fecha de calendario opcional",
+        "physicalCharacteristics": "Datos opcionales; altura positiva si existe",
+        "behavior": "Datos opcionales; dos sociabilidades independientes",
+        "specialCare": "Esterilización/discapacidad/cuidados; desconocido distinto de negativo",
+        "profilePhoto": "Referencia opcional a una foto personalizada",
+        "gallery": "Hasta cinco fotos adicionales"
+      },
+      "internalEntities": [
+        "DogPhoto"
+      ],
+      "valueObjectCandidates": [
+        "DogId",
+        "OwnerId",
+        "DogName",
+        "BreedSelection",
+        "DogSex",
+        "BirthDate",
+        "DeathDate",
+        "PhysicalCharacteristics",
+        "DogBehavior",
+        "DisabilityInformation",
+        "NeuteringStatus",
+        "PhotoId"
+      ],
+      "behaviors": [
+        "register",
+        "changeName",
+        "changeBreed",
+        "updatePersonalInformation",
+        "updatePhysicalCharacteristics",
+        "updateBehavior",
+        "updateDisability",
+        "changeProfilePhoto",
+        "removeProfilePhoto",
+        "addGalleryPhoto",
+        "removeGalleryPhoto",
+        "registerDeath",
+        "correctDeathDate",
+        "removeDeathDate"
+      ],
+      "constraints": [
+        {
+          "constraint": "Nombre, raza y sexo requeridos. Nacimiento, peso inicial y foto no se exigen para crear.",
+          "ruleRefs": [
+            "RN-DP-02",
+            "RN-DP-04"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "El nacimiento no puede ser futuro; fallecimiento no futuro ni anterior al nacimiento conocido.",
+          "ruleRefs": [
+            "RN-DP-06",
+            "RN-DP-15"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "Cero o una foto personalizada y como máximo cinco adicionales. El fallback no se almacena como si fuera una foto aportada.",
+          "ruleRefs": [
+            "RN-DP-12",
+            "RN-DP-21",
+            "RN-DP-59"
+          ],
+          "enforcementLayer": "domain",
+          "invariantRefs": [
+            "INV-DP-09"
+          ]
+        },
+        {
+          "constraint": "Como máximo tres temperamentos; no inventar una lista de temperamentos aprobada.",
+          "ruleRefs": [
+            "RN-DP-50"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "El peso pertenece a Growth Tracking y no se guarda como un segundo historial dentro de Dog.",
+          "ruleRefs": [
+            "RN-DP-08",
+            "RN-DP-09",
+            "RN-DP-69"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "Durante MVP no se transfiere la propiedad del perro.",
+          "ruleRefs": [
+            "RN-DP-17",
+            "RN-DP-19"
+          ],
+          "enforcementLayer": "domain + autorización de aplicación"
+        },
+        {
+          "constraint": "La altura es positiva cuando se registra.",
+          "ruleRefs": [
+            "RN-DP-07"
+          ],
+          "enforcementLayer": "domain"
+        }
+      ],
+      "doesNotOwn": [
+        "HealthNote",
+        "PreventiveCareRecord",
+        "Reminder",
+        "WeightMeasurement",
+        "Credenciales",
+        "Fórmula operativa de completitud pendiente"
+      ]
+    },
+    {
+      "name": "DogCollection",
+      "identity": "Referencia a OwnerId; identidad técnica por validar",
+      "fields": {
+        "ownerId": "OwnerId",
+        "orderedActiveDogIds": "Referencias, no objetos Dog completos",
+        "rememberedDogIds": "Proyección o referencias: decisión de persistencia pendiente"
+      },
+      "behaviors": [
+        "addDog",
+        "removeDog",
+        "reorderDogs",
+        "returnDogToActiveEnd"
+      ],
+      "constraints": [
+        {
+          "constraint": "Solo contiene referencias a perros del mismo propietario; orden sin duplicados ni omisiones.",
+          "ruleRefs": [
+            "RN-DP-17",
+            "RN-DP-36"
+          ],
+          "enforcementLayer": "domain (referencias/orden) + aplicación (propiedad/existencia confiables) + coordinación transaccional"
+        },
+        {
+          "constraint": "Nuevos y reincorporados se añaden al final de activos.",
+          "ruleRefs": [
+            "RN-DP-44",
+            "RN-DP-49"
+          ],
+          "enforcementLayer": "domain"
+        }
+      ],
+      "transactionBoundary": "Hipótesis recuperada; evaluar coste y concurrencia de mantener el orden. No cargar todos los datos de los perros dentro de este agregado."
+    },
+    {
+      "name": "ProfileShare",
+      "identity": "ShareId propuesto; conservar nombre recuperado ProfileShare",
+      "fields": {
+        "dogId": "DogId",
+        "allowedSections": "profile, health, preventive-care, weight, photographs; sección preventiva vigente PC r5",
+        "expiresAt": "24 horas desde creación",
+        "revocation": "Estado de revocación; sin reactivación implícita",
+        "token": "Solo digest/referencia opaca en dominio; secreto generado por adaptador pendiente"
+      },
+      "behaviors": [
+        "create",
+        "revoke",
+        "isExpired",
+        "canAccess"
+      ],
+      "constraints": [
+        {
+          "constraint": "Enlace de solo lectura, destinatario sin cuenta, vigencia de 24 horas.",
+          "ruleRefs": [
+            "RN-DP-31",
+            "RN-DP-38",
+            "RN-DP-43"
+          ],
+          "enforcementLayer": "domain"
+        },
+        {
+          "constraint": "Máximo uno activo por perro; exigir revocar el actual antes de crear otro.",
+          "ruleRefs": [
+            "RN-DP-42",
+            "RN-DP-47"
+          ],
+          "enforcementLayer": "domain-policy + aplicación + garantía atómica de persistencia"
+        },
+        {
+          "constraint": "Permitir solo las secciones autorizadas y consultar datos actualizados mientras el enlace sea válido.",
+          "ruleRefs": [
+            "RN-DP-37",
+            "RN-DP-41",
+            "RN-DP-48",
+            "RN-PC-30",
+            "RN-PC-31"
+          ],
+          "enforcementLayer": "domain (permisos/vigencia) + aplicación/infraestructura (autorizar consultas y archivos actuales)"
+        }
+      ]
+    }
+  ],
+  "repositoryPortCandidates": [
+    "DogRepository",
+    "DogCollectionRepository",
+    "ProfileShareRepository"
+  ],
+  "policyCandidates": [
+    {
+      "name": "DogNameUniquenessService",
+      "why": "La unicidad depende de otros perros del propietario; no se garantiza dentro de una sola instancia Dog.",
+      "ruleRefs": [
+        "RN-DP-18",
+        "RN-DP-35"
+      ],
+      "pending": "Normalización, colación y coordinación transaccional. Max/max/MAX pueden coexistir; no aplicar trim/lowercase por comodidad."
+    },
+    {
+      "name": "ProfileSharingPolicy",
+      "why": "Un único enlace activo entre instancias de ProfileShare.",
+      "ruleRefs": [
+        "RN-DP-42",
+        "RN-DP-47"
+      ],
+      "pending": "Garantía atómica frente a dos creaciones concurrentes; una consulta previa en memoria no basta."
+    }
+  ],
+  "domainEventCandidates": [
+    "DogRegistered",
+    "DogProfileUpdated",
+    "DogBreedChanged",
+    "DogDeleted",
+    "DogDeathRegistered",
+    "DogDeathDateCorrected",
+    "DogDeathDateRemoved",
+    "DogProfilePhotoChanged",
+    "DogCollectionReordered",
+    "DogProfileShared",
+    "DogProfileShareRevoked"
+  ],
+  "eventStatus": "Nombres recuperados como propuesta. Payloads, versiones, momento de emisión, entrega y coordinación pendientes; no son un bus implementado.",
+  "workflowGaps": [
+    "Registrar Dog + actualizar DogCollection + crear peso inicial opcional: atomicidad/fallos parciales por definir.",
+    "Borrar perro y todos sus datos asociados: protocolo coordinado y éxito final pendientes. No emitir una confirmación final ficticia antes de terminar.",
+    "Registrar fallecimiento conserva historial editable y desactiva recordatorios pendientes. Quitar fecha habilita nueva programación sin reactivar los antiguos por inferencia."
+  ],
+  "openItems": [
+    "Granularidad y redondeo de completitud; no implementar fórmula desde las maquetas de 75%/100%.",
+    "RN-DP-68 pide enfermedades activas, pero HR r6 solo define notas libres: no inferir un estado clínico ni inventar Disease como agregado.",
+    "Política de enlaces ante fallecimiento y fallos parciales."
+  ],
+  "postMvp": [
+    "Modelo 3D y sus recursos"
+  ],
+  "firstAcceptanceCases": [
+    {
+      "given": "Fecha de nacimiento posterior al día de validación",
+      "when": "Crear o editar Dog",
+      "then": "Rechazar sin modificar el agregado.",
+      "ruleRefs": [
+        "RN-DP-06"
+      ]
+    },
+    {
+      "given": "Cinco fotos adicionales y una foto de perfil",
+      "when": "Añadir una sexta foto adicional",
+      "then": "Rechazar. La foto de perfil no consume uno de esos cinco lugares.",
+      "ruleRefs": [
+        "RN-DP-21"
+      ]
+    },
+    {
+      "given": "Un perro Max del propietario",
+      "when": "Registrar max del mismo propietario",
+      "then": "No rechazar por igualdad de nombre: la comparación distingue mayúsculas. La política de espacios/acento sigue pendiente.",
+      "ruleRefs": [
+        "RN-DP-18",
+        "RN-DP-35"
+      ]
+    },
+    {
+      "given": "Dos comandos concurrentes para el mismo nombre exacto del mismo propietario",
+      "when": "Ambos intentan registrar",
+      "then": "La garantía atómica debe impedir dos perros homónimos. Una consulta previa en memoria no basta.",
+      "ruleRefs": [
+        "RN-DP-18",
+        "RN-DP-35"
+      ]
+    },
+    {
+      "given": "Un enlace vigente del perro",
+      "when": "Crear otro enlace sin revocar el anterior",
+      "then": "Rechazar la nueva creación.",
+      "ruleRefs": [
+        "RN-DP-42",
+        "RN-DP-47"
+      ]
+    }
+  ],
+  "implementation": {
+    "scope": "Núcleo local parcial sin efectos externos",
+    "path": "packages/dog-profile/src/domain",
+    "immutability": "Los comandos devuelven nueva instancia",
+    "clock": "LocalDate o Instant explícitos; sin reloj global",
+    "notImplemented": [
+      "Aplicación",
+      "Persistencia",
+      "Concurrencia real",
+      "Autorización",
+      "Uploads",
+      "Borrado coordinado",
+      "Edad/fallback/completitud",
+      "Integración GT/CS",
+      "Publicación de eventos"
+    ]
+  },
+  "detailedModel": "02-dog-profile.md",
+  "enforcementMatrix": "rule-enforcement.json"
+}

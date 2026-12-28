@@ -1,0 +1,17 @@
+﻿term,meaning,context,restriction
+Bounded context,Límite donde un modelo y lenguaje mantienen significado propio,Transversal,No equivale a una pestaña ni a un microservicio.
+Core Domain,Parte estratégicamente diferenciadora del negocio,Estratégico,"Clasificación propuesta, pendiente de validar con objetivos de producto."
+domain,Capa de reglas y modelo puro de un contexto,Cada módulo,No implica que ese contexto sea Core Domain estratégico.
+Perro / Dog,Identidad y ciclo de vida del perro,Dog Profile,"Otros contextos referencian DogId, no contienen todo Dog."
+Propietario / OwnerProfile,Persona propietaria y sus datos personales,Owner Profile,Se referencia una cuenta de Identity & Access.
+Cuenta / Account,Identidad autenticable,Identity & Access,No confundir con propietario ni perro.
+Nota de salud / HealthNote,Relato libre con opciones voluntarias,Health Records,"Enfermedad es tipo opcional de nota, no un agregado clínico nuevo."
+Aplicación preventiva,Vacuna o antiparasitario administrado,Preventive Care,Tiene fecha real elegida; no se crea al completar una tarea.
+Próxima fecha,Previsión manual opcional de un registro PC,Preventive Care,No es una aplicación realizada ni un aviso automático.
+Recordatorio / Reminder,Tarea con programación y aviso propios,Care Scheduling,Estado separado de cualquier hecho clínico.
+Evento de calendario,Representación consultable de fuente HR/PC/CS,Consulta de Care Scheduling,No es igual a domain event y no crea un recordatorio por aparecer.
+Evento de dominio,Hecho relevante del modelo técnico,Contexto emisor,No es un mensaje de Kafka ni una notificación push por definición.
+Fecha del evento,Día opcional indicado por usuario para una nota,Health Records,"Si falta, no inventarlo: creación original solo sirve como alternativa de orden."
+Hora del aviso,Momento de la notificación,Care Scheduling,07:00 general no convierte una tarea sin hora en tarea de las 07:00.
+Zona del cuidado,Referencia temporal preservada para programar,Care Scheduling,Viajar el propietario solo cambia representación local.
+Completitud,Indicador informativo del perfil,Dog Profile / consulta,Pesos de grupos conocidos; fórmula exacta y redondeo pendientes.

@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-11",
+  "timezone": "America/Lima",
+  "localSources": [
+    {
+      "path": "output/ESTADO-CONTEXTOS-MVP.md",
+      "sha256": "deb427f076cd162f7b29f3daec38d758388464c81ef3433ca52e1192e361cf4e",
+      "capturedSnapshot": "source-state-contexts.txt",
+      "mutableLiveIndex": true,
+      "hashAppliesTo": "Estado capturado al iniciar este trabajo, antes de actualizar el índice vivo"
+    },
+    {
+      "path": "output/Drako_MVP_v1.0_consolidado_r2/datos/reglas.json",
+      "sha256": "ed9cfeceaedb3b4740c64d188b10673bd7a4e4ff536d3fa824dbd14b28b8165a"
+    },
+    {
+      "path": "output/Drako_MVP_v1.0_consolidado_r2/docs/DOC-02-dog-profile.md",
+      "sha256": "54545241d88230a46aed040b93fce6e95e97f49b6e5bcbdc10e7c3a8961e1d17"
+    },
+    {
+      "path": "output/Drako_MVP_v1.0_consolidado_r2/docs/DOC-03-identity-access.md",
+      "sha256": "abd4b90344470b436260f02cb5c99f86e6f18c81876f44b8cce95bac134f5e56"
+    },
+    {
+      "path": "output/Drako_MVP_v1.0_consolidado_r2/docs/DOC-04-owner-profile.md",
+      "sha256": "823f34fd8d474c43399ef652a2e2a8000f40de04989a6bf6abcee1cad9cbafd4"
+    },
+    {
+      "path": "output/Drako_MVP_v1.0_consolidado_r2/docs/DOC-05-natural-care-v1.0.md",
+      "sha256": "054a994604239f80270c8a1d1fad87286fed80be9be15e2d0bbe628b69025c10"
+    },
+    {
+      "path": "output/Dog_Profile_MVP_v1.0/documentacion/04-modelo-de-dominio.md",
+      "sha256": "71ea7ea8bcd003daadc699df7b8f309ceb69a3e41a693f6754cd81eeb99db4b1"
+    },
+    {
+      "path": "output/Health_Records_MVP_v1.0_HR_r6/README.md",
+      "sha256": "7523390654e2513518487ab9f4e3f3d1a6946e7ddc56546287d6282cc9787c83"
+    },
+    {
+      "path": "output/Health_Records_MVP_v1.0_HR_r6/MODELO-Y-FLUJO-PROPUESTOS.md",
+      "sha256": "703ee1eebd50c775afddc525f6a0776cdf294d5204cd844b531f01d9c8e392bd"
+    },
+    {
+      "path": "output/Health_Records_MVP_v1.0_HR_r6/datos/contratos-dog-profile.json",
+      "sha256": "4cbbea31211c501639bb11929a97914eb63010d404cc6c51587aab441184f58b"
+    },
+    {
+      "path": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/reglas.json",
+      "sha256": "e343116256c4badec127e1d282f1c54c0709bcd03aa31e639dcf2799bbdef99e"
+    },
+    {
+      "path": "output/Preventive_Care_MVP_v1.0_PC_r5_documentacion/contratos.json",
+      "sha256": "d76136f57d4c01eaa592145f8eab2cc8e5c63b8d6f63c9dcfe847b2bb2935f8f"
+    },
+    {
+      "path": "output/Care_Scheduling_MVP_v1.0_CS_r2/reglas.json",
+      "sha256": "3750b7544ef6e209ec5990c488fa3d64abac01428167fd1ab66e5234d6ba012d"
+    },
+    {
+      "path": "output/Care_Scheduling_MVP_v1.0_CS_r2/contratos.json",
+      "sha256": "ac0fb1d6cfa5e120f2752fb7bca003233ed11d0b10e0a09a81cbeb5532d0b113"
+    },
+    {
+      "path": "output/Care_Scheduling_MVP_v1.0_CS_r2/CONTRATOS-Y-PENDIENTES.md",
+      "sha256": "01a518da61996ceed7d7b8c53986943e9cfa6c8e07dbd5f52a0e023249123594"
+    },
+    {
+      "path": "output/Drako_MVP_v1.0_Calendario_semanal_r2/datos/seleccion.json",
+      "sha256": "6aa455499b69b32301b1bca1cbe02018094944d0d062b23dd62e028d43641fae"
+    },
+    {
+      "path": "output/Drako_MVP_v1.0_Home_r7_Figma_r1/MANIFIESTO.json",
+      "sha256": "143d3a06f36972200502046c3b24ec863061a7e12db8056adba071c017f0f161"
+    }
+  ],
+  "methodology": [
+    {
+      "title": "Bounded Context · Martin Fowler",
+      "url": "https://martinfowler.com/bliki/BoundedContext.html"
+    },
+    {
+      "title": "Monolith First · Martin Fowler",
+      "url": "https://martinfowler.com/bliki/MonolithFirst.html"
+    },
+    {
+      "title": "Domain-Driven Design Reference · Eric Evans · Core Domain",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf#page=47"
+    }
+  ],
+  "precedence": "Las reglas y correcciones posteriores prevalecen sobre los textos históricos en conflicto. Un diseño o un modelo del asistente no equivale a una regla aprobada."
+}

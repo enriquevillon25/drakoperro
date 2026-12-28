@@ -1,0 +1,25 @@
+{
+  "name": "@drako/mobile",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "export": "expo export --platform ios --platform android --output-dir dist",
+    "typecheck": "tsc -p tsconfig.json",
+    "dependencies:check": "expo install --check"
+  },
+  "dependencies": {
+    "@drako/ui": "0.3.0",
+    "@expo-google-fonts/nunito-sans": "0.4.2",
+    "expo": "58.1.2",
+    "expo-font": "58.0.12",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "5.11.1",
+    "@drako/frontend": "0.3.0"
+  }
+}

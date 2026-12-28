@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "decisions": [
+    {
+      "key": "react-web-tamagui",
+      "date": "2026-12-11",
+      "timezone": "America/Lima",
+      "status": "Elección explícita del usuario",
+      "sourceText": "para react web tb tamagui",
+      "web": {
+        "uiLibrary": "Tamagui",
+        "react": "React web",
+        "frameworkOrBundler": null,
+        "router": null,
+        "renderingStrategy": null
+      },
+      "mobileExistingDirection": "React Native + Expo + Tamagui (DS-11/12)",
+      "sharing": "Reutilizar tokens Natural Care y componentes compatibles; adaptar navegación, composición e interacción por plataforma. No se garantiza reutilización total de pantallas.",
+      "ddd": "El dominio continúa independiente de React y Tamagui.",
+      "scope": "Esta decisión no elige Next.js, Vite, backend ni infraestructura."
+    }
+  ]
+}

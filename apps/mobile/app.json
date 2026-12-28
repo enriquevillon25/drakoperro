@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Drako",
+    "slug": "drako",
+    "version": "0.3.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-font"]
+  }
+}

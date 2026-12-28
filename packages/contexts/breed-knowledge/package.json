@@ -1,0 +1,19 @@
+{
+  "name": "@drako/breed-knowledge",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Contrato candidato de referencia de raza",
+  "exports": {
+    "./contracts": {
+      "types": "./dist/contracts/index.d.ts",
+      "import": "./dist/contracts/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc -p tsconfig.tests.json"
+  },
+  "files": [
+    "dist"
+  ]
+}

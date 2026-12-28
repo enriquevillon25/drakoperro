@@ -1,0 +1,77 @@
+{
+  "version": "0.3.0",
+  "date": "2026-12-11",
+  "timezone": "America/Lima",
+  "requestEvidence": "crea un proyecto ... typeado ... arquitectura clean ... los dos frontend react native y react",
+  "decisions": [
+    {
+      "id": "TECH-PROJ-01",
+      "status": "Elección técnica para cumplir la petición",
+      "decision": "Ampliar Drako io a monorepo npm workspaces; conservar drako-react vecino intacto y un único dominio fuente"
+    },
+    {
+      "id": "TECH-PROJ-02",
+      "status": "Elección técnica compatible con direcciones previas",
+      "decision": "React web/Vite y React Native/Expo con React compartido y Tamagui; Node 24 solo como herramienta, sin elegir backend"
+    },
+    {
+      "id": "TECH-PROJ-03",
+      "status": "Regla técnica de dependencias",
+      "decision": "Cuatro capas por contexto; contratos serializables, dominio privado, composición explícita y dependencias hacia dentro"
+    },
+    {
+      "id": "TECH-PROJ-04",
+      "status": "Estado explícito",
+      "decision": "Infraestructura de comandos sin configurar devuelve unavailable; ningún guardado, autenticación o transacción ficticios"
+    },
+    {
+      "id": "TECH-PROJ-05",
+      "status": "Preservación de decisiones vigentes",
+      "decision": "RN/INV y propuestas estratégicas conservadas; sin 3D, sin reglas nuevas desde maquetas; ocho contextos solo modelados"
+    }
+  ],
+  "versions": {
+    "node": "24.22.1",
+    "npm": "10.8.2",
+    "typescript": "6.0.3",
+    "expo": "58.1.2",
+    "reactNative": "0.88.2",
+    "react": "19.3.0",
+    "reactDom": "19.3.0",
+    "reactNativeWeb": "0.21.4",
+    "tamagui": "3.3.3",
+    "vite": "8.4.2"
+  },
+  "backend": {
+    "runtime": null,
+    "framework": null,
+    "database": null,
+    "orm": null,
+    "authProvider": null,
+    "transport": null
+  },
+  "references": [
+    "https://docs.expo.dev/versions/latest/",
+    "https://docs.expo.dev/guides/monorepos/",
+    "https://tamagui.dev/docs/intro/installation",
+    "https://tamagui.dev/docs/guides/vite"
+  ],
+  "localSources": [
+    {
+      "path": "architecture/frontend/decisions.json",
+      "sha256": "a01aa236fdfab5863dd989006c43aa786d479cfd80cbec65960b9d1738a36e9c"
+    },
+    {
+      "path": "architecture/ddd/v0.2/rules-index.json",
+      "sha256": "d94b2557e848a16cdd4cb7cab94097a5a8bd83fd04f73528e0862c9ccb01e8e0"
+    },
+    {
+      "path": "architecture/ddd/v0.2/invariants-index.json",
+      "sha256": "98cae6f387bb2151f35734461a03cc6d7affcacee0489463ddc11d78350a5cf3"
+    },
+    {
+      "path": "output/Drako_MVP_v1.0_consolidado_r2/design-system/tokens/natural-care.tokens.json",
+      "sha256": "23cf2e17d6d6d05600f2f4ac105d71d9a36eb8cf64648c3cb5374a4f8fe33606"
+    }
+  ]
+}

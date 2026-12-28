@@ -1,0 +1,58 @@
+{
+  "name": "drako",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Drako: monorepo modular con dominio puro y frontends web/m\u00f3vil",
+  "packageManager": "npm@11.19.1",
+  "engines": {
+    "node": ">=24.3.0 <25",
+    "npm": ">=11 <12"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/contexts/*",
+    "packages/shared/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev:web",
+    "dev:web": "npm run build:contexts && concurrently --kill-others -n contexts,web \"npm run watch:contexts\" \"npm run dev --workspace @drako/web\"",
+    "dev:mobile": "npm run build:contexts && concurrently --kill-others -n contexts,mobile \"npm run watch:contexts\" \"npm run start --workspace @drako/mobile\"",
+    "dev:api": "npm run build:api && concurrently --kill-others -n contexts,api-build,api \"npm run watch:contexts\" \"npm run watch --workspace @drako/api\" \"npm run dev --workspace @drako/api\"",
+    "watch:contexts": "tsc -b --watch --preserveWatchOutput",
+    "build:contexts": "tsc -b",
+    "build:api": "npm run build:contexts && npm run build --workspace @drako/api",
+    "start:api": "npm run start --workspace @drako/api",
+    "dev:services": "docker compose --env-file .local/docker.env -f compose.dev.yaml up -d --wait",
+    "dev:services:stop": "docker compose --env-file .local/docker.env -f compose.dev.yaml stop",
+    "db:migrate": "node --env-file=.local/migrations.env apps/api/scripts/migrate.mjs",
+    "build:web": "npm run build:contexts && npm run build --workspace @drako/web",
+    "build:mobile": "npm run build:contexts && npm run export --workspace @drako/mobile",
+    "build": "npm run build:api && npm run build --workspace @drako/web",
+    "typecheck": "npm run build:contexts && npm run typecheck --workspaces --if-present",
+    "test": "npm run build:api && node --test packages/contexts/*/tests/*.test.mjs apps/api/tests/*.test.mjs tooling/architecture/*.test.mjs && npm run test --workspace @drako/web",
+    "lint": "eslint apps packages tooling eslint.config.js",
+    "format": "prettier --write apps packages tooling docs README.md package.json tsconfig.json eslint.config.js .github",
+    "format:check": "prettier --check apps packages tooling docs README.md package.json tsconfig.json eslint.config.js .github",
+    "verify:architecture": "node tooling/architecture/verify-architecture.mjs",
+    "check": "npm run typecheck && npm run lint && npm test && npm run verify:architecture && npm run format:check",
+    "mobile:dependencies": "npm run dependencies:check --workspace @drako/mobile",
+    "dev:setup": "npm run build:api && node apps/api/scripts/setup-local.mjs",
+    "test:web": "npm run build:contexts && npm run test --workspace @drako/web",
+    "test:web:e2e": "playwright test --config tooling/e2e/playwright.config.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.66.1",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "concurrently": "10.1.0",
+    "eslint": "10.15.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "17.14.0",
+    "prettier": "3.10.2",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.73.0"
+  }
+}

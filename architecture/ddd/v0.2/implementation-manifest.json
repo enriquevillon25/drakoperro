@@ -1,0 +1,27 @@
+{
+  "version": "DDD v0.2",
+  "status": "Dominio local parcial; no backend ni aplicación",
+  "files": {
+    ".gitignore": "a7f7b8d313bbdb2a2205009efdeb2401d34e0cb65f29accf2d7240fc7531997d",
+    "README.md": "226ad4c58b968a0af615b8959855287640eab0f4a4a3abcab9563644ab3b13e2",
+    "package-lock.json": "9b78571ba3de7203c38e29172b91181b8ecd449c6199801280b1735b83fe1884",
+    "package.json": "b60665286b4a99b3342457b4ebe309b2201825f03cc7da0ef644d733a3dd0bff",
+    "packages/dog-profile/package.json": "0176328ba0abc515754aa34adc6d15ae4d1ed2143d99c20642f034d628bfcb8f",
+    "packages/dog-profile/src/contracts/index.ts": "5ad0ef54215cb3f0a0236e350e01ee3f92baee7b66559472d660e5f67bb52c22",
+    "packages/dog-profile/src/domain/dog-collection.ts": "acaf550fcc6e40120cf63d322ae91637aa59e23e5799cda6e17088ad95c47b66",
+    "packages/dog-profile/src/domain/dog-values.ts": "e457863bb867b9866b289e58a54594e707ee40a5e74a725f2913dfad309854ac",
+    "packages/dog-profile/src/domain/dog.ts": "d865fb72a3ceff6863a86ff26ef4508f167289d25ccf85f317a338571b10226c",
+    "packages/dog-profile/src/domain/domain-error.ts": "572dade2dbea5243dc0600729bbc61ecf8fdf674c7c5f8099c9dfc673a2ef3ea",
+    "packages/dog-profile/src/domain/identifiers.ts": "eec94801539929e4ecc10bc406570e9cf68b4ccd79d5eaac2ea67cc6b43fbc28",
+    "packages/dog-profile/src/domain/index.ts": "d3ee77c1418c86387d69178e0c8a348bc459cfabca72f3412fad3fe0f1c70e8c",
+    "packages/dog-profile/src/domain/local-date.ts": "804edc4ef4d8526ef8682602b7f43f82e6af1e74527f226b158c54e4c8ba7943",
+    "packages/dog-profile/src/domain/policies.ts": "a74f1aa6ffec282acc5050b9c8f7b00790150b7c3dc78a4c31f9615c14f190b4",
+    "packages/dog-profile/src/domain/profile-share.ts": "525e032fe0287bcbaa47d0c7ab0cdbffe62aee02a67413d277a576d398a89946",
+    "packages/dog-profile/src/domain/repositories.ts": "be39337fe1d9295e52c8f0f0f15a99817555f945976785a18473c715829cfdf9",
+    "packages/dog-profile/tests/domain.test.mjs": "45eef10515de07b04ef6b73cefb73a2fb51940e945f1cdb1b581198b03760254",
+    "packages/dog-profile/tests/types.test.ts": "a465c516fb425dee5f43dbb55e1e17271eee9c703ba72d1878bb1ed72df235b3",
+    "scripts/verify-architecture.mjs": "c8911819b01786f536298c2d0917c2301ba998efc312015d62ca1ba749525afd",
+    "tsconfig.json": "0219be8ff24451e49def26ae401792ab2b67126752a74f79901f42e7da0388f1",
+    "tsconfig.types.json": "0fb3150741a573b862d3cf02fe911dc191451e53f2de054b113805845a019f74"
+  }
+}

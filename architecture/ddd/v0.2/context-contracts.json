@@ -1,0 +1,193 @@
+{
+  "version": "DDD v0.2",
+  "note": "DDD-REL son IDs documentales nuevos, no reglas RN ni contratos API ya aprobados. No seleccionan Kafka, HTTP, colas ni una garantía de consistencia.",
+  "relationships": [
+    {
+      "id": "DDD-REL-01",
+      "from": "identity-access",
+      "to": [
+        "owner-profile"
+      ],
+      "type": "Referencia de identidad",
+      "contract": "OwnerProfile referencia AccountId. Se autentica una cuenta y se resuelve su propietario sin importar entidades del proveedor.",
+      "status": "Propuesta técnica sobre contrato existente",
+      "ruleRefs": [
+        "RN-OP-01",
+        "RN-OP-02"
+      ]
+    },
+    {
+      "id": "DDD-REL-02",
+      "from": "dog-profile",
+      "to": [
+        "health-records",
+        "preventive-care",
+        "growth-tracking",
+        "care-scheduling"
+      ],
+      "type": "Identidad y autorización",
+      "contract": "Referenciar DogId y consultar propiedad/autorización mediante interfaz publicada. No importar Dog ni DogRepository desde otros dominios. No confiar solo en el OwnerId enviado por un cliente.",
+      "status": "Propuesta técnica; privacidad/propiedad vigentes",
+      "ruleRefs": [
+        "RN-DP-01",
+        "RN-DP-17",
+        "RN-DP-25",
+        "RN-DP-29"
+      ]
+    },
+    {
+      "id": "DDD-REL-03",
+      "from": "dog-profile",
+      "to": [
+        "growth-tracking"
+      ],
+      "type": "Peso inicial",
+      "contract": "Registro al finalizar onboarding con peso opcional; coordinar primer registro de peso. Respuesta ante fallo parcial pendiente, sin afirmar transacción distribuida resuelta.",
+      "status": "Efecto funcional vigente, coordinación pendiente",
+      "ruleRefs": [
+        "RN-DP-08"
+      ]
+    },
+    {
+      "id": "DDD-REL-04",
+      "from": "dog-profile",
+      "to": [
+        "care-scheduling"
+      ],
+      "type": "Ciclo de vida",
+      "contract": "Fallecimiento conserva historial y desactiva pendientes. Quitar fecha habilita nueva programación sin reactivar antiguos por inferencia.",
+      "status": "Contrato funcional existente; nombres de evento propuestos",
+      "ruleRefs": [
+        "RN-DP-23",
+        "RN-DP-24",
+        "RN-DP-33",
+        "RN-DP-34"
+      ]
+    },
+    {
+      "id": "DDD-REL-05",
+      "from": "dog-profile",
+      "to": [
+        "health-records",
+        "preventive-care",
+        "growth-tracking",
+        "care-scheduling"
+      ],
+      "type": "Eliminación coordinada",
+      "contract": "Borrado definitivo incluye datos asociados. Definir protocolo, fallos/reintentos y cuándo se confirma el final; no equiparar un evento emitido con limpieza completa.",
+      "status": "Objetivo funcional vigente; mecanismo pendiente",
+      "ruleRefs": [
+        "RN-DP-22",
+        "RN-DP-30"
+      ]
+    },
+    {
+      "id": "DDD-REL-06",
+      "from": "health-records",
+      "to": [
+        "care-scheduling"
+      ],
+      "type": "Modelo de consulta",
+      "contract": "Evento en fecha opcional elegida o creación original como Nota registrada; editar/borrar se refleja en calendario sin fuente independiente. No crear aviso ni estado clínico por inferencia.",
+      "status": "Contrato funcional existente; transporte/proyección propuestos",
+      "ruleRefs": [
+        "RN-HR-04",
+        "RN-HR-22",
+        "RN-HR-23",
+        "RN-CS-21",
+        "RN-CS-22",
+        "RN-CS-24"
+      ]
+    },
+    {
+      "id": "DDD-REL-07",
+      "from": "preventive-care",
+      "to": [
+        "care-scheduling"
+      ],
+      "type": "Próxima fecha y aviso vinculado",
+      "contract": "Aplicación y próxima fecha pertenecen a PC; aviso y su estado a CS. Un único vínculo activo por próxima fecha, una entrada visible. Completar no registra vacuna. Quitar fecha/origen cancela aviso según reglas; cancelar solo aviso conserva próxima fecha.",
+      "status": "Contrato funcional concretado en CS r2; no aplicar el pendiente histórico PC29 como ausencia actual de definición",
+      "ruleRefs": [
+        "RN-PC-29",
+        "RN-CS-25",
+        "RN-CS-29",
+        "RN-CS-30",
+        "RN-CS-31",
+        "RN-CS-32",
+        "RN-CS-49",
+        "RN-CS-64",
+        "RN-CS-65",
+        "RN-CS-71"
+      ]
+    },
+    {
+      "id": "DDD-REL-08",
+      "from": "dog-profile",
+      "to": [
+        "health-records",
+        "preventive-care",
+        "growth-tracking"
+      ],
+      "type": "Compartir por permisos",
+      "contract": "ProfileShare autoriza secciones completas; cada contexto proyecta solo los datos autorizados, incluidos adjuntos cuando corresponda. Vigencia/revocación y datos actualizados; seguridad de caché/sesiones abierta pendiente.",
+      "status": "Contrato existente; proyección y autorización técnica pendientes",
+      "ruleRefs": [
+        "RN-DP-31",
+        "RN-DP-37",
+        "RN-DP-38",
+        "RN-DP-41",
+        "RN-DP-42",
+        "RN-DP-47",
+        "RN-DP-48",
+        "RN-PC-30",
+        "RN-PC-31"
+      ]
+    },
+    {
+      "id": "DDD-REL-09",
+      "from": "dog-profile",
+      "to": [
+        "breed-knowledge"
+      ],
+      "type": "Referencia de raza",
+      "contract": "Identidad de raza y acceso a información por raza, sin crear recomendaciones médicas no definidas.",
+      "status": "Dependencia recuperada; catálogo pendiente",
+      "ruleRefs": [
+        "RN-DP-04",
+        "RN-DP-70"
+      ]
+    }
+  ],
+  "readModels": [
+    {
+      "name": "HomeDashboard",
+      "owners": [
+        "dog-profile",
+        "health-records",
+        "preventive-care",
+        "growth-tracking",
+        "care-scheduling"
+      ],
+      "role": "Composición de consultas; sin autoridad para modificar registros de origen."
+    },
+    {
+      "name": "CalendarView",
+      "owners": [
+        "care-scheduling"
+      ],
+      "inputs": [
+        "health-records",
+        "preventive-care",
+        "care-scheduling"
+      ],
+      "role": "Vista unificada de fechas/orígenes; inicial semanal elegida. No es un nuevo agregado clínico."
+    }
+  ],
+  "technicalExtension": {
+    "status": "Propuesta técnica",
+    "document": "03-context-contracts.md",
+    "compiledCandidates": "packages/dog-profile/src/contracts/index.ts",
+    "deliveryImplemented": false
+  }
+}

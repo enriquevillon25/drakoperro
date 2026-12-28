@@ -1,0 +1,202 @@
+{
+  "version": "DDD v0.1",
+  "candidateCoreDomain": "Cuidado y seguimiento individual del perro a lo largo de su vida",
+  "coreDomainStatus": "Hipótesis estratégica; no se recuperó una clasificación de subdominios aprobada",
+  "note": "Core Domain estratégico y capa domain de un contexto son conceptos distintos. Un bounded context no equivale por sí mismo a un microservicio.",
+  "contexts": [
+    {
+      "slug": "identity-access",
+      "name": "Identity & Access",
+      "strategicRole": "Generic",
+      "classificationStatus": "Propuesta estratégica, no decisión de producto aprobada",
+      "responsibility": "Cuenta, autenticación, verificación y sesiones. No posee el perfil del perro.",
+      "aggregateCandidates": [
+        "Account; credenciales/desafíos/sesiones por concretar"
+      ],
+      "ruleRefs": [
+        "RN-IA-01",
+        "RN-IA-03",
+        "RN-IA-15",
+        "RN-IA-16",
+        "RN-IA-17",
+        "RN-IA-18",
+        "RN-IA-19",
+        "RN-IA-20",
+        "RN-IA-21"
+      ],
+      "modelStatus": "Modelo técnico propuesto",
+      "implementationStatus": "No iniciado"
+    },
+    {
+      "slug": "owner-profile",
+      "name": "Owner Profile",
+      "strategicRole": "Supporting",
+      "classificationStatus": "Propuesta estratégica, no decisión de producto aprobada",
+      "responsibility": "Datos personales del propietario y referencia a su cuenta.",
+      "aggregateCandidates": [
+        "OwnerProfile"
+      ],
+      "ruleRefs": [
+        "RN-OP-01",
+        "RN-OP-02",
+        "RN-OP-03",
+        "RN-OP-04",
+        "RN-OP-07",
+        "RN-OP-08",
+        "RN-OP-11"
+      ],
+      "modelStatus": "Modelo técnico propuesto",
+      "implementationStatus": "No iniciado"
+    },
+    {
+      "slug": "dog-profile",
+      "name": "Dog Profile",
+      "strategicRole": "Fundación del dominio; candidato Core",
+      "classificationStatus": "Propuesta estratégica, no decisión de producto aprobada",
+      "responsibility": "Identidad, características, fotos, ciclo de vida, orden de la colección y permisos para compartir.",
+      "aggregateCandidates": [
+        "Dog",
+        "DogCollection",
+        "ProfileShare"
+      ],
+      "ruleRefs": [
+        "RN-DP-01",
+        "RN-DP-02",
+        "RN-DP-17",
+        "RN-DP-18",
+        "RN-DP-21",
+        "RN-DP-24",
+        "RN-DP-29",
+        "RN-DP-30",
+        "RN-DP-35",
+        "RN-DP-42",
+        "RN-DP-47"
+      ],
+      "modelStatus": "Modelo previo recuperado; límites transaccionales por validar",
+      "implementationStatus": "No iniciado"
+    },
+    {
+      "slug": "health-records",
+      "name": "Health Records",
+      "strategicRole": "Candidato Core",
+      "classificationStatus": "Propuesta estratégica, no decisión de producto aprobada",
+      "responsibility": "Notas libres de salud; no crea un registro clínico estructurado de enfermedades.",
+      "aggregateCandidates": [
+        "HealthNote"
+      ],
+      "ruleRefs": [
+        "RN-HR-01",
+        "RN-HR-02",
+        "RN-HR-03",
+        "RN-HR-04",
+        "RN-HR-20",
+        "RN-HR-21",
+        "RN-HR-22",
+        "RN-HR-23",
+        "RN-HR-26"
+      ],
+      "modelStatus": "Modelo técnico propuesto",
+      "implementationStatus": "No iniciado"
+    },
+    {
+      "slug": "preventive-care",
+      "name": "Preventive Care",
+      "strategicRole": "Candidato Core",
+      "classificationStatus": "Propuesta estratégica, no decisión de producto aprobada",
+      "responsibility": "Aplicaciones registradas de vacunas/antiparasitarios y su próxima fecha manual opcional.",
+      "aggregateCandidates": [
+        "PreventiveCareRecord — nombre y límite propuestos"
+      ],
+      "ruleRefs": [
+        "RN-PC-01",
+        "RN-PC-02",
+        "RN-PC-03",
+        "RN-PC-04",
+        "RN-PC-13",
+        "RN-PC-14",
+        "RN-PC-29",
+        "RN-PC-30",
+        "RN-PC-31"
+      ],
+      "modelStatus": "Modelo técnico propuesto",
+      "implementationStatus": "No iniciado"
+    },
+    {
+      "slug": "growth-tracking",
+      "name": "Growth Tracking",
+      "strategicRole": "Candidato por validar",
+      "classificationStatus": "Propuesta estratégica, no decisión de producto aprobada",
+      "responsibility": "Mediciones e historial de peso; criterio exacto de última medición pendiente.",
+      "aggregateCandidates": [
+        "WeightMeasurement — hipótesis mínima"
+      ],
+      "ruleRefs": [
+        "RN-DP-07",
+        "RN-DP-08",
+        "RN-DP-09",
+        "RN-DP-69"
+      ],
+      "modelStatus": "Definición insuficiente para cerrar su modelo",
+      "implementationStatus": "No iniciado"
+    },
+    {
+      "slug": "care-scheduling",
+      "name": "Care Scheduling",
+      "strategicRole": "Candidato Core",
+      "classificationStatus": "Propuesta estratégica, no decisión de producto aprobada",
+      "responsibility": "Recordatorios, repetición, referencia temporal del cuidado y consulta unificada del calendario.",
+      "aggregateCandidates": [
+        "Reminder",
+        "ReminderSeries — separación tentativa para ocurrencias"
+      ],
+      "ruleRefs": [
+        "RN-CS-01",
+        "RN-CS-03",
+        "RN-CS-04",
+        "RN-CS-18",
+        "RN-CS-29",
+        "RN-CS-35",
+        "RN-CS-45",
+        "RN-CS-62",
+        "RN-CS-63",
+        "RN-CS-66",
+        "RN-CS-71"
+      ],
+      "modelStatus": "Modelo técnico propuesto",
+      "implementationStatus": "No iniciado"
+    },
+    {
+      "slug": "breed-knowledge",
+      "name": "Breed Knowledge",
+      "strategicRole": "Supporting propuesto",
+      "classificationStatus": "Propuesta estratégica, no decisión de producto aprobada",
+      "responsibility": "Referencia de raza e información preventiva; alcance y catálogo pendientes.",
+      "aggregateCandidates": [],
+      "ruleRefs": [
+        "RN-DP-04",
+        "RN-DP-70"
+      ],
+      "modelStatus": "Reservado en el mapa; sin agregado inventado",
+      "implementationStatus": "No iniciado"
+    },
+    {
+      "slug": "health-reports",
+      "name": "Health Reports",
+      "strategicRole": "Supporting propuesto",
+      "classificationStatus": "Propuesta estratégica, no decisión de producto aprobada",
+      "responsibility": "Consumo autorizado de información para informes PDF; alcance funcional pendiente.",
+      "aggregateCandidates": [],
+      "ruleRefs": [],
+      "modelStatus": "Reservado en el mapa; sin agregado inventado",
+      "implementationStatus": "No iniciado"
+    }
+  ],
+  "notBoundedContexts": [
+    "Home",
+    "Mis perros como pantalla",
+    "Natural Care",
+    "Bottom navigation",
+    "Almacenamiento de adjuntos",
+    "Envío técnico de notificaciones"
+  ]
+}

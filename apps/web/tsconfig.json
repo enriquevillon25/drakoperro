@@ -1,0 +1,7 @@
+{
+  "extends": "../../tooling/typescript/frontend.json",
+  "compilerOptions": {
+    "types": ["react", "vite/client"]
+  },
+  "include": ["src"]
+}
